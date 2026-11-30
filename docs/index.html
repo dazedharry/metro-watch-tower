@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Metro Watch Tower</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fff; --ink:#000; --red:#e10600; --yellow:#ffe600; --grey:#f1f1f1; --mid:#6b6b6b; --rule:#000;
+  --display:"Anton",Impact,"Arial Narrow Bold","Haettenschweiler",sans-serif;
+  --label:"Oswald","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --cat-news:#0057ff; --cat-entertainment:#e6007e; --cat-sport:#00a650; --cat-lifestyle:#ff6a13; --cat-soaps:#7b3fe4;
+  --cat-tech:#00aeef; --cat-opinion:#111111; --cat-shopping:#ffb400; --cat-puzzles:#8dc63f; --cat-money:#a8791a;
+  --cat-property:#6b7a8f; --cat-travel:#00b5b8; --cat-horoscopes:#b04ad0; --cat-other:#8a8a8a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.paper{max-width:1240px;margin:0 auto;padding:0 20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* masthead */
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:10px 0;font:600 .72rem var(--label);letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--ink)}
+.status{font-weight:500}
+.status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px}
+.status.stale{color:var(--red);font-weight:700}
+.nameplate{display:flex;flex-wrap:wrap;margin:14px 0 0;font:400 clamp(3.6rem,15vw,11rem)/.82 var(--display);text-transform:uppercase;letter-spacing:.005em}
+.nameplate span{display:block;padding:.06em .12em .02em}
+.nameplate .m{background:var(--ink);color:#fff}
+.nameplate .w{background:var(--red);color:#fff;font-size:.5em;align-self:stretch;display:flex;align-items:center;line-height:.9;padding:.1em .22em}
+.tagline{margin:10px 0 0;font:600 .86rem var(--label);letter-spacing:.2em;text-transform:uppercase;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px}
+.inside{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:14px;border-top:4px double var(--ink);border-bottom:1px solid var(--ink)}
+.inside a{flex:1 1 auto;text-align:center;text-decoration:none;font:600 .74rem var(--label);letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;border-right:1px solid var(--ink)}
+.inside a:last-child{border-right:0}
+.inside a b{color:var(--red);margin-right:6px}
+.inside a:hover{background:var(--yellow)}
+
+/* ticker */
+.ticker{display:flex;align-items:stretch;background:var(--ink);color:#fff;margin:14px 0 0;overflow:hidden}
+.ticker .flag{flex:none;background:var(--red);font:700 .8rem var(--label);letter-spacing:.14em;padding:9px 16px;text-transform:uppercase;z-index:2}
+.ticker .win{overflow:hidden;flex:1;position:relative}
+.ticker .run{display:inline-flex;white-space:nowrap;padding:9px 0;animation:run var(--dur,120s) linear infinite}
+.ticker .run a{font:600 .82rem var(--label);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:0 22px;position:relative}
+.ticker .run a::after{content:"";position:absolute;right:-3px;top:.45em;width:6px;height:6px;background:var(--yellow)}
+.ticker .run a:hover{text-decoration:underline}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker .run{animation:none}.ticker .win{overflow-x:auto}}
+
+/* pages */
+.page{padding-top:48px;scroll-margin-top:12px}
+.pagebar{display:flex;align-items:stretch;background:var(--ink);color:#fff;font:600 .78rem var(--label);letter-spacing:.16em;text-transform:uppercase}
+.pagebar .pn{background:var(--red);padding:7px 14px}
+.pagebar .pt{padding:7px 14px}
+.hed{font:400 clamp(2.4rem,6.6vw,5.6rem)/.92 var(--display);text-transform:uppercase;margin:22px 0 10px;letter-spacing:.003em}
+.hed .hl{background:var(--red);color:#fff;padding:0 .1em;display:inline-block}
+.deck{font:700 clamp(1.1rem,1.9vw,1.35rem)/1.4 var(--body);margin:0 0 26px;max-width:46em;padding-left:16px;border-left:6px solid var(--red)}
+.box{border:3px solid var(--ink);padding:18px 20px 20px;background:var(--paper)}
+.boxh{display:inline-block;background:var(--ink);color:#fff;font:600 .72rem var(--label);letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:1fr;gap:24px;margin-top:24px}
+@media(min-width:960px){.grid2{grid-template-columns:1fr 1fr;gap:28px}}
+.cap{font:italic 500 .92rem var(--body);color:var(--mid);margin:12px 0 0}
+.empty{background:var(--grey);padding:16px 18px;font:italic 500 1rem var(--body);color:var(--mid);border-left:6px solid var(--yellow)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 16px;font:600 .72rem var(--label);letter-spacing:.1em;text-transform:uppercase}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{display:inline-block;width:12px;height:12px;flex:none}
+
+/* front page */
+.front{display:grid;grid-template-columns:1fr;gap:28px;margin-top:22px}
+.front .lead{position:relative}
+@media(min-width:980px){.front{grid-template-columns:2.1fr 1fr;gap:0}.front .lead{padding-right:32px;border-right:1px solid var(--ink)}.front .side{padding-left:32px}}
+.kicker{display:inline-block;max-width:calc(100% - clamp(100px,17vw,170px));background:var(--yellow);font:700 .84rem var(--label);letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;margin:0 0 14px}
+.splash{position:relative;font:400 clamp(3.2rem,9.4vw,8.4rem)/.9 var(--display);text-transform:uppercase;margin:0 0 18px;padding-right:clamp(60px,11vw,150px)}
+.splash .hl{background:var(--red);color:#fff;padding:0 .08em;display:inline-block;transform:rotate(-1.3deg)}
+.lead .deck{font-size:clamp(1.15rem,2vw,1.45rem)}
+.byline{font:600 .74rem var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+.burst{position:absolute;right:clamp(8px,3vw,40px);top:-14px;z-index:2;width:clamp(88px,15vw,150px);aspect-ratio:1;background:var(--yellow);color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(9deg);clip-path:polygon(50% 0%,61% 12%,75% 7%,79% 22%,94% 25%,89% 40%,100% 50%,89% 60%,94% 75%,79% 78%,75% 93%,61% 88%,50% 100%,39% 88%,25% 93%,21% 78%,6% 75%,11% 60%,0% 50%,11% 40%,6% 25%,21% 22%,25% 7%,39% 12%);font-family:var(--display);line-height:.95}
+.burst b{font:400 clamp(1.6rem,4.6vw,3rem)/1 var(--display)}
+.burst small{font:700 clamp(.5rem,1.2vw,.7rem)/1.1 var(--label);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);max-width:7em}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+@media(min-width:700px){.facts{grid-template-columns:repeat(4,1fr)}}
+.fact{border:3px solid var(--ink);padding:12px 14px 14px;background:var(--paper)}
+.fact b{display:block;font:400 clamp(2.4rem,5vw,3.6rem)/1 var(--display)}
+.fact span{display:block;margin-top:6px;font:600 .68rem var(--label);letter-spacing:.12em;text-transform:uppercase}
+.fact i{display:block;margin-top:2px;font:italic 500 .84rem var(--body);color:var(--mid)}
+.stop{background:var(--yellow);border:4px solid var(--ink);padding:18px 20px 22px}
+.stop h3{font:400 2.1rem/1 var(--display);text-transform:uppercase;margin:0 0 12px;color:var(--red);letter-spacing:.01em}
+.stop ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.stop li{padding-left:20px;position:relative;font:600 1.02rem/1.4 var(--body)}
+.stop li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;background:var(--ink)}
+.stop li b{background:var(--ink);color:var(--yellow);padding:0 .25em}
+.index{margin-top:28px;border-top:6px solid var(--ink);padding-top:12px}
+.index h3{font:700 .78rem var(--label);letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px}
+.index a{display:flex;gap:12px;align-items:baseline;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--ink);font:700 1.02rem/1.25 var(--body)}
+.index a b{flex:none;width:3.2em;font:400 1.5rem/1 var(--display);color:var(--red)}
+.index a:hover{background:var(--grey)}
+
+/* press room */
+.ribbon-row{display:grid;grid-template-columns:76px 1fr 66px;gap:10px;align-items:center;margin-bottom:6px}
+.ribbon-row .d{font:600 .7rem var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.ribbon-row .n{font:400 1.25rem var(--display);text-align:right}
+.ribbon-row .n small{display:block;font:700 .56rem var(--label);letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.ribbon{position:relative;height:30px;background:var(--grey)}
+.ribbon a{position:absolute;top:3px;width:5px;height:24px}
+.ribbon a:hover,.ribbon a:focus-visible{outline:3px solid var(--ink);z-index:3}
+.now{position:absolute;top:0;bottom:0;width:3px;background:var(--red);z-index:2}
+.axis{display:grid;grid-template-columns:76px 1fr 66px;gap:10px;font:500 .68rem var(--label);letter-spacing:.06em;color:var(--mid)}
+.axis div{position:relative;height:18px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+#caption{min-height:3.3em;margin:12px 0 0;font:700 1.05rem/1.35 var(--body)}
+#caption small{font:italic 500 .9rem var(--body);color:var(--mid)}
+.heat{display:grid;grid-template-columns:34px repeat(24,1fr);gap:2px;font:500 .66rem var(--label);color:var(--mid);letter-spacing:.05em}
+.heat .rl{display:flex;align-items:center;text-transform:uppercase;font-weight:700}
+.heat .c{aspect-ratio:1;background:rgba(225,6,0,var(--a,0));min-width:0}
+.heat .c.empty{background:transparent;border:1px dashed #bbb}
+.heat .hl{text-align:center;white-space:nowrap;overflow:visible}
+.scale{display:flex;align-items:center;gap:10px;font:600 .68rem var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-top:12px}
+.scale i{width:140px;height:10px;background:linear-gradient(90deg,rgba(225,6,0,.06),rgba(225,6,0,1))}
+
+/* column inches */
+.strip{display:flex;height:30px;gap:2px;margin-bottom:22px}
+.strip div{min-width:2px}
+.lrow{display:grid;grid-template-columns:96px 1fr;gap:4px 18px;align-items:center;padding:14px 0;border-top:2px solid var(--ink)}
+.lrow:last-child{border-bottom:2px solid var(--ink)}
+.lrow .pct{font:400 clamp(2.6rem,6vw,4rem)/1 var(--display);text-align:right}
+.lrow .pct small{font-size:.42em}
+.lrow .nm{font:700 1.1rem/1.2 var(--label);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.lrow .bar{height:12px;background:var(--grey);margin:7px 0 5px}
+.lrow .bar i{display:block;height:100%}
+.lrow .meta{display:flex;justify-content:space-between;align-items:center;gap:14px;font:italic 500 .9rem var(--body);color:var(--mid)}
+.lrow .meta b{font:700 .9rem var(--body);font-style:normal;color:var(--ink)}
+svg.spark{display:block;flex:none}
+.toggle{display:inline-flex;margin:0 0 14px;border:2px solid var(--ink)}
+.toggle button{font:600 .74rem var(--label);letter-spacing:.1em;text-transform:uppercase;border:0;background:var(--paper);color:var(--ink);padding:6px 14px;cursor:pointer;border-right:2px solid var(--ink)}
+.toggle button:last-child{border-right:0}
+.toggle button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chart{position:relative;height:230px;border-bottom:4px solid var(--ink)}
+.bars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:3px}
+.dbar{flex:1;height:100%;display:flex;flex-direction:column-reverse;min-width:0;position:relative}
+.dbar div{width:100%;box-shadow:inset 0 1px 0 var(--paper)}
+.dbar .tot{position:absolute;left:-4px;right:-4px;text-align:center;font:700 .68rem var(--label);padding-bottom:3px}
+.ma{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ma polyline{fill:none;stroke:var(--red);stroke-width:3;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.xlabels{display:flex;gap:3px;font:500 .68rem var(--label);color:var(--mid);margin-top:6px}
+.xlabels span{flex:1;text-align:center;white-space:nowrap;min-width:0}
+.key{font:600 .7rem var(--label);letter-spacing:.1em;text-transform:uppercase;margin-top:10px;display:flex;gap:6px;align-items:center}
+.key i{display:inline-block;width:22px;border-top:3px solid var(--red)}
+.mixrow{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;margin-bottom:8px;font:600 .74rem var(--label);letter-spacing:.06em;text-transform:uppercase;color:var(--mid)}
+.mixbar{display:flex;height:26px;gap:1px}
+
+/* newsroom */
+.vrow{display:grid;grid-template-columns:50px 1fr auto;gap:4px 14px;align-items:baseline;padding:12px 0;border-top:2px solid var(--ink);position:relative}
+.vrow:last-child{border-bottom:2px solid var(--ink)}
+.vrow .rk{font:400 2rem/1 var(--display);color:var(--red)}
+.vrow button{all:unset;cursor:pointer;font:400 clamp(1.4rem,2.6vw,2rem)/1.05 var(--display);text-transform:uppercase}
+.vrow button:hover{text-decoration:underline;text-decoration-thickness:3px}
+.vrow button:focus-visible{outline:3px solid var(--red)}
+.vrow .ct{font:400 1.5rem var(--display)}
+.vrow::after{content:"";position:absolute;left:0;bottom:-2px;height:5px;width:var(--w);background:var(--red)}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:9px 0;border-top:1px solid var(--ink);position:relative;font:700 1.02rem var(--body)}
+.list li:last-child{border-bottom:1px solid var(--ink)}
+.list button{all:unset;cursor:pointer}
+.list button:hover{text-decoration:underline}
+.list button:focus-visible{outline:3px solid var(--red)}
+.list .c{font:400 1.2rem var(--display)}
+
+/* words */
+.cloud{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;line-height:1.02}
+.cloud button{all:unset;cursor:pointer;font-family:var(--display);text-transform:uppercase}
+.cloud button.pair{font-family:var(--body);font-weight:700;font-style:italic;text-transform:none}
+.cloud button:hover{text-decoration:underline;text-decoration-thickness:.08em}
+.cloud button:focus-visible{outline:3px solid var(--red)}
+.inout{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.inout h4{margin:0 0 8px;font:400 2rem/1 var(--display);text-transform:uppercase}
+.inout .in h4{color:var(--cat-sport)}.inout .out h4{color:var(--red)}
+.mover{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--ink);font:700 1rem var(--body)}
+.mover span:last-child{font:400 1.05rem var(--display);white-space:nowrap}
+
+/* stop press list */
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+input,select{font:600 .95rem var(--label);letter-spacing:.04em;padding:11px 14px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:0}
+input{flex:1 1 240px}
+.sub{font:italic 500 .95rem var(--body);color:var(--mid);margin:0 0 14px}
+.story{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--ink)}
+@media(min-width:1000px){#latest{columns:2;column-gap:48px}.story{break-inside:avoid}}
+.story time{font:700 .78rem var(--label);letter-spacing:.06em;text-transform:uppercase;padding-top:6px}
+.story h3{font:700 1.3rem/1.2 var(--body);margin:0 0 5px}
+.story h3 a{text-decoration:none}
+.story h3 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.story p{margin:0;font:600 .72rem var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--mid);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.story p em{font:italic 500 .9rem var(--body);letter-spacing:0;text-transform:none}
+
+/* small print */
+.print{margin-top:64px;border-top:8px solid var(--ink);padding:26px 0 80px;display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:900px){.print{grid-template-columns:1.2fr 1fr;gap:56px}}
+.print h2{font:400 1.8rem/1 var(--display);text-transform:uppercase;margin:0 0 12px}
+.print p{margin:0 0 10px;font:500 .95rem/1.55 var(--body);max-width:44em}
+.print dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0;font-size:.92rem}
+.print dt{font:700 .68rem var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--mid);padding-top:3px}
+.print dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+#err{padding:60px 0;font-size:1.05rem}
+#err code{background:var(--grey);padding:2px 6px}
+@media(max-width:600px){.paper{padding:0 14px}.inside a{flex:1 1 45%;border-bottom:1px solid var(--ink)}.lrow{grid-template-columns:78px 1fr}}
+</style>
+</head>
+<body>
+<div class="paper">
+  <header>
+    <div class="dateline"><span id="dateline">Live edition</span><span class="status" id="status" role="status">Loading…</span></div>
+    <h1 class="nameplate" aria-label="Metro Watch Tower"><span class="m">Metro</span><span class="w">Watch<br>Tower</span></h1>
+    <p class="tagline"><span>Every story. Every hour. Counted.</span><span>Price: free · Source: public RSS</span></p>
+    <nav class="inside" aria-label="Inside this edition">
+      <a href="#front"><b>1</b>Front page</a><a href="#press"><b>2</b>The press room</a><a href="#columns"><b>3</b>Column inches</a><a href="#newsroom"><b>4</b>The newsroom</a><a href="#words"><b>5</b>Headline-speak</a><a href="#stop"><b>★</b>Stop press</a>
+    </nav>
+  </header>
+  <div class="ticker" aria-label="Latest Metro headlines"><span class="flag">Latest</span><div class="win"><div class="run" id="ticker"></div></div></div>
+  <div id="err" hidden></div>
+
+  <main id="main" hidden>
+    <section class="page" id="front" aria-labelledby="splash">
+      <div class="front">
+        <div class="lead">
+          <span class="burst" id="burst" aria-hidden="true"></span>
+          <p class="kicker" id="kicker"></p>
+          <h2 class="splash" id="splash"></h2>
+          <p class="deck" id="deck"></p>
+          <p class="byline">By the Watch Tower desk · figures from public RSS</p>
+          <div class="facts" id="facts"></div>
+        </div>
+        <aside class="side">
+          <div class="stop"><h3>Stop press</h3><ul id="notes"></ul></div>
+          <nav class="index" aria-label="Inside"><h3>Inside this edition</h3>
+            <a href="#press"><b>P2</b>When the presses roll</a>
+            <a href="#columns"><b>P3</b>Who got the column inches</a>
+            <a href="#newsroom"><b>P4</b>The newsroom league</a>
+            <a href="#words"><b>P5</b>The words that sold the week</a>
+            <a href="#stop"><b>BACK</b>Every story, newest first</a>
+          </nav>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page" id="press" aria-labelledby="h-press">
+      <div class="pagebar"><span class="pn">Page 2</span><span class="pt">The press room</span></div>
+      <h2 class="hed" id="h-press"></h2>
+      <p class="deck" id="d-press"></p>
+      <div class="box">
+        <div class="boxh">Today and the last seven days</div>
+        <div class="legend" id="legend"></div>
+        <div id="ribbons"></div>
+        <div class="axis"><div></div><div id="axis"></div><div></div></div>
+        <p id="caption" aria-live="polite"><small>Hover or focus a mark to read the headline.</small></p>
+        <p class="cap">Each mark is one story, placed by the hour it went live (UK time). Colour is section. The red line marks now.</p>
+      </div>
+      <div class="box" style="margin-top:24px">
+        <div class="boxh">A typical week, hour by hour</div>
+        <div class="heat" id="heat" role="img" aria-label="Heatmap of average stories by weekday and hour"></div>
+        <div class="scale"><span>Quieter</span><i></i><span>Busier</span></div>
+        <p class="cap" id="heat-cap"></p>
+      </div>
+    </section>
+
+    <section class="page" id="columns" aria-labelledby="h-cols">
+      <div class="pagebar"><span class="pn">Page 3</span><span class="pt">Column inches</span></div>
+      <h2 class="hed" id="h-cols"></h2>
+      <p class="deck" id="d-cols"></p>
+      <div class="grid2">
+        <div class="box">
+          <div class="boxh">The league table</div>
+          <div class="strip" id="strip" aria-hidden="true"></div>
+          <div id="lrows"></div>
+          <p class="cap">Share of the period’s stories by section, with the last fourteen days drawn beside each.</p>
+        </div>
+        <div style="display:grid;gap:24px;align-content:start">
+          <div class="box">
+            <div class="boxh">Stories per day</div>
+            <div class="toggle" role="group" aria-label="Date range" id="range">
+              <button type="button" data-r="14" aria-pressed="true">14 days</button><button type="button" data-r="30" aria-pressed="false">30 days</button><button type="button" data-r="90" aria-pressed="false">90 days</button>
+            </div>
+            <div class="chart"><div class="bars" id="bars" role="img" aria-label="Stacked bars of stories per day by section with a seven-day average line"></div><svg class="ma" id="ma" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+            <div class="xlabels" id="xlabels"></div>
+            <div class="key"><i></i>Seven-day average</div>
+            <p class="cap" id="daily-cap"></p>
+          </div>
+          <div class="box">
+            <div class="boxh">The mix, week by week</div>
+            <div id="mix"></div>
+            <p class="cap" id="mix-cap"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="newsroom" aria-labelledby="h-news">
+      <div class="pagebar"><span class="pn">Page 4</span><span class="pt">The newsroom</span></div>
+      <h2 class="hed" id="h-news"></h2>
+      <p class="deck" id="d-news"></p>
+      <div class="box">
+        <div class="boxh">Bylines, most stories first</div>
+        <div id="byl"></div>
+        <p class="cap">Select a name to jump to their stories on the back page.</p>
+      </div>
+    </section>
+
+    <section class="page" id="words" aria-labelledby="h-words">
+      <div class="pagebar"><span class="pn">Page 5</span><span class="pt">Headline-speak</span></div>
+      <h2 class="hed" id="h-words"></h2>
+      <p class="deck" id="d-words"></p>
+      <div class="grid2">
+        <div class="box"><div class="boxh">The words of the week</div><div class="cloud" id="cloud"></div><p class="cap">Words and pairs repeated across headlines. Bigger means more often. Select one to find the stories.</p></div>
+        <div class="box"><div class="boxh">In and out</div><div id="inout"></div><p class="cap" id="inout-cap"></p></div>
+      </div>
+    </section>
+
+    <section class="page" id="stop" aria-labelledby="h-stop">
+      <div class="pagebar"><span class="pn">Back page</span><span class="pt">Stop press</span></div>
+      <h2 class="hed" id="h-stop">Every story, <span class="hl">newest</span> first</h2>
+      <p class="deck" id="d-stop"></p>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search headlines, bylines, summaries" aria-label="Search stories">
+        <select id="sec" aria-label="Filter by section"></select>
+      </div>
+      <p class="sub" id="latest-sub"></p>
+      <div id="latest"></div>
+    </section>
+
+    <footer class="print" id="print">
+      <div>
+        <h2>The small print</h2>
+        <p>Every figure on this page comes from Metro’s public RSS feed, which anyone can read. It records headline details only: title, link, publication time, byline, section tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.</p>
+        <p>The feed lists recent stories, so the archive is built by collecting it hourly and the counts show what the feed carries. Sections come from the feed’s tags, with named shows (EastEnders, Emmerdale, Coronation Street and similar) filed under Soaps and named sports (snooker, boxing, darts, tennis and similar) under Sport.</p>
+      </div>
+      <dl id="facts-dl"></dl>
+    </footer>
+  </main>
+</div>
+<script>
+(function(){
+"use strict";
+const TZ="Europe/London";
+const F=o=>new Intl.DateTimeFormat("en-GB",Object.assign({timeZone:TZ},o));
+const partsFmt=F({year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+function ukParts(d){const o={};partsFmt.formatToParts(d).forEach(p=>{o[p.type]=p.value});return {day:`${o.year}-${o.month}-${o.day}`,hour:+o.hour,min:+o.minute};}
+const dayLabelFmt=F({weekday:"short",day:"numeric",month:"short"});
+const shortFmt=F({day:"numeric",month:"short"});
+const longDayFmt=F({weekday:"long"});
+const shortDayFmt=F({weekday:"short"});
+const fullDateFmt=F({weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const timeFmt=F({hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const dateTimeFmt=F({weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const noon=d=>new Date(d+"T12:00:00Z");
+const dayLabel=d=>dayLabelFmt.format(noon(d));
+const shortLabel=d=>shortFmt.format(noon(d));
+const dayName=d=>longDayFmt.format(noon(d));
+function shiftDay(d,n){const x=noon(d);x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10);}
+function wdayMon0(d){return (noon(d).getUTCDay()+6)%7;}
+const WD=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+function isoWeek(d){const x=noon(d),t=new Date(Date.UTC(x.getUTCFullYear(),x.getUTCMonth(),x.getUTCDate()));const dn=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-dn);const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y0)/864e5+1)/7);}
+
+const CAT_VAR={"News":"news","Entertainment":"entertainment","Sport":"sport","Lifestyle":"lifestyle","Soaps":"soaps","Opinion":"opinion","Shopping":"shopping","Puzzles":"puzzles","Money":"money","Property":"property","Travel":"travel","Horoscopes":"horoscopes","Tech and Gaming":"tech","Other":"other"};
+function colourOf(s){return `var(--cat-${CAT_VAR[s]||"other"})`;}
+
+const rx=list=>new RegExp("\\b(?:"+list.join("|")+")\\b","i");
+
+/* Pass 1: named shows and sports override the feed's own tags.
+   "title" terms are matched in the headline and tags; "tags" terms only in tags, because they are ambiguous in headlines. */
+const OVERRIDES=[
+  ["Soaps",{title:rx(["eastenders","east enders","emmerdale","coronation street","corrie","hollyoaks","home and away"]),tags:rx(["soaps?","neighbours"])}],
+  ["Sport",{title:rx(["snooker","boxing(?! day)","premier league","champions league","formula 1","wimbledon","rugby","cricket","tennis","ufc","darts"]),tags:rx(["golf","f1","boxer"])}]
+];
+/* Pass 2: map each feed tag, in order, to the master list. */
+const TAG_RULES=[
+  ["Opinion",rx(["opinion","columnist","comment"])],
+  ["Horoscopes",rx(["horoscopes?","zodiac","star signs?","astrology"])],
+  ["Puzzles",rx(["puzzles?","crosswords?","sudoku","wordle","quiz(?:zes)?"])],
+  ["Shopping",rx(["shopping","deals?","black friday","cyber monday","sales?","discounts?"])],
+  ["Property",rx(["property","house prices?","housing","rents?","rental","estate agents?"])],
+  ["Money",rx(["money","cost of living","energy bills?","savings?","pensions?","mortgages?","tax","finance","credit"])],
+  ["Travel",rx(["travel","holidays?","flights?","airports?","cruises?","getaway"])],
+  ["Sport",rx(["sport","football","olympics"])],
+  ["Soaps",rx(["soaps?"])],
+  ["Tech and Gaming",rx(["tech","technology","gaming","games?","video games?","gadgets?","playstation","xbox","nintendo","smartphones?","ai","apps?"])],
+  ["Lifestyle",rx(["life","lifestyle","beauty","food","health","fashion","relationships?","wellbeing","wellness","fitness","parenting","home","garden","diet","sex","recipes?","pets"])],
+  ["Entertainment",rx(["entertainment","showbiz","tv","celeb(?:rity|rities)?","music","films?","movies?","strictly","love island","reality"])],
+  ["News",rx(["news","uk","world","politics","crime","weather","us","royal","royals","business","science","environment","education","transport"])]
+];
+function sectionOf(s){
+  const tags=(s.categories||[]);
+  const tagText=tags.join(" | ");
+  const titleAndTags=(s.title||"")+" | "+tagText;
+  for(const [name,r] of OVERRIDES){
+    if(r.title.test(titleAndTags)||r.tags.test(tagText))return name;
+  }
+  for(const t of tags){
+    for(const [name,r] of TAG_RULES){if(r.test(t))return name;}
+  }
+  return "Other";
+}
+
+
+
+
+function safeHref(u){return /^https?:\/\//i.test(u)?u:"#";}
+function h(tag,attrs,...kids){
+  const el=document.createElement(tag);
+  for(const k in (attrs||{})){if(k==="class")el.className=attrs[k];else if(k==="text")el.textContent=attrs[k];else if(k==="style")el.setAttribute("style",attrs[k]);else el.setAttribute(k,attrs[k]);}
+  kids.flat().forEach(c=>{if(c!=null)el.append(c.nodeType?c:document.createTextNode(c));});
+  return el;
+}
+function svg(tag,attrs){const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const k in (attrs||{}))e.setAttribute(k,attrs[k]);return e;}
+const $=id=>document.getElementById(id);
+function clear(el){while(el.firstChild)el.removeChild(el.firstChild);}
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const pct=(n,t)=>t?Math.round(n/t*100):0;
+const hh=n=>String(n).padStart(2,"0")+":00";
+const plural=(n,w)=>`${n} ${n===1?w:(/[^aeiou]y$/.test(w)?w.slice(0,-1)+"ies":w+"s")}`;
+function hash(s){let x=5381;for(let i=0;i<s.length;i++)x=((x<<5)+x+s.charCodeAt(i))>>>0;return x;}
+function rich(el,parts){clear(el);parts.forEach(x=>el.append(typeof x==="string"?document.createTextNode(x):h("b",{text:x.b})));}
+
+const STOP=new Set("the a an and or but of to in on at for with from by as is are was were be been it its this that these those he she they his her their him them you your we our i my me not no after before over under into out up down off new says say said will would could can may just more most than then now how why what when who whom which about back first one two three amid against during while also still all any get gets got has have had having do does did doing here there very much many some such only own same so too if ever even again once until because between through above below further both each other few nor".split(" "));
+function tokens(t){return t.toLowerCase().replace(/[’']s\b/g,"").replace(/[^a-z0-9£$%\s-]/g," ").split(/\s+/).filter(Boolean);}
+function termsOf(title){
+  const raw=tokens(title),set=new Set(raw.filter(t=>!STOP.has(t)&&t.length>2));
+  for(let i=0;i<raw.length-1;i++){const a=raw[i],b=raw[i+1];if(!STOP.has(a)&&!STOP.has(b)&&a.length>2&&b.length>2)set.add(a+" "+b);}
+  return set;
+}
+
+let DATA=null,ALL=[],today="",range=14,observed=false;
+
+function enrich(raw){
+  return raw.map(s=>{
+    const d=new Date(s.published),p=ukParts(d);
+    return Object.assign({},s,{date:d,day:p.day,hourF:p.hour+p.min/60,hour:p.hour,section:sectionOf(s)});
+  });
+}
+
+function build(){
+  const now=new Date(),pn=ukParts(now);today=pn.day;
+  const C={now,today,nowHourF:pn.hour+pn.min/60,byDay:{}};
+  ALL.forEach(s=>{(C.byDay[s.day]=C.byDay[s.day]||[]).push(s);});
+  C.earliest=ALL.length?ALL[ALL.length-1].day:today;
+  C.archiveDays=Math.round((noon(today)-noon(C.earliest))/864e5)+1;
+  C.comp=[];for(let d=shiftDay(C.earliest,1);d<today;d=shiftDay(d,1))C.comp.push(d);
+  let W=C.comp.slice(-7);C.partial=false;
+  if(!W.length){W=[today];C.partial=true;}
+  C.W=W;C.wStories=W.flatMap(d=>C.byDay[d]||[]);
+  C.total=C.wStories.length;C.perDay=C.total/W.length;
+  C.todayList=C.byDay[today]||[];C.todayN=C.todayList.length;
+  C.cat={};C.wStories.forEach(s=>{C.cat[s.section]=(C.cat[s.section]||0)+1;});
+  C.cats=Object.keys(C.cat).sort((a,b)=>C.cat[b]-C.cat[a]);
+  C.allCats=[...new Set(ALL.map(s=>s.section))].sort((a,b)=>(C.cat[b]||0)-(C.cat[a]||0));
+  C.dayCounts=C.W.map(d=>(C.byDay[d]||[]).length);
+  const mx=Math.max(...C.dayCounts),mn=Math.min(...C.dayCounts);
+  C.busiest=W[C.dayCounts.indexOf(mx)];C.busiestN=mx;C.quietest=W[C.dayCounts.indexOf(mn)];C.quietestN=mn;
+  C.hours=Array(24).fill(0);C.wStories.forEach(s=>{C.hours[s.hour]++;});
+  C.peak=C.hours.indexOf(Math.max(...C.hours));C.core=sum(C.hours.slice(8,18));
+  C.authors={};C.wStories.forEach(s=>{if(s.author)C.authors[s.author]=(C.authors[s.author]||0)+1;});
+  C.todayAuthors={};C.todayList.forEach(s=>{if(s.author)C.todayAuthors[s.author]=(C.todayAuthors[s.author]||0)+1;});
+  C.hasAuthors=ALL.some(s=>s.author);
+  C.usual=!C.partial&&W.length>=3?W:[];
+  C.pace=null;
+  if(C.usual.length){const a=sum(C.usual.map(d=>sameTime(C,d)))/C.usual.length;C.paceAvg=a;if(a>=1)C.pace=Math.round((C.todayN-a)/a*100);}
+  return C;
+}
+function sameTime(C,day,cat){return (C.byDay[day]||[]).filter(s=>s.hourF<=C.nowHourF&&(!cat||s.section===cat)).length;}
+
+function renderMasthead(C){
+  $("dateline").textContent=fullDateFmt.format(C.now)+" · Live edition";
+  const gen=new Date(DATA.generated_at),ageH=(C.now-gen)/36e5,st=$("status");
+  st.textContent=`Updated ${dateTimeFmt.format(gen)}`+(ageH>8?` · no update for ${Math.floor(ageH)} hours`:"");
+  st.className="status"+(ageH>8?" stale":"");
+  const t=$("ticker");clear(t);
+  const latest=ALL.slice(0,14);
+  for(let k=0;k<2;k++)latest.forEach(s=>t.append(h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",text:s.title,"aria-hidden":k?"true":null,tabindex:k?"-1":null})));
+  t.style.setProperty("--dur",Math.max(60,latest.length*8)+"s");
+}
+
+function renderFront(C){
+  const last=C.W[C.W.length-1],first=C.W[0];
+  $("kicker").textContent=C.partial?"Today so far":`The week in numbers · Week ${isoWeek(last)} · ${shortLabel(first)} to ${shortLabel(last)}`;
+  const sp=$("splash"),burst=$("burst");
+  const nodes=C.partial?[h("span",{class:"hl",text:String(C.todayN)})," stories and counting "]:[h("span",{class:"hl",text:String(C.total)})," stories in ",C.W.length===7?"seven days":plural(C.W.length,"day")," "];
+  sp.replaceChildren(...nodes.map(n=>typeof n==="string"?document.createTextNode(n):n));
+  clear(burst);
+  if(C.pace!=null){burst.append(h("b",{text:(C.pace>=0?"+":"−")+Math.abs(C.pace)+"%"}),h("small",{text:"vs usual pace today"}));}
+  else{burst.append(h("b",{text:String(C.todayN)}),h("small",{text:"stories today so far"}));}
+  const top=C.cats[0],sec=C.cats[1];
+  if(!C.total)rich($("deck"),["No full day in the archive yet. The week arrives tomorrow."]);
+  else{
+    const parts=[];
+    if(C.W.length>1)parts.push(`That’s about ${Math.round(C.perDay)} a day. `);
+    parts.push({b:top}," grabbed "+pct(C.cat[top],C.total)+"% of the column inches");
+    if(sec)parts.push(", with ",{b:sec}," next on "+pct(C.cat[sec],C.total)+"%");
+    parts.push(". ");
+    if(C.W.length>1)parts.push(dayName(C.busiest)," was the busiest day. ");
+    if(C.archiveDays<8)parts.push("The archive is still young, so this picture sharpens daily.");
+    rich($("deck"),parts);
+  }
+  const f=$("facts");clear(f);
+  const avg=C.W.length&&!C.partial?(C.perDay).toFixed(0):"–";
+  const tb=Object.entries(C.todayAuthors).sort((a,b)=>b[1]-a[1])[0];
+  [[String(C.todayN),"Stories today",C.pace!=null?`${C.pace>=0?"ahead of":"behind"} usual pace by ${Math.abs(C.pace)}%`:"so far"],
+   [avg,"Daily average",C.partial?"builds with data":`last ${C.W.length} full days`],
+   [C.total?hh(C.peak):"–","Rush hour","busiest hour, UK time"],
+   [String(Object.keys(C.todayAuthors).length),"Bylines today",tb?`most: ${tb[0]} (${tb[1]})`:"none yet"]]
+   .forEach(([v,l,s])=>f.append(h("div",{class:"fact"},h("b",{text:v}),h("span",{text:l}),h("i",{text:s}))));
+  // stop press notes
+  const ul=$("notes");clear(ul);const notes=[];
+  if(C.pace!=null){notes.push(Math.abs(C.pace)<5?[`${C.todayN} stories so far, `,{b:"bang on"}," the usual pace for this time of day."]:[`${C.todayN} stories so far, `,{b:Math.abs(C.pace)+"% "+(C.pace>0?"ahead of":"behind")}," the usual pace for this time of day (about "+Math.round(C.paceAvg)+")."]);}
+  else notes.push([`${C.todayN} stories so far today. Pace checks start after a few full days.`]);
+  if(C.todayN>=5){const tc={};C.todayList.forEach(s=>{tc[s.section]=(tc[s.section]||0)+1;});const t=Object.entries(tc).sort((a,b)=>b[1]-a[1])[0];notes.push([{b:t[0]}," leads today: "+t[1]+" of "+C.todayN+" stories ("+pct(t[1],C.todayN)+"%)."]);}
+  if(C.usual.length){let best=null;[...new Set(C.todayList.map(s=>s.section))].forEach(c=>{const t=sameTime(C,today,c),a=sum(C.usual.map(d=>sameTime(C,d,c)))/C.usual.length;if(t>=3&&a>0){const r=t/a;if(r>=1.5&&(!best||r>best.r))best={c,r,t};}});if(best)notes.push([{b:best.c}," running at "+best.r.toFixed(1)+"× its usual pace ("+best.t+" so far)."]);}
+  if(tb&&tb[1]>=3)notes.push([{b:tb[0]}," has the most bylines today ("+tb[1]+")."]);
+  if(C.total)notes.push(["Output peaks around ",{b:hh(C.peak)}," UK time."]);
+  notes.forEach(n=>{const li=h("li");n.forEach(x=>li.append(typeof x==="string"?document.createTextNode(x):h("b",{text:x.b})));ul.append(li);});
+}
+
+function renderPress(C){
+  const hed=$("h-press");clear(hed);hed.append(h("span",{class:"hl",text:C.total?hh(C.peak):"Rush hour"})," is rush hour");
+  if(!C.total)$("d-press").textContent="The press schedule appears after the first full day.";
+  else if(C.W.length>1)$("d-press").textContent=`${dayName(C.busiest)} was the busiest day with ${plural(C.busiestN,"story")} and ${dayName(C.quietest)} the quietest with ${C.quietestN}. ${pct(C.core,C.total)}% of the output lands between 08:00 and 18:00.`;
+  else $("d-press").textContent="One day so far. The weekly shape arrives with more days.";
+  const legend=$("legend");clear(legend);
+  C.cats.forEach(c=>legend.append(h("span",{},h("i",{class:"sw",style:`background:${colourOf(c)}`}),c)));
+  const box=$("ribbons");clear(box);
+  const rows=[today].concat(C.W.slice().reverse().filter(d=>d!==today));
+  rows.forEach(d=>{
+    const list=C.byDay[d]||[],track=h("div",{class:"ribbon"});
+    list.forEach(s=>{
+      const a=h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",style:`left:calc(${(s.hourF/24*100).toFixed(3)}% - 2px);background:${colourOf(s.section)}`,"aria-label":`${timeFmt.format(s.date)} ${s.section}: ${s.title}`});
+      const show=()=>{const cap=$("caption");clear(cap);cap.append(h("strong",{text:s.title}),h("br"),h("small",{text:`${timeFmt.format(s.date)} · ${s.section}${s.author?" · "+s.author:""}`}));};
+      a.addEventListener("mouseenter",show);a.addEventListener("focus",show);track.append(a);
+    });
+    if(d===today)track.append(h("div",{class:"now",style:`left:${(C.nowHourF/24*100).toFixed(2)}%`,"aria-hidden":"true"}));
+    const n=h("div",{class:"n"},String(list.length));if(!C.partial&&C.W.length>1&&d===C.busiest)n.append(h("small",{text:"busiest"}));
+    box.append(h("div",{class:"ribbon-row"},h("div",{class:"d",text:d===today?"Today":dayLabel(d)}),track,n));
+  });
+  const axis=$("axis");clear(axis);[0,6,12,18,24].forEach(hr=>axis.append(h("span",{style:`left:${hr/24*100}%`,text:String(hr).padStart(2,"0")})));
+  // heatmap
+  const grid=$("heat"),cap=$("heat-cap");clear(grid);const comp=C.comp;
+  if(comp.length<3){grid.className="";grid.append(h("div",{class:"empty",text:`A typical week needs three full days of archive, and there ${comp.length===1?"is":"are"} ${comp.length} so far. It fills in as days pass.`}));cap.textContent="";return;}
+  grid.className="heat";
+  const occ=Array(7).fill(0),cnt=Array.from({length:7},()=>Array(24).fill(0));
+  comp.forEach(d=>{const w=wdayMon0(d);occ[w]++;(C.byDay[d]||[]).forEach(s=>{cnt[w][s.hour]++;});});
+  let max=0;const val=cnt.map((r,w)=>r.map(c=>{const v=occ[w]?c/occ[w]:null;if(v!=null&&v>max)max=v;return v;}));
+  grid.append(h("div"));for(let hr=0;hr<24;hr++)grid.append(h("div",{class:"hl",text:hr%6===0?String(hr).padStart(2,"0"):""}));
+  WD.forEach((name,w)=>{grid.append(h("div",{class:"rl",text:name}));for(let hr=0;hr<24;hr++){const v=val[w][hr];const cell=h("div",{class:"c"+(v==null?" empty":""),title:v==null?`${name} ${hr}:00, no full day yet`:`${name} ${hh(hr)}, average ${v.toFixed(1)} stories`});if(v!=null)cell.setAttribute("style",`--a:${max?(0.05+0.95*v/max).toFixed(2):0}`);grid.append(cell);}});
+  cap.textContent=`Average stories per hour by weekday across ${plural(comp.length,"full day")}, UK time. Darker is busier.`+(comp.length<28?" An early reading that firms up as weeks accumulate.":"");
+}
+
+function spark(C,cat){
+  const days=[];for(let i=13;i>=0;i--)days.push(shiftDay(today,-i));
+  const v=days.map(d=>(C.byDay[d]||[]).filter(s=>s.section===cat).length),m=Math.max(1,...v);
+  const el=svg("svg",{class:"spark",width:"84",height:"24",viewBox:"0 0 84 24","aria-hidden":"true"});
+  v.forEach((x,i)=>{const g=Math.max(x?2:0,x/m*22);el.append(svg("rect",{x:i*6,y:24-g,width:4,height:g,fill:colourOf(cat),opacity:i===13?.5:1}));});
+  return el;
+}
+
+function renderColumns(C){
+  const hed=$("h-cols");clear(hed);
+  if(!C.total){hed.textContent="The column inches arrive soon";$("d-cols").textContent="This page fills in after the first full day.";}
+  else{
+    const top=C.cats[0];hed.append(top+" takes ",h("span",{class:"hl",text:pct(C.cat[top],C.total)+"%"})," of the column inches");
+    const sec=C.cats[1],low=C.cats[C.cats.length-1];
+    let d=sec?`${top} and ${sec} together fill ${pct(C.cat[top]+C.cat[sec],C.total)}% of the period. ${low} is the quietest section at ${pct(C.cat[low],C.total)}%.`:`${top} is the only section so far.`;
+    const pw0=shiftDay(C.W[0],-7);
+    if(C.W.length===7&&pw0>=shiftDay(C.earliest,1)){
+      const pd=[];for(let i=0;i<7;i++)pd.push(shiftDay(pw0,i));
+      const ps=pd.flatMap(x=>C.byDay[x]||[]),pc=ps.filter(s=>s.section===top).length,diff=pct(C.cat[top],C.total)-pct(pc,ps.length);
+      if(ps.length&&diff!==0)d+=` ${top} is ${diff>0?"up":"down"} ${Math.abs(diff)} point${Math.abs(diff)===1?"":"s"} on the week before.`;
+    }
+    $("d-cols").textContent=d;
+  }
+  const strip=$("strip");clear(strip);C.cats.forEach(c=>strip.append(h("div",{style:`flex:${C.cat[c]} 1 0;background:${colourOf(c)}`,title:`${c}: ${C.cat[c]}`})));
+  const rows=$("lrows");clear(rows);const maxShare=C.cats.length?C.cat[C.cats[0]]/C.total:0;
+  C.cats.forEach(c=>{const share=C.cat[c]/C.total;
+    rows.append(h("div",{class:"lrow"},h("div",{class:"pct"},String(Math.round(share*100)),h("small",{text:"%"})),
+      h("div",{},h("div",{class:"nm"},h("i",{class:"sw",style:`background:${colourOf(c)}`}),c),
+        h("div",{class:"bar"},h("i",{style:`width:${(share/maxShare*100).toFixed(1)}%;background:${colourOf(c)}`})),
+        h("div",{class:"meta"},h("span",{},h("b",{text:plural(C.cat[c],"story")}),` · ${(C.cat[c]/C.W.length).toFixed(1)} a day`),spark(C,c)))));});
+  renderDaily(C);renderMix(C);
+}
+
+function renderDaily(C){
+  const n=range,list=[];for(let i=n-1;i>=0;i--)list.push(shiftDay(today,-i));
+  const counts=list.map(d=>(C.byDay[d]||[]).length);
+  const maOf=d=>{if(d>=today)return null;const ds=[];for(let i=0;i<7;i++)ds.push(shiftDay(d,-i));if(ds[6]<shiftDay(C.earliest,1))return null;return sum(ds.map(x=>(C.byDay[x]||[]).length))/7;};
+  const ma=list.map(maOf),max=Math.max(1,...counts,...ma.filter(v=>v!=null))*1.1;
+  const bars=$("bars");clear(bars);
+  list.forEach(d=>{const l=C.byDay[d]||[],col=h("div",{class:"dbar",title:`${dayLabel(d)}: ${l.length} stories`});
+    const cc={};l.forEach(s=>{cc[s.section]=(cc[s.section]||0)+1;});
+    C.allCats.forEach(c=>{if(cc[c])col.append(h("div",{style:`height:${(cc[c]/max*100).toFixed(2)}%;background:${colourOf(c)}`,title:`${c}: ${cc[c]}`}));});
+    if(n<=14&&l.length)col.append(h("span",{class:"tot",style:`bottom:${(l.length/max*100).toFixed(2)}%`,text:String(l.length)}));
+    bars.append(col);});
+  const line=$("ma");clear(line);
+  const pts=ma.map((v,i)=>v==null?null:`${((i+.5)/n*100).toFixed(2)},${(100-v/max*100).toFixed(2)}`).filter(Boolean);
+  if(pts.length>=2)line.append(svg("polyline",{points:pts.join(" ")}));
+  const xl=$("xlabels");clear(xl);const step=n<=14?1:(n<=30?5:15);
+  list.forEach((d,i)=>{xl.append(h("span",{text:((n-1-i)%step===0)?String(+d.slice(8)):""}));});
+  $("daily-cap").textContent=`${shortLabel(list[0])} to ${shortLabel(today)}, by section. The red line is the seven-day average of full days. The first archive day and today are partial.`;
+  document.querySelectorAll("#range button").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.r===range)));
+}
+
+function mondayOf(d){return shiftDay(d,-wdayMon0(d));}
+function renderMix(C){
+  const box=$("mix");clear(box);
+  const weeks={};ALL.forEach(s=>{const k=mondayOf(s.day);weeks[k]=weeks[k]||{};weeks[k][s.section]=(weeks[k][s.section]||0)+1;});
+  const keys=Object.keys(weeks).sort().reverse().slice(0,8);
+  if(Object.keys(weeks).length<2){box.append(h("div",{class:"empty",text:`This needs two weeks of archive. It holds ${plural(C.archiveDays,"day")} so far.`}));$("mix-cap").textContent="";return;}
+  keys.forEach(k=>{const w=weeks[k],tot=sum(Object.values(w));
+    const start=k<C.earliest?C.earliest:k,end=shiftDay(k,6)>today?today:shiftDay(k,6),part=(Math.round((noon(end)-noon(start))/864e5)+1)<7;
+    const bar=h("div",{class:"mixbar"});C.allCats.forEach(c=>{if(w[c])bar.append(h("div",{style:`flex:${w[c]} 1 0;background:${colourOf(c)}`,title:`${c}: ${w[c]} of ${tot} (${Math.round(w[c]/tot*100)}%)`}));});
+    box.append(h("div",{class:"mixrow"},h("div",{text:"w/c "+shortLabel(k)+(part?" (part)":"")}),bar));});
+  $("mix-cap").textContent="Each bar is a week’s stories split by section, newest week first. Hover a segment for the exact share.";
+}
+
+function renderNewsroom(C){
+  const hed=$("h-news");clear(hed);const box=$("byl");clear(box);
+  const entries=Object.entries(C.authors).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  if(!entries.length){hed.textContent="The newsroom roll call";$("d-news").textContent="No bylines in the archive yet.";box.append(h("div",{class:"empty",text:"Nothing to rank yet."}));return;}
+  const tot=sum(Object.values(C.authors)),top3=sum(Object.values(C.authors).sort((a,b)=>b-a).slice(0,3));
+  hed.append(entries[0][0]+" files ",h("span",{class:"hl",text:String(entries[0][1])}));
+  $("d-news").textContent=`${plural(Object.keys(C.authors).length,"byline")} filed stories in this period. The top three account for ${pct(top3,tot)}% of bylined work.`;
+  const mx=entries[0][1];
+  entries.forEach(([name,c],i)=>{const b=h("button",{type:"button",text:name});b.addEventListener("click",()=>pick(name));
+    box.append(h("div",{class:"vrow",style:`--w:${(c/mx*100).toFixed(0)}%`},h("span",{class:"rk",text:String(i+1)}),b,h("span",{class:"ct",text:String(c)})));});
+}
+function pick(v){$("q").value=v;applyFilters();$("stop").scrollIntoView({behavior:"smooth"});}
+
+function renderWords(C){
+  const hed=$("h-words"),box=$("cloud");clear(hed);clear(box);
+  const tc={};C.wStories.forEach(s=>termsOf(s.title).forEach(t=>{tc[t]=(tc[t]||0)+1;}));
+  let terms=Object.entries(tc).filter(([,c])=>c>=2);const pairs=terms.filter(([t])=>t.includes(" "));
+  terms=terms.filter(([t,c])=>t.includes(" ")||!pairs.some(([p,pc])=>p.split(" ").includes(t)&&pc===c)).sort((a,b)=>b[1]-a[1]||b[0].length-a[0].length).slice(0,30);
+  if(terms.length<5){hed.textContent="The words arrive soon";$("d-words").textContent="Repeated headline words appear as stories accumulate.";box.append(h("div",{class:"empty",text:"Not enough repeated words yet."}));}
+  else{
+    hed.append("“"+terms[0][0]+"” is the ",h("span",{class:"hl",text:"word"})," of the week");
+    $("d-words").textContent=`It turned up in ${plural(terms[0][1],"headline")}, more than any other word or pair in this period.`;
+    const mx=terms[0][1],mn=terms[terms.length-1][1],ink=["var(--cat-news)","var(--cat-entertainment)","var(--cat-sport)","var(--cat-lifestyle)","var(--cat-soaps)","var(--red)","#000"];
+    terms.slice().sort((a,b)=>hash(a[0])-hash(b[0])).forEach(([t,c])=>{
+      const size=1.15+((c-mn)/((mx-mn)||1))*3.6;
+      const b=h("button",{type:"button",class:t.includes(" ")?"pair":"",style:`font-size:${size.toFixed(2)}rem;color:${ink[hash(t)%ink.length]}`,title:`${c} headlines`,text:t});
+      b.addEventListener("click",()=>pick(t));box.append(b);});
+  }
+  // in and out
+  const io=$("inout"),cap=$("inout-cap");clear(io);
+  if(C.archiveDays<16){io.append(h("div",{class:"empty",text:`In and out needs two full weeks of data. The archive holds ${plural(C.archiveDays,"day")} so far.`}));cap.textContent="";return;}
+  const A={},B={};const add=(m,d)=>(C.byDay[d]||[]).forEach(s=>termsOf(s.title).forEach(t=>{m[t]=(m[t]||0)+1;}));
+  for(let i=1;i<=7;i++)add(A,shiftDay(today,-i));for(let i=8;i<=14;i++)add(B,shiftDay(today,-i));
+  const all=[...new Set([...Object.keys(A),...Object.keys(B)])].map(t=>({t,a:A[t]||0,b:B[t]||0})).filter(x=>x.a+x.b>=4);
+  const prune=l=>l.filter(x=>x.t.includes(" ")||!all.some(y=>y.t.includes(" ")&&y.t.split(" ").includes(x.t)&&y.a===x.a&&y.b===x.b));
+  const rise=prune(all.filter(x=>x.a-x.b>=2)).sort((p,q)=>(q.a-q.b)-(p.a-p.b)||q.a-p.a).slice(0,6);
+  const fade=prune(all.filter(x=>x.b-x.a>=2)).sort((p,q)=>(q.b-q.a)-(p.b-p.a)||q.b-p.b).slice(0,6);
+  const col=(cls,title,list)=>{const d=h("div",{class:cls},h("h4",{text:title}));if(!list.length)d.append(h("div",{class:"empty",text:"Nothing stands out."}));list.forEach(x=>d.append(h("div",{class:"mover"},h("span",{text:x.t}),h("span",{text:`${x.b} → ${x.a}`}))));return d;};
+  io.className="inout";io.append(col("in","In",rise),col("out","Out",fade));
+  cap.textContent="Headline terms in the last seven days against the seven before. Figures show headlines, then and now.";
+}
+
+function renderStop(C){
+  $("d-stop").textContent=`${ALL.length} stories since ${dayLabel(C.earliest)}. Search by headline, byline or summary.`;
+  const sel=$("sec"),keep=sel.value;clear(sel);sel.append(h("option",{value:"",text:"All sections"}));C.allCats.forEach(c=>sel.append(h("option",{value:c,text:c})));sel.value=keep;
+  applyFilters();
+}
+function applyFilters(){
+  const q=$("q").value.trim().toLowerCase(),sec=$("sec").value;
+  const rows=ALL.filter(s=>(!sec||s.section===sec)&&(!q||(s.title+" "+(s.author||"")+" "+(s.summary||"")).toLowerCase().includes(q)));
+  const box=$("latest");clear(box);
+  rows.slice(0,60).forEach(s=>box.append(h("div",{class:"story"},
+    h("time",{datetime:s.published,text:s.day===today?timeFmt.format(s.date):shortLabel(s.day)}),
+    h("div",{},h("h3",{},h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",text:s.title})),
+      h("p",{},h("i",{class:"sw",style:`background:${colourOf(s.section)};width:9px;height:9px`}),s.section,s.author?h("em",{text:"by "+s.author}):null)))));
+  if(!rows.length)box.append(h("div",{class:"empty",text:"No stories match."}));
+  $("latest-sub").textContent=`Showing ${Math.min(60,rows.length)} of ${rows.length} matching stories.`;
+}
+function renderPrint(C){
+  const dl=$("facts-dl");clear(dl);
+  const feeds=(DATA.feeds&&DATA.feeds.length)?DATA.feeds:["https://metro.co.uk/feed"];
+  const fe=h("dd");feeds.forEach((u,i)=>{if(i)fe.append(", ");fe.append(h("a",{href:safeHref(u),target:"_blank",rel:"noopener",text:u.replace(/^https?:\/\//,"")}));});
+  [["Source",fe],["Collected","Automatically, about every hour"],["Archive",`${ALL.length} stories since ${dayLabel(C.earliest)}`],["Last update",dateTimeFmt.format(new Date(DATA.generated_at))+" UK time"],["Times","UK time throughout"]]
+   .forEach(([k,v])=>{dl.append(h("dt",{text:k}));dl.append(typeof v==="string"?h("dd",{text:v}):v);});
+}
+
+function render(){
+  const C=build();window.__C=C;
+  renderMasthead(C);renderFront(C);renderPress(C);renderColumns(C);renderNewsroom(C);renderWords(C);renderStop(C);renderPrint(C);
+}
+async function load(){
+  try{
+    const res=await fetch("data/stories.json",{cache:"no-store"});
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    DATA=await res.json();ALL=enrich(DATA.stories||[]);
+    if(!ALL.length)throw new Error("empty");
+    $("err").hidden=true;$("main").hidden=false;render();
+  }catch(e){
+    const err=$("err");err.hidden=false;$("main").hidden=true;$("status").textContent="No data";clear(err);
+    err.append(h("p",{text:"The story archive could not be loaded."}),h("p",{},"Run ",h("code",{text:"python fetch_feed.py"})," first. When viewing locally, serve the docs folder with ",h("code",{text:"python -m http.server --directory docs"})," because browsers block file loading from a file address."));
+  }
+}
+$("q").addEventListener("input",applyFilters);$("sec").addEventListener("change",applyFilters);
+document.querySelectorAll("#range button").forEach(b=>b.addEventListener("click",()=>{range=+b.dataset.r;if(window.__C)renderDaily(window.__C);}));
+load();setInterval(load,15*60*1000);
+})();
+</script>
+</body>
+</html>
