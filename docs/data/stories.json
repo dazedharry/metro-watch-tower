@@ -1,13 +1,97 @@
 {
- "generated_at": "2026-12-02T08:06:03.020470Z",
+ "generated_at": "2026-12-02T10:40:46.649433Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 827,
+ "count": 832,
  "stories": [
   {
+   "link": "https://metro.co.uk/2026/12/02/im-a-celebrity-fans-complain-am-tripping-spotting-rule-break-29831908/",
+   "title": "I’m A Celebrity fans complain ‘am I tripping’ after spotting rule break",
+   "published": "2026-12-02T10:26:44Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Ade Adepitan",
+    "AJ Odudu",
+    "Chloe Burrows",
+    "Claire Sweeney",
+    "I'm A Celebrity",
+    "ITV",
+    "Ricky Wilson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:46.649433Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/doctor-episode-david-walliams-returns-iplayer-despite-pulled-29831815/",
+   "title": "Doctor Who episode with David Walliams returns to iPlayer despite being pulled",
+   "published": "2026-12-02T09:48:48Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "David Walliams",
+    "Doctor Who"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:46.649433Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/colour-texture-snot-says-health-29830567/",
+   "title": "What the colour and texture of your snot says about your health",
+   "published": "2026-12-02T09:30:13Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Winter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:46.649433Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/early-meningitis-symptoms-look-south-london-outbreak-29831844/",
+   "title": "The early meningitis symptoms to look out for after South London outbreak",
+   "published": "2026-12-02T09:12:34Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Health News",
+    "Meningitis",
+    "NHS"
+   ],
+   "summary": "Meningitis can be a deadly infection if left untreated.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:46.649433Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/roman-kemp-tricked-reading-amazing-prank-michael-caine-tribute-live-tv-29831744/",
+   "title": "Roman Kemp tricked into reading ‘amazing’ prank Michael Caine tribute on The One Show",
+   "published": "2026-12-02T09:11:21Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Michael Caine",
+    "Roman Kemp",
+    "The One Show"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:46.649433Z"
+  },
+  {
    "link": "https://metro.co.uk/2026/12/02/huw-edwards-angry-meltdown-channel-4-pull-controversial-documentary-29831734/",
-   "title": "Huw Edwards has angry meltdown after Channel 4 pull controversial documentary",
+   "title": "Huw Edwards has angry meltdown after Channel 4 pulls controversial documentary",
    "published": "2026-12-02T08:01:25Z",
    "author": "Tom Percival",
    "categories": [
@@ -28,6 +112,8 @@
    "categories": [
     "News",
     "UK",
+    "Met Office",
+    "Rain",
     "UK weather",
     "Wales"
    ],
@@ -305,7 +391,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/01/uk-military-base-used-nato-lockdown-suspicious-package-29831669/",
-   "title": "UK military base used by Nato in lockdown after ‘suspicious package’",
+   "title": "UK base used by Nato locked down after ‘chemical substance’ found",
    "published": "2026-12-01T20:44:54Z",
    "author": "Noora Mykkanen",
    "categories": [
