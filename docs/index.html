@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>Metro Watch Tower</title>
+<title>Metro.co.uk Monitor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&display=swap" rel="stylesheet">
@@ -216,7 +216,7 @@ table.mx td.tot{color:var(--muted);padding-left:10px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="mark" href="#top">Metro Watch Tower<small>Editorial output monitor</small></a>
+  <a class="mark" href="#top">Metro.co.uk Monitor</a>
   <div class="meta"><span class="status" id="status" role="status">Loading…</span><button class="printbtn" id="print" type="button">Print or save as PDF</button></div>
 </div></header>
 <nav class="nav" aria-label="Sections"><div class="wrap">
@@ -329,7 +329,7 @@ table.mx td.tot{color:var(--muted);padding-left:10px}
     <section class="method" id="method" aria-labelledby="h-method">
       <div>
         <h2 id="h-method">About this data</h2>
-        <p>Every figure comes from Metro’s public RSS feed, which anyone can read. The page records headline details only: title, link, publication time, byline, section tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.</p>
+        <p>Every figure comes from Metro.co.uk’s public RSS feed, which anyone can read. The page records headline details only: title, link, publication time, byline, section tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.co.uk.</p>
         <p>Format describes how a story is told, which is separate from the section it sits in. Each story is assigned one format by transparent rules that read the headline and the feed’s tags, and every rule is visible in the archive. Checked against three hand-reviewed samples of 60 to 100 stories, about nine in ten assignments were defensible and about eight in ten matched an editor’s exact call. Stories that sit between formats are placed by the first rule that fits, so treat shares as directional and compare like with like.</p>
         <p>The feed lists recent stories, so the archive is built by collecting it hourly and the counts show what the feed carries. Treat volumes as a floor and compare like with like, since the same rules apply to every day. Sections come from the feed’s tags, with named shows (EastEnders, Emmerdale, Coronation Street and similar) filed under Soaps and named sports (snooker, boxing, darts, tennis and similar) under Sport.</p>
       </div>
@@ -441,10 +441,10 @@ const PUNDITS=/\b(neville|carragher|shearer|keane|ian wright|redknapp|souness|li
 const SPEECH=/\b(slams?|slammed|hits? back|fires? back|breaks (?:his |her |their )?silence|opens up|admits?|claims?|sets (?:the )?record straight|defends?|blasts?|hailed|dig at|divides|furious|backlash|branded|insists?|responds?|reacts?|reaction|apolog(?:y|ises|ised)|disgusted|mocked|trolled|savage|erupts?|lashes|hits out|reveals|shares|says|names|explains|warns|urges|fears|feels?|felt|wants|demands|accuses|accused|mocks|jokes|hints|teases|addresses|speaks out|speaks|calls? out|calling out|singles out|picks|tips|backs|hails|praises|lauds|slates|criticises|questions|issues? (?:a )?statement|statement|admission|sends? (?:a )?message|baffled|stunned|mortified|shocked|horrified|reels?)\b|\bfans (?:react|are|left|slam|squirm|spot|divided|furious|rave|say|claim|think)|\b(viewers|critics|fans)\b/i;
 const RULES=[
  ["Live coverage","live-blog",s=>/\bLIVE\b/.test(T(s))||/\b(live updates?|live blog|live coverage|as it happened|minute[- ]by[- ]minute)\b/i.test(T(s))],
- ["Opinion and columns","opinion-tag",s=>hasTag(s,/^(opinion|columnists?|metro opinion|reader[’']s feature|games inbox|the sex column|comment)$/i)],
+ ["Opinion and columns","opinion-tag",s=>hasTag(s,/^(opinion|columnists?|Metro.co.uk opinion|reader[’']s feature|games inbox|the sex column|comment)$/i)],
  ["Opinion and columns","opinion-title",s=>/^opinion\s*[:–-]/i.test(T(s))||/\binbox\b/i.test(T(s))||/^[A-Z][a-z]+(?: [A-Z][a-z’'-]+)+ [–—-] (my|the|why|what|how)\b/i.test(T(s))],
  ["Interviews and Q&As","interview-tag",s=>hasTag(s,/^(interview|games interview|interviews)$/i)],
- ["Interviews and Q&As","interview-title",s=>(/\b(interview|q&a|q & a)\b/i.test(T(s))&&!/police interview|in an? (court|police) interview/i.test(T(s)))||/\b(tells|told|speaks to|speaking to|chats to|exclusive: )\s*metro\b/i.test(T(s))],
+ ["Interviews and Q&As","interview-title",s=>(/\b(interview|q&a|q & a)\b/i.test(T(s))&&!/police interview|in an? (court|police) interview/i.test(T(s)))||/\b(tells|told|speaks to|speaking to|chats to|exclusive: )\s*Metro.co.uk\b/i.test(T(s))],
  ["Reviews","review-tag",s=>hasTag(s,/reviews?$/i)],
  ["Reviews","review-title",s=>/\b(review|verdict|reviewed)\b/i.test(T(s))],
  ["Lists and recommendations","list",s=>{const t=T(s);if(/[‘“]\s*best\b|\bbest\b\s*[’”]|\bbest and worst\b/i.test(t)||FIRST_START.test(t)&&!/\bdeals?\b/i.test(t))return false;return /^(the |our |these are the )?(\d+ )?best\b/i.test(t)||/\bthe best\b.{0,60}\b(for|to|in|of|from|you can|still in stock)\b/i.test(t)||/\b\d{1,2} (best|most|worst|biggest|easiest|cheapest|things|ways|reasons|tips|hacks|films|shows|books|games|places|ideas|gifts|recipes|video games|favourite)\b/i.test(t)||/\bthe \d{1,2} (most|best|biggest|worst)\b/i.test(t)||/\branked\b|\branking\b|\bour pick\b|\bwe(’| a)?ve tested\b/i.test(t)||/\b(gift guide|gift ideas|gifts for)\b/i.test(t)||/\btry these\b|\bcriminally overlooked alternatives\b|\balternatives (to|for)\b/i.test(t)||(/^\d{1,2}\s+[A-Za-z]/.test(t)&&!/^\d{1,2}\s+(changes|signs|symptoms)\b/i.test(t)&&/^(Lifestyle|Entertainment|Tech and Gaming|Shopping|Travel|Money|Property)$/.test(sectionOf(s))&&!HARD_EVENT.test(t))}],
@@ -464,7 +464,7 @@ const RULES=[
  ["Hard news","hard",s=>sectionOf(s)==="News"],
 ];
 function formatOf(s){
-  const ex=hasTag(s,/^(exclusive|metro exclusive)$/i)||/\bexclusive\b/i.test(T(s));
+  const ex=hasTag(s,/^(exclusive|Metro.co.uk exclusive)$/i)||/\bexclusive\b/i.test(T(s));
   for(const [fmt,why,test] of RULES){let ok=false;try{ok=test(s);}catch(e){ok=false;}if(ok)return {format:fmt,why,exclusive:ex};}
   return {format:"Soft news",why:"default",exclusive:ex};
 }
@@ -552,10 +552,10 @@ function renderHero(C){
   const first=C.W[0],last=C.W[C.W.length-1];
   $("eyebrow").textContent=C.partial?`Briefing · Today so far · ${longDMFmt.format(noon(today))} ${yearFmt.format(noon(today))}`:`Weekly briefing · Week ${isoWeek(last)} · ${longDMFmt.format(noon(first))} to ${longDMFmt.format(noon(last))} ${yearFmt.format(noon(last))}`;
   const top=C.cats[0],sec=C.cats[1];
-  if(C.partial)$("h1").textContent=`Metro has published ${plural(C.todayN,"story")} so far today.`;
-  else if(!sec)$("h1").textContent=`Metro published ${plural(C.total,"story")} in ${periodText(C).replace(/^the /,"the ")}.`;
-  else $("h1").textContent=`Metro published ${plural(C.total,"story")} ${C.W.length===7?"this week":"in the period"}, and ${top} and ${sec} produced ${pct(C.cat[top]+C.cat[sec],C.total)}% of them.`;
-  $("lede").textContent="A briefing on Metro’s published output, compiled from its public RSS feed. Counts show what the feed carries.";
+  if(C.partial)$("h1").textContent=`Metro.co.uk has published ${plural(C.todayN,"story")} so far today.`;
+  else if(!sec)$("h1").textContent=`Metro.co.uk published ${plural(C.total,"story")} in ${periodText(C).replace(/^the /,"the ")}.`;
+  else $("h1").textContent=`Metro.co.uk published ${plural(C.total,"story")} ${C.W.length===7?"this week":"in the period"}, and ${top} and ${sec} produced ${pct(C.cat[top]+C.cat[sec],C.total)}% of them.`;
+  $("lede").textContent="A briefing on Metro.co.uk’s published output, compiled from its public RSS feed.";
 
   const k=$("kpis");clear(k);
   const dTotal=C.pw&&C.pwTotal?Math.round((C.total-C.pwTotal)/C.pwTotal*100):null;
@@ -706,7 +706,7 @@ function renderFormat(C){
     hd.textContent=sec?`${top} and ${sec} make up ${pct(N(top)+N(sec),C.total)}% of output`:`${top} is the only format so far`;
     const talk=pct(N("Reaction and commentary")+N("Previews and spoilers")+N("Rumour and speculation"),C.total);
     const svc=pct(N("Guides and explainers")+N("Lists and recommendations")+N("Service and commercial")+N("Reviews"),C.total);
-    sl.textContent=`Hard news is ${pct(N("Hard news"),C.total)}% of the period’s stories. Reaction, previews and rumour together account for ${talk}%, and service content (guides, lists, reviews and deals) for ${svc}%.`+(C.exclusiveN?` Metro labelled ${plural(C.exclusiveN,"story")} as exclusive.`:"");
+    sl.textContent=`Hard news is ${pct(N("Hard news"),C.total)}% of the period’s stories. Reaction, previews and rumour together account for ${talk}%, and service content (guides, lists, reviews and deals) for ${svc}%.`+(C.exclusiveN?` Metro.co.uk labelled ${plural(C.exclusiveN,"story")} as exclusive.`:"");
   }
   const tb=$("fmttable");clear(tb);const maxN=C.fmts.length?C.fmtN[C.fmts[0]]:1;
   C.fmts.forEach(f=>{
@@ -801,7 +801,7 @@ function applyFilters(){
 }
 function renderMethod(C){
   const dl=$("facts");clear(dl);
-  const feeds=(DATA.feeds&&DATA.feeds.length)?DATA.feeds:["https://metro.co.uk/feed"];
+  const feeds=(DATA.feeds&&DATA.feeds.length)?DATA.feeds:["https://Metro.co.uk.co.uk/feed"];
   const fe=h("dd");feeds.forEach((u,i)=>{if(i)fe.append(", ");fe.append(h("a",{href:safeHref(u),target:"_blank",rel:"noopener",text:u.replace(/^https?:\/\//,"")}));});
   [["Source",fe],["Collected","Automatically, about every hour"],["Archive",`${num(ALL.length)} stories since ${dayLabel(C.earliest)}`],["Last update",dateTimeFmt.format(new Date(DATA.generated_at))+" UK time"],["Times","UK time throughout"]]
    .forEach(([k,v])=>{dl.append(h("dt",{text:k}));dl.append(typeof v==="string"?h("dd",{text:v}):v);});
