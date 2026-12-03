@@ -216,11 +216,11 @@ table.mx td.tot{color:var(--muted);padding-left:10px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="mark" href="#top">Metro.co.uk Monitor</a>
+  <a class="mark" href="#top">Metro.co.uk Monitor<small>Editorial output monitor</small></a>
   <div class="meta"><span class="status" id="status" role="status">Loading…</span><button class="printbtn" id="print" type="button">Print or save as PDF</button></div>
 </div></header>
 <nav class="nav" aria-label="Sections"><div class="wrap">
-  <a href="#summary" data-s="summary">Summary</a><a href="#output" data-s="output">Output</a><a href="#rhythm" data-s="rhythm">Rhythm</a><a href="#mix" data-s="mix">Mix</a><a href="#format" data-s="format">Format</a><a href="#newsroom" data-s="newsroom">Newsroom</a><a href="#language" data-s="language">Language</a><a href="#archive" data-s="archive">Archive</a><a href="#method" data-s="method">Method</a>
+  <a href="#summary" data-s="summary">Summary</a><a href="#output" data-s="output">Cadence</a><a href="#rhythm" data-s="rhythm">Rhythm</a><a href="#mix" data-s="mix">Mix</a><a href="#format" data-s="format">Format</a><a href="#newsroom" data-s="newsroom">Newsroom</a><a href="#language" data-s="language">Language</a><a href="#archive" data-s="archive">Archive</a><a href="#method" data-s="method">Method</a>
 </div></nav>
 <div class="wrap"><div id="err" hidden></div></div>
 <main id="main" hidden>
@@ -234,7 +234,7 @@ table.mx td.tot{color:var(--muted);padding-left:10px}
     </section>
 
     <section class="s" id="output" aria-labelledby="h-output">
-      <div class="sh"><b>1</b><span>Output</span></div>
+      <div class="sh"><b>1</b><span>Cadence</span></div>
       <h2 id="h-output"></h2><p class="sl" id="sl-output"></p>
       <figure>
         <div class="figh"><span>Stories per day by section</span><div class="toggle" role="group" aria-label="Date range" id="range"><button type="button" data-r="14" aria-pressed="true">14 days</button><button type="button" data-r="30" aria-pressed="false">30 days</button><button type="button" data-r="90" aria-pressed="false">90 days</button></div></div>
@@ -331,7 +331,7 @@ table.mx td.tot{color:var(--muted);padding-left:10px}
         <h2 id="h-method">About this data</h2>
         <p>Every figure comes from Metro.co.uk’s public RSS feed, which anyone can read. The page records headline details only: title, link, publication time, byline, section tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.co.uk.</p>
         <p>Format describes how a story is told, which is separate from the section it sits in. Each story is assigned one format by transparent rules that read the headline and the feed’s tags, and every rule is visible in the archive. Checked against three hand-reviewed samples of 60 to 100 stories, about nine in ten assignments were defensible and about eight in ten matched an editor’s exact call. Stories that sit between formats are placed by the first rule that fits, so treat shares as directional and compare like with like.</p>
-        <p>The feed lists recent stories, so the archive is built by collecting it hourly and the counts show what the feed carries. Treat volumes as a floor and compare like with like, since the same rules apply to every day. Sections come from the feed’s tags, with named shows (EastEnders, Emmerdale, Coronation Street and similar) filed under Soaps and named sports (snooker, boxing, darts, tennis and similar) under Sport.</p>
+        <p>The feed lists recent stories, so the archive is built by collecting it hourly and the counts show what the feed carries. Treat counts as a floor and compare like with like, since the same rules apply to every day. The page describes what is published and makes no judgement that more is better. Its purpose is to show what takes up the most space, what is taking less, and where the mix is changing. Sections come from the feed’s tags, with named shows (EastEnders, Emmerdale, Coronation Street and similar) filed under Soaps and named sports (snooker, boxing, darts, tennis and similar) under Sport.</p>
       </div>
       <dl id="facts"></dl>
     </section>
@@ -436,15 +436,15 @@ const SOAPS=/\b(emmerdale|coronation street|eastenders|hollyoaks|casualty|home a
 const isSoap=s=>sectionOf(s)==="Soaps"||SOAPS.test(T(s));
 const SOAP_BUSINESS=/\b(axes|axed|cancel(?:led|s)?|ratings|renewed|commissioned|schedule|scheduling|moved to|bosses|boss|viewing figures|contract|pay row|salary|investigation|outcome|probe|inquiry|sacked|suspended|complaints?|ofcom)\b/i;
 const REAL_LIFE_SOAP=/\b(star|actor|actress|cast|real-life|pregnan|wife|husband|partner|engaged|engagement|wedding|split|quits|leaves the show|tribute|dies aged|interview|behind the scenes|backstage|dancing|strictly|i[’']m a celeb|bake off)\b/i;
-const HARD_EVENT=/\b(dies|died|dead|death|found dead|killed|murder(?:ed|er)?|manslaughter|guilty|convicted|jailed|sentenced|arrested|charged|stabbed|shot dead|crash|explosion|missing|rape[sd]?|paedophile|sex offender|court|trial|inquest|police|hospital|evacuated|terror|war|hostage|collapses|jobs at risk|redundanc|cyber (attack|incident)|warning issued|yellow (ice|weather) warning|amber warning)\b/i;
+const HARD_EVENT=/\b(dies|died|dead|death|found dead|killed|murder(?:ed|er)?|manslaughter|guilty|convicted|jailed|sentenced|arrested|charged|stabbed|shot dead|crash|explosion|missing|rape[sd]?|paedophile|sex offender|court|trial|inquest|police|hospital|evacuated|terror|war|hostage|collapses|jobs at risk|redundanc|cyber (attack|incident)|warning issued|yellow (ice|weather) warning|amber warning|allegations?|alleged(?:ly)?|accused|accusations?|sexual (?:abuse|assault|harassment|misconduct|offences?)|(?:child )?abuse|abused|harass(?:ed|ment)|grooming|stalking|bail|verdict|lawsuit|sued|suing|fraud|investigation|inquiry|probe|scandal|(?:dodges|avoids|escapes|faces) (?:jail|prison)|remanded|banned from driving|fined)\b/i;
 const PUNDITS=/\b(neville|carragher|shearer|keane|ian wright|redknapp|souness|lineker|rooney|dixon|petit|terry|ferdinand|owen|merson|savage|richards|walcott|crouch|henry)\b/i;
 const SPEECH=/\b(slams?|slammed|hits? back|fires? back|breaks (?:his |her |their )?silence|opens up|admits?|claims?|sets (?:the )?record straight|defends?|blasts?|hailed|dig at|divides|furious|backlash|branded|insists?|responds?|reacts?|reaction|apolog(?:y|ises|ised)|disgusted|mocked|trolled|savage|erupts?|lashes|hits out|reveals|shares|says|names|explains|warns|urges|fears|feels?|felt|wants|demands|accuses|accused|mocks|jokes|hints|teases|addresses|speaks out|speaks|calls? out|calling out|singles out|picks|tips|backs|hails|praises|lauds|slates|criticises|questions|issues? (?:a )?statement|statement|admission|sends? (?:a )?message|baffled|stunned|mortified|shocked|horrified|reels?)\b|\bfans (?:react|are|left|slam|squirm|spot|divided|furious|rave|say|claim|think)|\b(viewers|critics|fans)\b/i;
 const RULES=[
  ["Live coverage","live-blog",s=>/\bLIVE\b/.test(T(s))||/\b(live updates?|live blog|live coverage|as it happened|minute[- ]by[- ]minute)\b/i.test(T(s))],
- ["Opinion and columns","opinion-tag",s=>hasTag(s,/^(opinion|columnists?|Metro.co.uk opinion|reader[’']s feature|games inbox|the sex column|comment)$/i)],
+ ["Opinion and columns","opinion-tag",s=>hasTag(s,/^(opinion|columnists?|metro opinion|reader[’']s feature|games inbox|the sex column|comment)$/i)],
  ["Opinion and columns","opinion-title",s=>/^opinion\s*[:–-]/i.test(T(s))||/\binbox\b/i.test(T(s))||/^[A-Z][a-z]+(?: [A-Z][a-z’'-]+)+ [–—-] (my|the|why|what|how)\b/i.test(T(s))],
  ["Interviews and Q&As","interview-tag",s=>hasTag(s,/^(interview|games interview|interviews)$/i)],
- ["Interviews and Q&As","interview-title",s=>(/\b(interview|q&a|q & a)\b/i.test(T(s))&&!/police interview|in an? (court|police) interview/i.test(T(s)))||/\b(tells|told|speaks to|speaking to|chats to|exclusive: )\s*Metro.co.uk\b/i.test(T(s))],
+ ["Interviews and Q&As","interview-title",s=>(/\b(interview|q&a|q & a)\b/i.test(T(s))&&!/police interview|in an? (court|police) interview/i.test(T(s)))||/\b(tells|told|speaks to|speaking to|chats to|exclusive: )\s*metro\b/i.test(T(s))],
  ["Reviews","review-tag",s=>hasTag(s,/reviews?$/i)],
  ["Reviews","review-title",s=>/\b(review|verdict|reviewed)\b/i.test(T(s))],
  ["Lists and recommendations","list",s=>{const t=T(s);if(/[‘“]\s*best\b|\bbest\b\s*[’”]|\bbest and worst\b/i.test(t)||FIRST_START.test(t)&&!/\bdeals?\b/i.test(t))return false;return /^(the |our |these are the )?(\d+ )?best\b/i.test(t)||/\bthe best\b.{0,60}\b(for|to|in|of|from|you can|still in stock)\b/i.test(t)||/\b\d{1,2} (best|most|worst|biggest|easiest|cheapest|things|ways|reasons|tips|hacks|films|shows|books|games|places|ideas|gifts|recipes|video games|favourite)\b/i.test(t)||/\bthe \d{1,2} (most|best|biggest|worst)\b/i.test(t)||/\branked\b|\branking\b|\bour pick\b|\bwe(’| a)?ve tested\b/i.test(t)||/\b(gift guide|gift ideas|gifts for)\b/i.test(t)||/\btry these\b|\bcriminally overlooked alternatives\b|\balternatives (to|for)\b/i.test(t)||(/^\d{1,2}\s+[A-Za-z]/.test(t)&&!/^\d{1,2}\s+(changes|signs|symptoms)\b/i.test(t)&&/^(Lifestyle|Entertainment|Tech and Gaming|Shopping|Travel|Money|Property)$/.test(sectionOf(s))&&!HARD_EVENT.test(t))}],
@@ -456,6 +456,7 @@ const RULES=[
  ["Hard news","real-death",s=>hasTag(s,/^celebrity deaths$/i)||/\b(dies|died|dead|death|found dead|passes away|funeral|inquest) (aged|at|after|following)\b|\bdies aged\b|\bdeath aged\b|\bpays tribute|\bleads tributes?\b|\bpaid to\b/i.test(T(s))&&!(isSoap(s)&&REAL_LIFE_SOAP.test(T(s))===false&&!hasTag(s,/celebrity deaths/i))],
  ["Previews and spoilers","preview",s=>/\bspoilers?\b|what happens next|what[’']s next|first look|sneak peek|\btrailer\b|\bteaser\b|predicted (line-?up|xi|team)|\bpredictions?\b|\bteam news\b|\bpreview\b/i.test(T(s))||(isSoap(s)&&!REAL_LIFE_SOAP.test(T(s))&&!SOAP_BUSINESS.test(T(s)))||(sportish(s)&&(/\binjury (latest|update|news)\b/i.test(T(s))||/\bahead of .{3,45}\b(vs|v|clash|showdown|derby|tie|fixture)\b/i.test(T(s)))&&!/\b(slams?|claims?|admits?)\b/i.test(T(s)))],
  ["Curiosities and viral","curiosity-tag",s=>hasTag(s,/^(weird|viral|funny)$/i)],
+ ["Hard news","serious-tag",s=>hasTag(s,/^(sexual (harassment|abuse|assault|misconduct)|rape|abuse|child abuse|domestic abuse|domestic violence|allegations?|metoo|#metoo|sexual offences?|stalking|harassment|grooming|police|investigation|inquest|trial|lawsuit|fraud|scandal)$/i)&&!(isSoap(s)&&!hasTag(s,/^(sexual|rape|abuse|child|domestic|harass|stalking|grooming)/i))],
  ["Hard news","hard-event",s=>!isSoap(s)&&sectionOf(s)!=="Lifestyle"&&HARD_EVENT.test(T(s))||hasTag(s,/^(celebrity deaths|crime news|courts?)$/i)&&!isSoap(s)],
  ["Curiosities and viral","survey",s=>/\b(brits|britons)\b.{0,60}\b(admit|reveal|say|think|spend|waste|more likely|use|drink|eat|sending|stocking)\b|\bsurvey\b|\bstudy (finds|shows)\b|\bpoll\b|\b\d{1,3}% of (men|women|brits|britons|people|adults)\b/i.test(T(s))],
  ["Reaction and commentary","reaction",s=>{if(sectionOf(s)==="News")return false;const t=T(s);if(isSoap(s)&&!REAL_LIFE_SOAP.test(t))return false;return SPEECH.test(t)||(sportish(s)&&PUNDITS.test(t))}],
@@ -464,7 +465,7 @@ const RULES=[
  ["Hard news","hard",s=>sectionOf(s)==="News"],
 ];
 function formatOf(s){
-  const ex=hasTag(s,/^(exclusive|Metro.co.uk exclusive)$/i)||/\bexclusive\b/i.test(T(s));
+  const ex=hasTag(s,/^(exclusive|metro exclusive)$/i)||/\bexclusive\b/i.test(T(s));
   for(const [fmt,why,test] of RULES){let ok=false;try{ok=test(s);}catch(e){ok=false;}if(ok)return {format:fmt,why,exclusive:ex};}
   return {format:"Soft news",why:"default",exclusive:ex};
 }
@@ -554,17 +555,18 @@ function renderHero(C){
   const top=C.cats[0],sec=C.cats[1];
   if(C.partial)$("h1").textContent=`Metro.co.uk has published ${plural(C.todayN,"story")} so far today.`;
   else if(!sec)$("h1").textContent=`Metro.co.uk published ${plural(C.total,"story")} in ${periodText(C).replace(/^the /,"the ")}.`;
-  else $("h1").textContent=`Metro.co.uk published ${plural(C.total,"story")} ${C.W.length===7?"this week":"in the period"}, and ${top} and ${sec} produced ${pct(C.cat[top]+C.cat[sec],C.total)}% of them.`;
+  else $("h1").textContent=`${top} and ${sec} made up ${pct(C.cat[top]+C.cat[sec],C.total)}% of Metro.co.uk’s ${plural(C.total,"story")} ${C.W.length===7?"this week":"in the period"}.`;
   $("lede").textContent="A briefing on Metro.co.uk’s published output, compiled from its public RSS feed.";
 
   const k=$("kpis");clear(k);
   const dTotal=C.pw&&C.pwTotal?Math.round((C.total-C.pwTotal)/C.pwTotal*100):null;
   const topCh=C.total?shareChange(C,top):null;
+  const hnShare=pct(C.fmtN["Hard news"]||0,C.total),hnCh=C.total?fmtShareChange(C,"Hard news"):null,tf=C.fmts[0];
   const cells=[
-    ["Stories",C.partial?num(C.todayN):num(C.total),dTotal!=null?[h("span",{text:`${arrow(dTotal)} ${Math.abs(dTotal)}%`})," on the prior week"]:[C.partial?"today so far":`${plural(C.W.length,"full day")}`]],
-    ["Daily average",C.partial?"–":num(C.perDay),[C.partial?"builds with data":`Busiest: ${dayName(C.busiest)} (${num(C.busiestN)})`]],
-    ["Peak hour",C.total?hh(C.peak):"–",[C.total?`${pct(C.core,C.total)}% of stories land 08:00 to 18:00`:"builds with data"]],
-    ["Leading section",C.total?pct(C.cat[top],C.total)+"%":"–",[C.total?top:"", topCh!=null&&topCh!==0?[" · ",h("span",{text:`${arrow(topCh)} ${ptsT(topCh)}`})," on the prior week"]:""]]
+    ["Stories",C.partial?num(C.todayN):num(C.total),[C.partial?"today so far":(dTotal!=null?(dTotal===0?"Level with the prior week":`${Math.abs(dTotal)}% ${dTotal>0?"above":"below"} the prior week`)+` · about ${num(C.perDay)} a day`:`${plural(C.W.length,"full day")} · about ${num(C.perDay)} a day`)]],
+    ["Hard news",C.total?hnShare+"%":"–",[C.total?"of stories":"builds with data",hnCh!=null&&hnCh!==0?[" · ",h("span",{text:`${arrow(hnCh)} ${ptsT(hnCh)}`})," on the prior week"]:""]],
+    ["Leading section",C.total?pct(C.cat[top],C.total)+"%":"–",[C.total?top:"", topCh!=null&&topCh!==0?[" · ",h("span",{text:`${arrow(topCh)} ${ptsT(topCh)}`})," on the prior week"]:""]],
+    ["Leading format",C.total?pct(C.fmtN[tf],C.total)+"%":"–",[C.total?tf:"builds with data"]]
   ];
   cells.forEach(([l,v,d])=>k.append(h("div",{class:"kpi"},h("div",{class:"k",text:l}),h("b",{text:v}),h("div",{class:"d"},d))));
 
@@ -575,16 +577,20 @@ function renderHero(C){
     if(C.W.length>1)v.push(", about ",{b:num(C.perDay)}," a day");
     if(dTotal!=null)v.push(`, ${dTotal===0?"level with":Math.abs(dTotal)+"% "+(dTotal>0?"above":"below")} the prior week`);
     v.push(". ");
-    if(C.pace!=null)v.push(Math.abs(C.pace)<5?"Today is in line with the usual pace.":`Today is ${Math.abs(C.pace)}% ${C.pace>0?"ahead of":"behind"} the usual pace for this time of day.`);
-    else v.push(`${plural(C.todayN,"story")} so far today.`);
-    obs.push(["Volume",v]);
+    v.push(`${plural(C.todayN,"story")} so far today.`);
+    obs.push(["Output",v]);
     const m=[{b:top}," leads with "+pct(C.cat[top],C.total)+"%"];
     if(sec)m.push(", followed by ",{b:sec}," at "+pct(C.cat[sec],C.total)+"%");
     m.push(". ");
     if(C.pw){let big=null;C.cats.forEach(c=>{const d=shareChange(C,c);if(d!=null&&(!big||Math.abs(d)>Math.abs(big.d)))big={c,d};});if(big&&Math.abs(big.d)>=2)m.push(`${big.c} ${big.d>0?"gained":"lost"} ${Math.abs(big.d)} points of share on the prior week.`);else m.push("The mix is stable against the prior week.");}
     obs.push(["Mix",m]);
-    obs.push(["Rhythm",["Output peaks at ",{b:hh(C.peak)},` and ${pct(C.core,C.total)}% of stories land between 08:00 and 18:00. `,C.W.length>1?`${dayName(C.busiest)} was the busiest day (${num(C.busiestN)}).`:""]]);
-    {const t=C.fmts[0],hn=C.fmtN["Hard news"]||0;obs.push(["Format",[{b:t}," is the largest format at "+pct(C.fmtN[t],C.total)+"%. Hard news accounts for ",{b:pct(hn,C.total)+"%"}," of output."]]);}
+    obs.push(["Rhythm",["Publishing is most concentrated at ",{b:hh(C.peak)},` and ${pct(C.core,C.total)}% of stories land between 08:00 and 18:00. `,C.W.length>1?`${dayName(C.busiest)} carried the most stories (${num(C.busiestN)}).`:""]]);
+    {const t=C.fmts[0],hn=C.fmtN["Hard news"]||0;obs.push(["Format",[{b:t}," is the largest format at "+pct(C.fmtN[t],C.total)+"%."].concat(t==="Hard news"?[]:[" Hard news accounts for ",{b:pct(hn,C.total)+"%"}," of output."])]);
+      if(C.pw){const ch=C.fmts.concat(FORMATS.filter(f=>!C.fmts.includes(f)&&C.pwFmt[f])).map(f=>[f,fmtShareChange(C,f)]).filter(x=>x[1]!=null&&x[1]!==0);
+        if(ch.length){ch.sort((a,b)=>b[1]-a[1]);const up=ch[0],dn=ch[ch.length-1],bits=["Against the prior week, "];
+          if(up[1]>0)bits.push({b:up[0]},` gained ${ptsT(up[1])} of share`);
+          if(dn[1]<0)bits.push(up[1]>0?" and ":"",{b:dn[0]},` gave up ${ptsT(dn[1])}`);
+          obs.push(["Shifts",[...bits,"."]]);}}}
     const ents=Object.values(C.authors).sort((a,b)=>b-a);
     obs.push(["Newsroom",C.hasAuthors?[{b:plural(ents.length,"byline")}," contributed. "+(ents.length>=3?`The top three produced ${pct(sum(ents.slice(0,3)),sum(ents))}% of bylined stories.`:"")]:["The feed carries no bylines for this period."]]);
   }
@@ -629,8 +635,8 @@ function drawOutput(C){
 function renderRhythm(C){
   const hd=$("h-rhythm");
   if(!C.total){hd.textContent="The weekly rhythm builds with the archive";$("sl-rhythm").textContent="";}
-  else{hd.textContent=`Output concentrates between 08:00 and 18:00, peaking at ${hh(C.peak)}`;
-    $("sl-rhythm").textContent=`${pct(C.core,C.total)}% of the period’s stories were published in that window.`+(C.W.length>1?` ${dayName(C.busiest)} was the busiest day (${num(C.busiestN)}) and ${dayName(C.quietest)} the quietest (${num(C.quietestN)}).`:"");}
+  else{hd.textContent=`Publishing concentrates between 08:00 and 18:00, most heavily at ${hh(C.peak)}`;
+    $("sl-rhythm").textContent=`${pct(C.core,C.total)}% of the period’s stories were published in that window.`+(C.W.length>1?` ${dayName(C.busiest)} carried the most stories (${num(C.busiestN)}) and ${dayName(C.quietest)} the fewest (${num(C.quietestN)}).`:"");}
   const legend=$("legend");clear(legend);C.cats.forEach(c=>legend.append(h("span",{},h("i",{class:"sw",style:`background:${colourOf(c)}`}),c)));
   const box=$("ribbons");clear(box);
   [today].concat(C.W.slice().reverse().filter(d=>d!==today)).forEach(d=>{
@@ -639,7 +645,7 @@ function renderRhythm(C){
       const show=()=>{const cap=$("caption");clear(cap);cap.append(h("span",{text:s.title}),h("br"),h("small",{text:`${timeFmt.format(s.date)} · ${s.section}${s.author?" · "+s.author:""}`}));};
       a.addEventListener("mouseenter",show);a.addEventListener("focus",show);track.append(a);});
     if(d===today)track.append(h("div",{class:"now",style:`left:${(C.nowHourF/24*100).toFixed(2)}%`,"aria-hidden":"true"}));
-    const n=h("div",{class:"n"},String(list.length));if(!C.partial&&C.W.length>1&&d===C.busiest)n.append(h("small",{text:"peak"}));
+    const n=h("div",{class:"n"},String(list.length));
     box.append(h("div",{class:"rrow"},h("div",{class:"d",text:d===today?"Today":dayLabel(d)}),track,n));
   });
   const axis=$("axis");clear(axis);[0,6,12,18,24].forEach(hr=>axis.append(h("span",{style:`left:${hr/24*100}%`,text:String(hr).padStart(2,"0")})));
@@ -801,7 +807,7 @@ function applyFilters(){
 }
 function renderMethod(C){
   const dl=$("facts");clear(dl);
-  const feeds=(DATA.feeds&&DATA.feeds.length)?DATA.feeds:["https://Metro.co.uk.co.uk/feed"];
+  const feeds=(DATA.feeds&&DATA.feeds.length)?DATA.feeds:["https://metro.co.uk/feed"];
   const fe=h("dd");feeds.forEach((u,i)=>{if(i)fe.append(", ");fe.append(h("a",{href:safeHref(u),target:"_blank",rel:"noopener",text:u.replace(/^https?:\/\//,"")}));});
   [["Source",fe],["Collected","Automatically, about every hour"],["Archive",`${num(ALL.length)} stories since ${dayLabel(C.earliest)}`],["Last update",dateTimeFmt.format(new Date(DATA.generated_at))+" UK time"],["Times","UK time throughout"]]
    .forEach(([k,v])=>{dl.append(h("dt",{text:k}));dl.append(typeof v==="string"?h("dd",{text:v}):v);});
