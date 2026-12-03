@@ -1,10 +1,523 @@
 {
- "generated_at": "2026-12-02T19:23:09.625434Z",
+ "generated_at": "2026-12-03T10:22:28.630263Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 860,
+ "count": 890,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/03/im-always-crying-public-now-help-people-find-perfect-place-sob-29832211/",
+   "title": "I’m always crying in public — now I help people find the perfect place to sob",
+   "published": "2026-12-03T10:04:18Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Barcelona",
+    "TikTok",
+    "Trends",
+    "Women"
+   ],
+   "summary": "An empath's answer to Batman.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/bbc-newsreader-hits-back-online-trolls-called-mutton-dressed-lamb-29833998/",
+   "title": "BBC newsreader hits back at online trolls who called her ‘mutton dressed as lamb’",
+   "published": "2026-12-03T09:40:30Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Sexism"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/jodie-faces-music-coronation-street-unexpected-shona-twist-confirmed-29833754/",
+   "title": "Jodie faces the music in Coronation Street as unexpected Shona twist confirmed",
+   "published": "2026-12-03T08:58:58Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Jodie Ramsey",
+    "Julia Goulding",
+    "Olivia Frances-Brown",
+    "Shona Platt"
+   ],
+   "summary": "That is unexpected!",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/worlds-biggest-tech-giants-issue-extraordinary-warning-do-not-ignore-this-29833926/",
+   "title": "World’s biggest tech giants issue extraordinary warning: ‘Do not ignore this’",
+   "published": "2026-12-03T08:33:09Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "UK",
+    "Artificial Intelligence",
+    "Cybercrime",
+    "Google",
+    "Microsoft"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/michael-owen-makes-prediction-man-utd-relegation-six-pointer-vs-coventry-29833919/",
+   "title": "Michael Owen makes prediction for Man Utd relegation six-pointer against Coventry",
+   "published": "2026-12-03T08:22:36Z",
+   "author": "James Goldman",
+   "categories": [
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/left-im-a-celebrity-2026-third-campmate-axed-public-vote-29833941/",
+   "title": "Who left I’m A Celebrity 2026? Third campmate axed after public vote",
+   "published": "2026-12-03T08:21:01Z",
+   "author": "Andrew Gaudion",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "Ant and Dec",
+    "Ant McPartlin",
+    "Chloe Burrows",
+    "Claire Sweeney",
+    "Declan Donnelly",
+    "I'm A Celebrity",
+    "ITV",
+    "Jack Skipper",
+    "Joanna Page",
+    "Leomie Anderson",
+    "Mariella Frostrup",
+    "Ricky Wilson",
+    "Sharky",
+    "Wayne Rooney"
+   ],
+   "summary": "Meet your new campmates!",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/christa-pikes-lawyers-give-health-update-suffers-psychological-harm-29833903/",
+   "title": "Christa Pike’s lawyers give health update after she suffers ‘psychological harm’",
+   "published": "2026-12-03T08:16:21Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "US",
+    "Christa Pike"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/netflixs-pride-prejudice-will-prove-doubters-wrong-29826809/",
+   "title": "Netflix’s Pride and Prejudice will prove the doubters wrong",
+   "published": "2026-12-03T08:01:00Z",
+   "author": "Asyia Iftikhar",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Emma Corrin",
+    "Jack Lowden",
+    "Netflix"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/thousands-army-reservists-respond-100-000-told-ready-call-up-29833892/",
+   "title": "Thousands of army reservists respond after 100,000 told to be ready for call-up",
+   "published": "2026-12-03T07:43:40Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Armed Forces",
+    "Ministry of Defence"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/our-christmas-lights-famous-this-year-a-warning-men-29831767/",
+   "title": "‘Our Christmas lights are famous – but this year we have a warning for all men’",
+   "published": "2026-12-03T07:31:33Z",
+   "author": "Martyna Wiecha",
+   "categories": [
+    "News",
+    "UK",
+    "Cancer",
+    "Charity",
+    "Christmas"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/hawaii-five-0-boston-public-star-chi-mcbride-dies-unexpectedly-age-65-29833866/",
+   "title": "Hawaii Five-0 and Boston Public star Chi McBride dies ‘unexpectedly’ at age 65",
+   "published": "2026-12-03T07:28:19Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Deaths",
+    "US TV news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/three-things-learned-faltering-arsenal-offer-liverpool-man-city-hope-29833786/",
+   "title": "Three things we learned as wasteful Arsenal leave Mikel Arteta fuming",
+   "published": "2026-12-03T07:00:00Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/luxury-christmas-gifts-make-every-kitchen-look-expensive-29830458/",
+   "title": "Nobody gets excited about socks – these Smeg gifts are guaranteed to impress on Christmas morning",
+   "published": "2026-12-03T07:00:00Z",
+   "author": "Emma North",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts",
+    "cooking",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/three-man-utd-calls-mauricio-pochettino-got-badly-wrong-newcastle-29833810/",
+   "title": "The three Man Utd calls Mauricio Pochettino got badly wrong against Newcastle",
+   "published": "2026-12-03T07:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bryan Mbeumo",
+    "Manchester United",
+    "Matheus Cunha",
+    "Mauricio Pochettino",
+    "Patrick Dorgu",
+    "Premier League",
+    "Youri Tielemans"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/train-firm-inhumanely-culls-440-pigeons-despite-claiming-doesnt-lethal-bird-control-29832236/",
+   "title": "Train firm ‘inhumanely’ culls 440 pigeons despite claiming it doesn’t do ‘lethal bird control’",
+   "published": "2026-12-03T06:00:00Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Animals",
+    "British Transport Police",
+    "London",
+    "Rail"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/im-a-doctor-cold-flu-products-a-complete-waste-money-29832345/",
+   "title": "I’m a doctor — these cold and flu products are a complete waste of money",
+   "published": "2026-12-03T06:00:00Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Money Tips",
+    "NHS",
+    "Winter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/daily-horoscope-december-3-2026-predictions-star-sign-29833410/",
+   "title": "Daily horoscope December 3, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-03T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Read today's horoscope for December 3, 2026, with star sign predictions on confidence, healing, relationships, work and money.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/eastenders-max-turns-serious-lashes-cindy-may-made-a-fatal-mistake-29832747/",
+   "title": "EastEnders’ Max turns serious as he lashes out at Cindy but he may have made a fatal mistake",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Ash Percival",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Cindy Beale",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning",
+    "Michelle Collins"
+   ],
+   "summary": "She’s bound to use it to her advantage.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/denise-collapses-transported-past-mystical-journey-29832657/",
+   "title": "EastEnders’ Denise collapses – and is transported to the past in mystical journey",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Ash Percival",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Scott Maslen"
+   ],
+   "summary": "The special episode takes us to an alternative reality.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/missing-predator-abigail-torments-dee-dee-hollyoaks-a-major-decision-29832141/",
+   "title": "Missing predator Abigail torments Dee Dee in Hollyoaks into a major decision",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Brooke Vincent"
+   ],
+   "summary": "The moment of truth.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/betsy-caught-two-loves-coronation-street-brody-explaining-29820451/",
+   "title": "Betsy is caught between two loves in Coronation Street and Brody has some explaining to do",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Maisie Spackman",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Betsy Swain",
+    "Brody Michaelis",
+    "Dylan Wilson"
+   ],
+   "summary": "There are two men vying for Betsy's affections.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/killer-ross-destroys-beloved-coronation-street-characters-reign-terror-29820767/",
+   "title": "‘Killer’ Ross destroys beloved Coronation Street characters in reign of terror",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Gary Windass",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Maria Connor",
+    "Mikey North",
+    "Ross Wilkes",
+    "Samia Longchambon",
+    "Tyrone Dobbs"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/mikey-north-reveals-violent-record-broken-coronation-street-29820791/",
+   "title": "Mikey North reveals violent record he has broken on Coronation Street",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Maria Connor",
+    "Mikey North",
+    "Ross Wilkes",
+    "Samia Longchambon"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/cleo-brought-jensons-murder-hollyoaks-unexpected-person-29832298/",
+   "title": "Cleo brought down over Jenson’s murder in Hollyoaks by very unexpected person",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Cleo McQueen",
+    "Danny Mac",
+    "Dodger Savage",
+    "Jorgie Porter",
+    "Nadine Mulkerrin",
+    "Theresa McQueen"
+   ],
+   "summary": "The walls close in.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/toms-christmas-death-confirmed-emmerdale-enemies-unite-end-29819806/",
+   "title": "Tom’s Christmas death ‘confirmed’ in Emmerdale as enemies unite to end him forever",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "No-one wants him around.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/liam-mystery-deepens-emmerdales-chas-hits-upon-a-worrying-clue-29832343/",
+   "title": "The Liam mystery deepens as Emmerdale’s Chas hits upon a worrying clue",
+   "published": "2026-12-02T23:59:00Z",
+   "author": "Katie Baillie",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chas Dingle",
+    "Jonny McPherson",
+    "Liam Cavanagh",
+    "Lucy Pargeter"
+   ],
+   "summary": "Will the truth come to light?",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/gary-neville-fears-two-man-utd-stars-already-wrong-side-mauricio-pochettino-29833756/",
+   "title": "Gary Neville fears Mauricio Pochettino already has a problem with two Man Utd stars",
+   "published": "2026-12-02T23:38:52Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/mauricio-pochettino-told-axe-struggling-52million-man-utd-flop-29833788/",
+   "title": "Mauricio Pochettino told to axe struggling £52million Man Utd flop",
+   "published": "2026-12-02T23:01:44Z",
+   "author": "James Goldman",
+   "categories": [
+    "Sport",
+    "Leny Yoro",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/coronation-street-star-confirms-lucy-15-will-kill-mum-murder-29832160/",
+   "title": "Coronation Street star confirms if Lucy, 15, will kill again after mum murder",
+   "published": "2026-12-02T21:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Sally Dynevor",
+    "Sally Metcalfe",
+    "Tim Metcalfe"
+   ],
+   "summary": "It's a slippery slope...",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/christina-dead-vicious-attack-coronation-street-spoilers-reveal-happens-next-29832449/",
+   "title": "Christina ‘dead’ in vicious attack as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-02T21:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Amy Robbins",
+    "Anya Dewin",
+    "Christina Boyd",
+    "Lucy Parkinson"
+   ],
+   "summary": "The aftermath of the killer confession - and things get worse.",
+   "image": null,
+   "first_seen": "2026-12-03T10:22:28.630263Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/02/mikel-arteta-stands-brentford-vs-arsenal-29833661/",
    "title": "Why Mikel Arteta is in the stands for Brentford vs Arsenal",
