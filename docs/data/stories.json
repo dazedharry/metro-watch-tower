@@ -1,10 +1,186 @@
 {
- "generated_at": "2026-12-04T16:06:04.598356Z",
+ "generated_at": "2026-12-04T23:21:02.715138Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 961,
+ "count": 971,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/04/loose-women-star-lisa-maxwells-daughters-cause-death-revealed-29836766/",
+   "title": "Lisa Maxwell’s daughter’s cause of death revealed after passing away suddenly",
+   "published": "2026-12-04T19:56:48Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Loose Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/whole-truth-lucys-mums-death-coronation-street-spoilers-reveal-happens-next-29835593/",
+   "title": "The real truth about Lucy’s mum’s death as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-04T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Amy Robbins",
+    "Anya Dewin",
+    "Christina Boyd",
+    "DS Lisa Connor-Swain",
+    "Lucy Parkinson",
+    "Vicky Myers"
+   ],
+   "summary": "The whole truth at last.",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/kammy-exit-fears-amid-toms-horror-plan-get-rid-emmerdale-spoilers-reveal-next-29835499/",
+   "title": "Kammy exit fears amid Tom’s grisly plan to get rid of him as Emmerdale spoilers reveal what’s next",
+   "published": "2026-12-04T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Kammy Hadiq",
+    "Shebz Miah",
+    "Tom King"
+   ],
+   "summary": "Say it ain't so!",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/mum-awarded-12million-lottery-jackpot-six-months-ticket-binned-29836722/",
+   "title": "Mum awarded £12,000,000 Lottery jackpot – six months after her ticket was binned",
+   "published": "2026-12-04T18:33:44Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Lottery"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/house-games-viewers-stitches-question-james-acasters-ex-girlfriend-29836417/",
+   "title": "House of Games viewers in stitches over question for James Acaster’s ex-girlfriend",
+   "published": "2026-12-04T18:00:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "James Acaster"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/tried-a-sex-swing-first-time-cringe-worthy-30-minutes-life-29835629/",
+   "title": "I tried a sex swing for the first time — the most cringe-worthy 30 minutes of my life",
+   "published": "2026-12-04T18:00:00Z",
+   "author": "Sydney Summers",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "fetish",
+    "First Person",
+    "Sex tips"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/man-utd-handed-transfer-boost-liverpool-pull-race-sign-top-target-29836572/",
+   "title": "Man Utd handed transfer boost as Liverpool pull out of race to sign top target",
+   "published": "2026-12-04T17:24:59Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Liverpool FC",
+    "Liverpool Transfer News",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Newcastle United",
+    "Newcastle United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/sex-pest-plumber-said-spank-customer-jailed-wife-40-years-watches-29836596/",
+   "title": "Sex pest plumber who said he’d spank customer jailed as wife of 40 years watches",
+   "published": "2026-12-04T17:05:37Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/alan-shearers-premier-league-predictions-including-tottenham-vs-arsenal-2-29836458/",
+   "title": "Alan Shearer’s Premier League predictions including Tottenham vs Arsenal",
+   "published": "2026-12-04T16:50:33Z",
+   "author": "Alan Shearer",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alan Shearer",
+    "Arsenal",
+    "Aston Villa",
+    "Brentford FC",
+    "Brighton & Hove Albion",
+    "Chelsea FC",
+    "Coventry City",
+    "Crystal Palace",
+    "Everton",
+    "Liverpool FC",
+    "Manchester City FC",
+    "Manchester United",
+    "Newcastle United",
+    "Premier League",
+    "Sunderland FC",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/top-five-cities-world-size-matters-29834303/",
+   "title": "The top five cities in the world where size matters the most",
+   "published": "2026-12-04T16:22:21Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Gay",
+    "grindr"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T23:21:02.715138Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/04/mauricio-pochettino-sends-warning-furious-andrey-santos-two-man-utd-stars-29836437/",
    "title": "Mauricio Pochettino sends warning to ‘furious’ Andrey Santos and two Man Utd stars",
@@ -77,7 +253,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/04/nursery-worker-squirted-two-year-old-girl-water-ripped-drawing-29836213/",
-   "title": "Nursery worker squirted two-year-old girl with water and ripped up her drawing",
+   "title": "Nursery workers spent three hours tormenting crying two-year-old girl",
    "published": "2026-12-04T14:19:03Z",
    "author": "Sam Corbishley",
    "categories": [
@@ -222,7 +398,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/04/dexter-obsessed-student-murdered-woman-kill-room-jailed-25-years-29835963/",
-   "title": "Dexter-obsessed student who murdered woman in ‘kill room’ jailed for 25 years",
+   "title": "Inside the plastic-lined ‘kill room’ where smirking Dexter fan murdered woman",
    "published": "2026-12-04T12:43:29Z",
    "author": "Sam Corbishley",
    "categories": [
@@ -238,7 +414,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/04/uks-best-boss-spslashes-150-000-completely-ott-christmas-staff-29835833/",
-   "title": "UK’s ‘best boss’ spslashes out £150,000 on ‘completely OTT’ Christmas for staff",
+   "title": "UK’s ‘best boss’ splashes out £150,000 on ‘completely OTT’ Christmas for staff",
    "published": "2026-12-04T12:19:03Z",
    "author": "Sam Corbishley",
    "categories": [
