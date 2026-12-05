@@ -1,10 +1,378 @@
 {
- "generated_at": "2026-12-05T04:31:07.109072Z",
+ "generated_at": "2026-12-05T14:30:39.570665Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 978,
+ "count": 1000,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/05/premier-league-explain-chelsea-denied-two-penalties-liverpool-29836955/",
+   "title": "Premier League explain why Chelsea were denied two penalties against Liverpool",
+   "published": "2026-12-05T14:11:01Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Danny Welbeck",
+    "Joe Cole",
+    "Liverpool FC",
+    "Milos Kerkez",
+    "Premier League",
+    "Virgil van Dijk"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/im-a-celebritys-aj-odudu-reunites-mariella-frostrup-jungle-exit-29836940/",
+   "title": "I’m a Celebrity’s AJ Odudu reunites with Mariella Frostrup after jungle exit",
+   "published": "2026-12-05T13:05:07Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "Ant McPartlin",
+    "Chloe Burrows",
+    "Claire Sweeney",
+    "Declan Donnelly",
+    "Joanna Page",
+    "Leigh Francis",
+    "Mariella Frostrup",
+    "Ricky Wilson",
+    "Sharky",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/man-utd-protestors-block-team-bus-leaving-training-ground-try-postpone-game-29836948/",
+   "title": "Man Utd vs Coventry DELAYED as protestors block team bus from leaving training ground",
+   "published": "2026-12-05T13:03:46Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/is-casualty-on-tonight-when-its-back-and-next-on-tv-confirmed-11-29835882/",
+   "title": "Is Casualty on tonight? When it’s back and next on TV confirmed",
+   "published": "2026-12-05T13:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Casualty",
+    "Soaps",
+    "BBC",
+    "Elinor Lawless",
+    "Flynn Byron",
+    "Olly Rix",
+    "Stevie Nash"
+   ],
+   "summary": "The wait continues!",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/iran-quickly-backtracks-claiming-shot-us-f-16-hormuz-29836899/",
+   "title": "Iran quickly backtracks after claiming it shot down US F-16 over Hormuz",
+   "published": "2026-12-05T12:58:22Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "World",
+    "Donald Trump",
+    "Iran",
+    "Iran war"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/man-utd-consider-recalling-wonderkid-loan-amid-relegation-battle-29836915/",
+   "title": "Man Utd consider recalling wonderkid from loan amid relegation battle",
+   "published": "2026-12-05T12:46:57Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chido Obi-Martin",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/fiance-accidentally-went-a-penis-shaming-event-29805083/",
+   "title": "My fiancé and I accidentally went to a penis-shaming event",
+   "published": "2026-12-05T12:00:00Z",
+   "author": "A.M. Cherrier",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "First Person",
+    "Relationships",
+    "So, How Did It Go?"
+   ],
+   "summary": "I’d been looking for a women-centered event, and had accidentally found myself somewhere that felt more anti-men.",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/joao-pedro-return-date-revealed-chelsea-star-misses-liverpool-game-29836906/",
+   "title": "Joao Pedro return date revealed as Chelsea star misses Liverpool game",
+   "published": "2026-12-05T11:24:50Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Joao Pedro",
+    "Liverpool FC",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/mi6-chief-warns-britain-buckle-up-ai-attacks-russia-29836900/",
+   "title": "MI6 chief warns Britain to ‘buckle up’ for more AI attacks from Russia",
+   "published": "2026-12-05T11:17:52Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/woman-wheelchair-dies-hit-taxi-29836887/",
+   "title": "Woman in wheelchair dies after being hit by taxi",
+   "published": "2026-12-05T10:31:22Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Death",
+    "Glasgow",
+    "Scotland"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/man-utd-target-would-love-join-mauricio-pochettinos-side-25m-january-deal-29836886/",
+   "title": "Man Utd target ‘would love’ to join Mauricio Pochettino’s side in £25m January deal",
+   "published": "2026-12-05T10:20:13Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/brits-abandoned-glamorous-drinking-staple-70s-im-bringing-back-29832895/",
+   "title": "Brits abandoned the most glamorous drinking staple of the 70s, but I’m bringing it back",
+   "published": "2026-12-05T10:00:00Z",
+   "author": "Robertson Buckhaven",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "70s nostalgia",
+    "Alcohol",
+    "Drink Up",
+    "Drinks",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/humans-face-extinction-years-without-ai-safeguards-anthropic-investor-warns-29836876/",
+   "title": "Humans face ‘extinction in years’ without AI safeguards, Anthropic investor warns",
+   "published": "2026-12-05T09:51:08Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "Tech",
+    "Andy Burnham",
+    "Artificial Intelligence",
+    "BBC"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/ex-police-call-handler-behind-nasty-false-sir-david-jason-claims-29836867/",
+   "title": "Ex-police call handler behind ‘nasty and false’ Sir David Jason claims",
+   "published": "2026-12-05T09:47:33Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Crime News",
+    "David Jason"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/lauren-marks-affair-exposed-eastenders-peter-makes-shock-discovery-29832807/",
+   "title": "Lauren and Mark’s affair ‘exposed’ in EastEnders as Peter makes shock discovery",
+   "published": "2026-12-05T09:00:00Z",
+   "author": "Ash Percival",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Lauren Branning",
+    "Mark Fowler Jr",
+    "Peter Beale",
+    "Stephen Aaron-Sipple"
+   ],
+   "summary": "It won’t stay a secret forever…",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/gary-faces-death-past-coronation-street-villain-29823680/",
+   "title": "Gary faces death as past Coronation Street villain stages terrifying return",
+   "published": "2026-12-05T09:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Mikey North",
+    "Ross Wilkes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/man-jailed-murder-victim-put-coma-got-lung-cancer-died-29836862/",
+   "title": "Man jailed for murder after victim he put into coma got lung cancer and died",
+   "published": "2026-12-05T08:31:17Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/i-star-netflixs-pride-prejudice-olivia-colman-made-cry-set-29820526/",
+   "title": "‘I star in Netflix’s Pride and Prejudice – Olivia Colman made me cry on set’",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Asyia Iftikhar",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Emma Corrin",
+    "Olivia Colman"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/full-list-lloyds-halifax-banks-shutting-this-month-2027-2-29832355/",
+   "title": "Full list of Lloyds and Halifax banks shutting this month and into 2027",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Banking",
+    "Halifax",
+    "Lloyds Banking Group",
+    "Store Closures"
+   ],
+   "summary": "Lloyds Banking Group has confirmed plans to shut 250 locations across its banking network, including Halifax and the Bank of Scotland, throughout 2026 and 2027.",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/115-000-birmingham-studio-apartment-scares-men-29831525/",
+   "title": "What I Own: My £115,000 Birmingham studio apartment scares men",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Interiors",
+    "Property Prices",
+    "What I Own"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/best-christmas-gifts-kids-personalised-jellycats-disney-lego-29813919/",
+   "title": "The best Christmas gifts for kids this year, from Jellycat and LEGO to Bitzee",
+   "published": "2026-12-05T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/rhod-gilbert-reveals-side-effect-cancer-treatment-now-going-away-29836000/",
+   "title": "Rhod Gilbert reveals bizarre side effect of cancer treatment that’s only now going away",
+   "published": "2026-12-05T07:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Cancer",
+    "Rhod Gilbert"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T14:30:39.570665Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/05/daily-horoscope-december-5-2026-predictions-star-sign-29836567/",
    "title": "Daily horoscope December 5, 2026: Today’s predictions for your star sign",
