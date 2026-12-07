@@ -1,10 +1,462 @@
 {
- "generated_at": "2026-12-07T03:37:31.138137Z",
+ "generated_at": "2026-12-07T15:44:26.831085Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1051,
+ "count": 1079,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/07/bbcs-laura-kuenssberg-blasted-disgusting-meghan-markle-tweet-29839191/",
+   "title": "BBC’s Laura Kuenssberg blasted for ‘disgusting’ Meghan Markle tweet",
+   "published": "2026-12-07T15:38:07Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Laura Kuenssberg",
+    "Meghan Markle Duchess of Sussex",
+    "Robert Jenrick"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/best-worst-christmas-chocolates-shrinkflation-29838409/",
+   "title": "The best and worst Christmas chocolates for shrinkflation, from Quality Street to Celebrations",
+   "published": "2026-12-07T15:36:42Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Cadbury",
+    "Chocolate",
+    "Christmas",
+    "Climate Change",
+    "Cost of Living",
+    "Mars"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/people-really-think-banning-traffic-londons-regent-street-29838845/",
+   "title": "What do people really think about banning traffic from London’s Regent Street?",
+   "published": "2026-12-07T15:16:00Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "London",
+    "Sadiq Khan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/mauricio-pochettino-reveals-kobbie-mainoo-injury-blow-ahead-man-utd-vs-rb-leipzig-29839001/",
+   "title": "Mauricio Pochettino reveals Kobbie Mainoo injury blow ahead of Man Utd vs RB Leipzig",
+   "published": "2026-12-07T15:14:03Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "Champions League",
+    "Crystal Palace",
+    "Kobbie Mainoo",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/enzo-maresca-responds-transfer-speculation-erling-haaland-will-leave-man-city-29839009/",
+   "title": "Enzo Maresca responds to transfer speculation Erling Haaland will leave Man City",
+   "published": "2026-12-07T14:44:35Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/family-man-died-apricot-kernel-poisoning-calls-uk-ban-29838542/",
+   "title": "Family of man who died from apricot kernel poisoning calls for UK ban",
+   "published": "2026-12-07T14:36:37Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Health News",
+    "Inquest"
+   ],
+   "summary": "He wants UK to bring a ban on apricot kernel food supplements.",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/get-a-free-christmas-tree-moving-house-festive-shutdown-29838939/",
+   "title": "You could get a free Christmas tree if you’re moving house before the festive shutdown",
+   "published": "2026-12-07T14:33:24Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/new-search-mh370-focuses-one-area-may-finally-solve-mystery-29838711/",
+   "title": "New search for MH370 focuses on one area and may finally solve mystery",
+   "published": "2026-12-07T13:55:40Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "World",
+    "Malaysia Airlines flight MH370"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/",
+   "title": "Bizarre story of giant Christmas goat which has been burned, run over and shot",
+   "published": "2026-12-07T13:53:04Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "Weird",
+    "Christmas",
+    "Sweden",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/brits-spend-a-month-free-time-admin-every-year-29838534/",
+   "title": "Brits spend more than a month of their free time doing admin every year",
+   "published": "2026-12-07T13:29:47Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "News",
+    "UK",
+    "Artificial Intelligence",
+    "London",
+    "Samsung"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/wayne-rooney-breaks-huge-im-a-celebrity-record-set-win-29838728/",
+   "title": "Wayne Rooney breaks huge I’m A Celebrity record before he’s ‘set to win’",
+   "published": "2026-12-07T12:44:44Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Coleen Rooney",
+    "I'm A Celebrity",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/antonio-nusa-85million-star-can-spark-arsenals-attack-back-life-29838448/",
+   "title": "Antonio Nusa – The £85million star who can spark Arsenal’s attack back to life",
+   "published": "2026-12-07T12:42:28Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Leipzig",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/everyone-london-wearing-a-union-jack-beanie-29838178/",
+   "title": "Why is everyone in London wearing a Union Jack beanie?",
+   "published": "2026-12-07T12:23:03Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "England",
+    "Fashion",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/major-hollyoaks-exit-star-leaves-10-years-29838589/",
+   "title": "Major Hollyoaks exit as star leaves after 10 years",
+   "published": "2026-12-07T12:21:30Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Malique Thompson-Dwyer",
+    "Prince McQueen"
+   ],
+   "summary": "A shock goodbye.",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/tiktoker-livestreams-wrecking-hotel-thought-housing-migrants-29838080/",
+   "title": "TikToker livestreams himself wrecking hotel he thought was housing migrants",
+   "published": "2026-12-07T12:16:55Z",
+   "author": "Millie Bowles",
+   "categories": [
+    "News",
+    "UK",
+    "Immigration",
+    "Kent",
+    "Racism",
+    "TikTok"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/man-utd-furious-premier-league-receiving-leny-yoro-injury-update-29838619/",
+   "title": "Man Utd furious with Premier League after receiving Leny Yoro injury update",
+   "published": "2026-12-07T12:12:23Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Leny Yoro",
+    "Manchester United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/mum-ordered-get-off-train-couldnt-fold-buggy-i-felt-like-a-criminal-29838502/",
+   "title": "Mum ordered to get off train because she couldn’t fold pram: ‘I felt like a criminal’",
+   "published": "2026-12-07T12:04:30Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Families",
+    "Lifestyle",
+    "Derbyshire",
+    "Mums",
+    "Parenting"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebritys-ade-adepitan-suffered-secret-horror-accident-jungle-29838541/",
+   "title": "I’m A Celebrity’s Ade Adepitan suffered secret horror accident in jungle",
+   "published": "2026-12-07T12:00:07Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Ade Adepitan",
+    "I'm A Celebrity",
+    "ITV"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/strictly-come-dancing-viewers-demand-answers-delta-goodrems-death-stare-29838467/",
+   "title": "Strictly Come Dancing viewers demand answers after Delta Goodrem’s ‘death stare’",
+   "published": "2026-12-07T11:35:10Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Delta Goodrem",
+    "Kai Widdrington",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/emmanuel-petit-tells-80million-arsenal-target-snub-man-utd-transfer-29838403/",
+   "title": "Emmanuel Petit tells €80million Arsenal target to snub Man Utd transfer",
+   "published": "2026-12-07T11:10:21Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/gary-lineker-urges-mikel-arteta-drop-frustrating-arsenal-star-max-dowman-29838283/",
+   "title": "Gary Lineker urges Mikel Arteta to drop ‘frustrating’ Arsenal star for Max Dowman",
+   "published": "2026-12-07T10:44:52Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Gary Lineker",
+    "Max Dowman",
+    "Mikel Arteta",
+    "Noni Madueke",
+    "Premier League",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/alison-hammond-denies-following-accounts-calling-harm-princess-wales-29838279/",
+   "title": "Alison Hammond denies following accounts ‘calling for harm against Princess of Wales’",
+   "published": "2026-12-07T10:21:14Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Alison Hammond",
+    "Catherine, Princess of Wales"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/russell-brand-sends-bizarre-letter-seagulls-daughter-prison-29838130/",
+   "title": "Russell Brand sends bizarre letter about seagulls to daughter from prison",
+   "published": "2026-12-07T10:05:29Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/archie-lilibets-rarely-heard-american-accents-shared-sweet-clip-29838099/",
+   "title": "Archie and Lilibet wish listeners a ‘Merry Christmas’ in American accents on Meghan’s radio show",
+   "published": "2026-12-07T09:46:39Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Meghan Markle Duchess of Sussex",
+    "Meghan Markle family",
+    "Prince Archie",
+    "Prince Harry",
+    "Princess Lilibet"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-fans-blast-mariella-frostrup-doubling-aj-odudu-racism-row-29838153/",
+   "title": "I’m A Celebrity fans blast Mariella Frostrup for doubling down on AJ Odudu racism row",
+   "published": "2026-12-07T09:46:12Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "ITV",
+    "Mariella Frostrup"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/ian-wright-demands-arsenal-get-done-sign-85m-star-january-window-29838129/",
+   "title": "Ian Wright demands Arsenal ‘get it done’ and sign £85m star in January transfer window",
+   "published": "2026-12-07T09:44:33Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Ian Wright",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/mesmerising-uk-unesco-site-will-become-official-wedding-venue-2027-29838125/",
+   "title": "Stonehenge to become an official wedding venue in 2027 — but there’s a catch",
+   "published": "2026-12-07T09:16:38Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Marriage",
+    "Stonehenge",
+    "Weddings"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/tiger-that-killed-two-people-loose-escaping-zoo-29838134/",
+   "title": "Tiger that ‘killed two people’ on the loose after escaping zoo",
+   "published": "2026-12-07T09:11:19Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "World",
+    "Animals",
+    "India",
+    "Tiger"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T15:44:26.831085Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/07/daily-horoscope-december-7-2026-predictions-star-sign-29836569/",
    "title": "Daily horoscope December 7, 2026: Today’s predictions for your star sign",
