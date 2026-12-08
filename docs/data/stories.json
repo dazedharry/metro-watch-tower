@@ -1,10 +1,540 @@
 {
- "generated_at": "2026-12-07T15:44:26.831085Z",
+ "generated_at": "2026-12-08T05:11:36.697105Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1079,
+ "count": 1109,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/08/best-christmas-candles-make-home-smell-festive-a-budget-29791610/",
+   "title": "From M&S to Asda – the best Christmas candles to make your home smell festive on a budget",
+   "published": "2026-12-08T04:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts",
+    "dream home"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/daily-horoscope-december-8-2026-predictions-star-sign-29839671/",
+   "title": "Daily horoscope December 8, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-08T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December , 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/abigails-true-nature-plain-sight-hollyoaks-moves-dee-dee-family-christmas-29838878/",
+   "title": "Abigail’s true nature in plain sight in Hollyoaks as she moves in on Dee Dee at family Christmas",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Brooke Vincent"
+   ],
+   "summary": "Truly twisted.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/emmerdale-stars-return-confirmed-kim-tate-a-big-shock-29837710/",
+   "title": "Emmerdale star’s return ‘confirmed’ as Kim Tate is in for a big shock",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Claire King",
+    "Joe Tate",
+    "Kim Tate",
+    "Ned Porteous"
+   ],
+   "summary": "A big shock in store for Kim.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/maxs-downfall-rocks-eastenders-shots-are-fired-four-special-episodes-29837874/",
+   "title": "Max’s downfall rocks EastEnders as shots ‘are fired’ in four special episodes",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Cindy Beale",
+    "Danny Dyer",
+    "Jake Wood",
+    "Janine Butcher",
+    "Kat Slater",
+    "Kellie Bright",
+    "Lauren Branning",
+    "Linda Carter",
+    "Max Branning",
+    "Mick Carter",
+    "Oscar Branning"
+   ],
+   "summary": "Time to pay, Max.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/emmerdale-confirms-christmas-day-death-peril-rocks-village-29837574/",
+   "title": "Emmerdale ‘confirms’ Christmas Day death as peril rocks the village",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps"
+   ],
+   "summary": "The Grim Reaper comes calling this Christmas.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/carlas-factory-fate-confirmed-coronation-street-may-idris-29829715/",
+   "title": "Carla’s factory fate confirmed in Coronation Street – and it may all be over for Idris",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alison King",
+    "Brody Michaelis",
+    "Carla Connor-Swain",
+    "Idris Nazir",
+    "Junade Khan"
+   ],
+   "summary": "The war is on.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/debbies-tragic-end-nigh-coronation-street-health-suddenly-shatters-29829584/",
+   "title": "Debbie’s tragic end is nigh in Coronation Street as her health suddenly shatters",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Abi Webster",
+    "Carl Webster",
+    "Debbie Webster",
+    "Jonathan Howard",
+    "Ronnie Bailey",
+    "Sally Carman-Duttine",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "Utterly devastating.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/lucas-hit-devastating-news-ex-dillon-hollyoaks-takes-action-29837982/",
+   "title": "Lucas hit with devastating news about ex Dillon in Hollyoaks – and he takes action",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Dillon Ray",
+    "Lucas Hay",
+    "Nathaniel Dass",
+    "Oscar Curtis"
+   ],
+   "summary": "He is knocked for six.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/christmas-day-terror-coronation-street-sally-tim-face-a-horrifying-outcome-29828774/",
+   "title": "Christmas Day terror in Coronation Street as Sally and Tim face a horrifying outcome",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Anya Dewin",
+    "Joe Duttine",
+    "Lucy Parkinson",
+    "Sally Dynevor",
+    "Sally Metcalfe",
+    "Tim Metcalfe"
+   ],
+   "summary": "Not a Merry Christmas.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/janine-returns-eastenders-major-christmas-twist-mick-truth-exposed-29837821/",
+   "title": "Janine returns to EastEnders for major Christmas twist as Mick truth is ‘exposed’",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Charlie Brooks",
+    "Danny Dyer",
+    "Jake Wood",
+    "Janine Butcher",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning",
+    "Mick Carter"
+   ],
+   "summary": "The truth catches up with Max.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/three-iconic-eastenders-families-implode-chaotic-christmas-showdown-29837811/",
+   "title": "Three iconic EastEnders families implode in chaotic Christmas showdown",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Ian Beale",
+    "Lauren Branning",
+    "Linda Carter",
+    "Mark Fowler Jr",
+    "Max Branning"
+   ],
+   "summary": "Turkey with a side order of lies, deceit and secrets.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/belles-horror-emmerdale-tom-springs-action-final-dangerous-act-29837640/",
+   "title": "Belle’s horror in Emmerdale as Tom springs into action for final dangerous act",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-2026-winner-lost-words-crowned-king-jungle-29838733/",
+   "title": "I’m A Celebrity 2026 winner lost for words after being crowned King of the Jungle",
+   "published": "2026-12-07T22:38:45Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-fans-stunned-wayne-rooney-completes-hardest-trial-ever-29839688/",
+   "title": "I’m A Celebrity fans stunned after Wayne Rooney completes ‘one of the hardest trials ever’",
+   "published": "2026-12-07T22:03:32Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "ITV",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/cindy-crawford-speaks-heartbreak-first-time-since-son-presleys-death-aged-27-29839684/",
+   "title": "Cindy Crawford speaks of heartbreak for the first time since son Presley’s death aged 27",
+   "published": "2026-12-07T20:46:58Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Celebrity Deaths",
+    "Cindy Crawford"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/police-officers-mocked-sketch-thieves-broke-89-year-olds-home-29839670/",
+   "title": "Police officers mocked over sketch of ‘thieves’ who broke into 89-year-old’s home",
+   "published": "2026-12-07T20:31:14Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Crime News",
+    "Germany"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/tv-legend-50-years-life-complete-cast-eastenders-29837997/",
+   "title": "TV legend of 50 of years’ ‘life is complete’ as he is cast in EastEnders",
+   "published": "2026-12-07T20:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Ben Wadey",
+    "Laura Doddington",
+    "Nicola Mitchell"
+   ],
+   "summary": "His ultimate role after half a century?",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/joe-left-die-thea-attack-emmerdale-spoilers-reveal-happens-next-29838765/",
+   "title": "Joe ‘left to die’ after Thea attack as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-07T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Joe Tate",
+    "Ned Porteous"
+   ],
+   "summary": "An ambulance is summoned.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/this-londons-skyline-look-2040-new-plans-finally-approved-29839639/",
+   "title": "This is how London’s skyline could look in 2040 after new plans are finally approved",
+   "published": "2026-12-07T19:00:37Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/arsenal-chelsea-man-utd-learn-fa-cup-third-round-opponents-29839643/",
+   "title": "Arsenal, Chelsea and Man Utd learn FA Cup third round opponents",
+   "published": "2026-12-07T18:59:06Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Chelsea FC",
+    "FA Cup",
+    "Leeds United",
+    "Manchester City FC",
+    "Manchester United",
+    "Newcastle United",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/major-cliff-shocker-neds-huge-secret-exposed-eastenders-spoilers-reveal-next-29839465/",
+   "title": "Major Cliff shocker and Ned’s huge secret exposed as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-07T18:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "Picking our jaws up off the floor.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/viewers-getting-surprisingly-thirsty-amanda-seyfrieds-crusty-lips-29838655/",
+   "title": "Viewers are getting surprisingly thirsty over Amanda Seyfried’s crusty lips",
+   "published": "2026-12-07T18:20:33Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/matthew-kelly-joins-eastenders-29839068/",
+   "title": "Who is Matthew Kelly as he joins EastEnders?",
+   "published": "2026-12-07T18:15:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "The well-known star and TV presenter has made his Walford debut.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/prisoner-escapes-jail-swapping-places-daughter-15-family-visit-29839581/",
+   "title": "Prisoner escapes jail by swapping places with her daughter, 15, during family visit",
+   "published": "2026-12-07T18:13:40Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Belgium",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/old-trafford-will-host-nations-league-final-instead-wembley-29839517/",
+   "title": "Why Old Trafford will host Nations League final instead of Wembley",
+   "published": "2026-12-07T18:07:51Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "England men's football team",
+    "Everton",
+    "France football team",
+    "Manchester United",
+    "Nations League",
+    "Norway",
+    "Old Trafford Stadium",
+    "Sam Fender",
+    "Spain football team",
+    "Wembley Stadium"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/erling-haaland-sends-clear-message-arsenal-under-fire-star-29839446/",
+   "title": "Erling Haaland sends clear message to Arsenal over under-fire star",
+   "published": "2026-12-07T18:05:26Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Erling Haaland",
+    "Martin Odegaard"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/won-im-a-celebrity-full-list-winners-ahead-2026-final-29838813/",
+   "title": "Who has won I’m A Celebrity before? Full list of winners ahead of 2026 final",
+   "published": "2026-12-07T18:00:00Z",
+   "author": "Robert Oliver",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "00s nostalgia",
+    "Charlie Brooks",
+    "Christopher Biggins",
+    "Danny Jones",
+    "Danny Miller",
+    "Dougie Poynter",
+    "Georgia Toffolo",
+    "I'm A Celebrity",
+    "ITV"
+   ],
+   "summary": "Every King and Queen of the Jungle.",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/arsenal-join-premier-league-rival-race-sign-ac-milan-forward-29839330/",
+   "title": "Arsenal join Premier League rival in race to sign AC Milan forward",
+   "published": "2026-12-07T17:00:03Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "AC Milan",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Brighton & Hove Albion",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/banksy-reveals-genius-michael-caine-tribute-london-brick-wall-29839402/",
+   "title": "Banksy reveals ‘genius’ Michael Caine tribute on London brick wall",
+   "published": "2026-12-07T16:47:23Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Banksy",
+    "London",
+    "Michael Caine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T05:11:36.697105Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/07/bbcs-laura-kuenssberg-blasted-disgusting-meghan-markle-tweet-29839191/",
    "title": "BBC’s Laura Kuenssberg blasted for ‘disgusting’ Meghan Markle tweet",
