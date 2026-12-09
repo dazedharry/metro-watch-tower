@@ -1,10 +1,495 @@
 {
- "generated_at": "2026-12-09T02:46:19.062163Z",
+ "generated_at": "2026-12-09T17:00:28.316888Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1155,
+ "count": 1184,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/09/taskmaster-taking-worlds-famous-arena-huge-worldwide-tour-29841832/",
+   "title": "Taskmaster and Greg Davies taking over world’s most famous arena for huge global tour",
+   "published": "2026-12-09T17:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Greg Davies",
+    "Madison Square Garden",
+    "Taskmaster"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/this-morning-hosts-forced-apologise-jack-black-swears-live-tv-29842999/",
+   "title": "This Morning hosts forced to apologise after Jack Black swears on live TV",
+   "published": "2026-12-09T16:25:09Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Ben Shephard",
+    "Cat Deeley",
+    "Jack Black",
+    "This Morning"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/marc-cucurella-makes-arsenal-claim-ahead-real-madrid-clash-29843081/",
+   "title": "Marc Cucurella makes Arsenal claim ahead of Real Madrid clash",
+   "published": "2026-12-09T16:16:41Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Champions League",
+    "Chelsea FC",
+    "Marc Cucurella",
+    "Real Madrid"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/william-gallas-warns-next-summer-perfect-time-arsenal-star-leave-29843111/",
+   "title": "William Gallas warns next summer will be ‘the perfect time’ for Arsenal star to leave",
+   "published": "2026-12-09T16:06:39Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Premier League",
+    "Transfer News and Rumours",
+    "William Gallas",
+    "William Saliba"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/groundbreaking-soap-tv-legend-died-leg-amputation-accident-29842946/",
+   "title": "Groundbreaking soap and TV legend died after leg amputation from accident",
+   "published": "2026-12-09T15:34:32Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Celebrity Deaths",
+    "Death",
+    "Inquest"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/ram-raiders-smash-high-end-store-steal-50-000-worth-pokemon-cards-29842951/",
+   "title": "Ram-raiders smash through high end store and steal £50,000-worth of Pokémon cards",
+   "published": "2026-12-09T15:24:49Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Metropolitan Police",
+    "Nike",
+    "Nintendo",
+    "Pokémon"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/ac-milan-send-message-arsenal-alphadjo-cisse-january-transfer-29842849/",
+   "title": "AC Milan send message to Arsenal over Alphadjo Cisse January transfer",
+   "published": "2026-12-09T15:07:28Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "AC Milan",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Brighton & Hove Albion",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/countless-uk-womens-periods-dropped-seven-days-four-this-29842087/",
+   "title": "Countless UK women’s periods have dropped from seven days to four — this is why",
+   "published": "2026-12-09T14:34:49Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Sexual health",
+    "TikTok",
+    "Wellness",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/hotel-workers-savage-verdict-cole-palmer-morgan-rogers-kicked-out-29842784/",
+   "title": "Hotel worker’s savage verdict over why Cole Palmer and Morgan Rogers were ‘kicked out’",
+   "published": "2026-12-09T14:33:50Z",
+   "author": "John Dunne",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Cole Palmer",
+    "Liverpool FC",
+    "London",
+    "Morgan Rogers"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/a-1-000kg-15ft-11in-great-white-shark-lurking-atlantic-29842243/",
+   "title": "There’s a 1,000kg, 15ft 11in great white shark lurking in the Atlantic",
+   "published": "2026-12-09T14:21:55Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/coronation-street-confirms-dark-ross-twist-ruby-pregnancy-shock-29842750/",
+   "title": "Coronation Street confirms dark Ross twist after Ruby pregnancy shock",
+   "published": "2026-12-09T14:00:43Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Hope Stape",
+    "Ian Burfield",
+    "Isabella Flanagan",
+    "Ross Wilkes"
+   ],
+   "summary": "An unexpected turn of events confirmed.",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/jeremy-vine-knows-second-male-celebrity-targeted-a-lot-allegations-29842581/",
+   "title": "Jeremy Vine knows second male celebrity targeted with ‘a lot of allegations’",
+   "published": "2026-12-09T13:34:15Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Jason",
+    "Jeremy Vine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/anthony-joshua-choosing-not-see-new-baby-exhausting-double-standard-29842042/",
+   "title": "Anthony Joshua choosing not to see his new baby is an exhausting double standard",
+   "published": "2026-12-09T13:27:41Z",
+   "author": "Kat Romero",
+   "categories": [
+    "Families",
+    "Lifestyle",
+    "Anthony Joshua",
+    "Family",
+    "Parenting"
+   ],
+   "summary": "How charming to have such a pick-and-choose approach to parenting...",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/regret-inform-christmas-cancelled-now-easter-29842256/",
+   "title": "We regret to inform you Christmas is cancelled and it’s now Easter",
+   "published": "2026-12-09T13:19:55Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Cadbury",
+    "Chocolate",
+    "Christmas",
+    "Easter",
+    "Foodie",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/story-behind-dianas-revenge-dress-infamous-29842026/",
+   "title": "The story behind Diana’s ‘revenge dress’ – and why it’s so infamous",
+   "published": "2026-12-09T13:05:12Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Diana, Princess Of Wales",
+    "King Charles III",
+    "Royal Family"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/women-minds-blown-this-years-fastest-growing-sexual-fetish-29840446/",
+   "title": "Women are having their ‘minds blown’ by this year’s fastest-growing sexual fetish",
+   "published": "2026-12-09T13:02:40Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "fetish",
+    "Sex tips",
+    "Trends",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/thief-stuffs-7-000-bronze-hedgehog-trousers-bizarre-art-gallery-heist-29841666/",
+   "title": "Thief stuffs £7,000 bronze hedgehog down his trousers in bizarre art gallery heist",
+   "published": "2026-12-09T12:55:25Z",
+   "author": "Duncan Browne",
+   "categories": [
+    "News",
+    "UK",
+    "Court",
+    "Crime News",
+    "Lincolnshire"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/former-man-utd-star-christian-eriksen-retires-six-months-collapsing-pitch-29842402/",
+   "title": "Former Man Utd star Christian Eriksen retires six months after collapsing on pitch",
+   "published": "2026-12-09T12:37:15Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Ajax",
+    "Brentford FC",
+    "Christian Eriksen",
+    "Denmark football team",
+    "Inter Milan",
+    "Manchester United",
+    "Scott McTominay",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/im-a-celebritys-leigh-francis-rushed-hospital-ambulance-show-wrap-party-29842357/",
+   "title": "I’m A Celebrity’s Leigh Francis rushed to hospital in ambulance before show wrap party",
+   "published": "2026-12-09T12:23:27Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "Leigh Francis"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/grisly-cinderella-show-featured-toe-cutting-leaves-children-in-tears-29842246/",
+   "title": "‘Grisly’ Cinderella show that featured ‘toe cutting’ leaves children ‘in tears’",
+   "published": "2026-12-09T12:06:56Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Bristol",
+    "Christmas",
+    "Theatre"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/ruth-langsford-halts-eamonn-holmes-divorce-presenters-health-issues-29842170/",
+   "title": "Ruth Langsford halts Eamonn Holmes divorce after presenter’s ‘health issues’",
+   "published": "2026-12-09T12:02:23Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Divorce",
+    "Eamonn Holmes",
+    "Ruth Langsford"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/arsenal-feared-100m-chelsea-target-a-better-signing-bruno-guimaraes-29842175/",
+   "title": "Arsenal feared £100m Chelsea target would have been a better signing than Bruno Guimaraes",
+   "published": "2026-12-09T11:41:18Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bruno Guimaraes",
+    "Chelsea FC",
+    "Chelsea transfer news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/highly-addictive-game-sweeps-globe-6million-users-fare-29841727/",
+   "title": "Highly addictive game sweeps the globe with 6million users – how do you fare?",
+   "published": "2026-12-09T11:28:08Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Artificial Intelligence",
+    "BBC",
+    "Google",
+    "Pointless",
+    "Richard Osman"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/elephants-drafted-find-man-eating-tiger-loose-zoo-29842086/",
+   "title": "Schools forced to close after tiger ‘that killed two’ escapes from zoo",
+   "published": "2026-12-09T10:51:07Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "World",
+    "Animals",
+    "India",
+    "Tiger"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/arsenal-benefited-two-huge-mistakes-controversial-man-city-clash-29842035/",
+   "title": "Arsenal benefited from two huge mistakes in controversial Man City clash",
+   "published": "2026-12-09T10:27:58Z",
+   "author": "James Goldman",
+   "categories": [
+    "Sport",
+    "Arsenal",
+    "Manchester City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/007-director-reveals-actress-considering-bond-girl-29841956/",
+   "title": "007 director reveals actress he’s ‘considering’ as Bond girl",
+   "published": "2026-12-09T10:23:50Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Florence Pugh",
+    "James Bond"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/eastenders-confirms-unexpected-twist-dead-craig-story-shock-amy-outcome-29841860/",
+   "title": "EastEnders confirms unexpected twist in dead Craig story with shock Amy outcome",
+   "published": "2026-12-09T10:16:49Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Amy Mitchell",
+    "Craig Ingram",
+    "Ellie Dadd",
+    "Jack Branning",
+    "Matthew James Bailey",
+    "Scott Maslen"
+   ],
+   "summary": "That really is unexpected.",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/russell-brand-accuser-told-couldnt-look-eye-trial-29841830/",
+   "title": "Russell Brand accuser told she couldn’t ‘look him in the eye’ during trial",
+   "published": "2026-12-09T10:15:35Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/prince-harry-says-diana-wasnt-murdered-events-not-innocent-29841682/",
+   "title": "Prince Harry says Diana wasn’t murdered but some events were ‘not innocent’",
+   "published": "2026-12-09T10:15:11Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Diana, Princess Of Wales",
+    "Prince Harry",
+    "Royal Family"
+   ],
+   "summary": "'I think that the circumstances which led to her death were not innocent.'",
+   "image": null,
+   "first_seen": "2026-12-09T17:00:28.316888Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/09/enzo-fernandez-issues-promise-chelsea-ahead-man-city-clash-29841617/",
    "title": "Enzo Fernandez issues promise to Chelsea ahead of Man City clash",
