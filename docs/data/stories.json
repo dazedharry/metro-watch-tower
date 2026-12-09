@@ -1,10 +1,294 @@
 {
- "generated_at": "2026-12-08T16:53:29.753667Z",
+ "generated_at": "2026-12-09T02:46:19.062163Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1139,
+ "count": 1155,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/09/enzo-fernandez-issues-promise-chelsea-ahead-man-city-clash-29841617/",
+   "title": "Enzo Fernandez issues promise to Chelsea ahead of Man City clash",
+   "published": "2026-12-09T02:25:20Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Enzo Fernandez",
+    "Enzo Maresca",
+    "Manchester City FC",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/jose-mourinho-makes-arsenal-champions-league-prediction-ahead-real-madrid-clash-29841607/",
+   "title": "Jose Mourinho makes Arsenal Champions League prediction ahead of Real Madrid clash",
+   "published": "2026-12-09T01:55:25Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Champions League",
+    "Jose Mourinho",
+    "Mikel Arteta",
+    "Premier League",
+    "Real Madrid"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/daily-horoscope-december-9-2026-predictions-star-sign-29841382/",
+   "title": "Daily horoscope December 9, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-09T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 9, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/emmerdale-casts-two-tv-legends-big-coup-bad-news-robert-aaron-29840767/",
+   "title": "Emmerdale casts two TV legends in big coup but it’s bad news for Robert and Aaron",
+   "published": "2026-12-08T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Aaron Dingle",
+    "Robert Sugden"
+   ],
+   "summary": "What a casting!",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/gary-neville-claims-arsenal-quickly-win-champions-league-two-liverpool-players-29841550/",
+   "title": "Gary Neville claims Arsenal would ‘quickly’ win Champions League with two Liverpool players",
+   "published": "2026-12-08T23:41:40Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Sport",
+    "Alexander Isak",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bradley Barcola",
+    "Gary Neville",
+    "Liverpool FC",
+    "Liverpool Transfer News",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/dimitar-berbatov-names-two-man-utd-stars-fault-leipzig-goal-lammens-error-29841558/",
+   "title": "Dimitar Berbatov names two Man Utd stars at fault for Leipzig goal after Lammens error",
+   "published": "2026-12-08T23:40:45Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bruno Fernandes",
+    "Dimitar Berbatov",
+    "Diogo Dalot",
+    "Manchester United",
+    "Senne Lammens"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/owen-hargreaves-urges-mauricio-pochettino-hand-55m-man-utd-star-first-team-role-29841552/",
+   "title": "Owen Hargreaves urges Mauricio Pochettino to hand £55m Man Utd star first-team role",
+   "published": "2026-12-08T23:00:08Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Champions League",
+    "Manchester United",
+    "Mason Mount",
+    "Mauricio Pochettino",
+    "Owen Hargreaves",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/coronation-street-christmas-day-shocker-bethanys-baby-secret-detonated-29841113/",
+   "title": "Coronation Street Christmas Day shocker as Bethany’s baby secret detonated",
+   "published": "2026-12-08T22:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Bethany Platt",
+    "Lucy Fallon"
+   ],
+   "summary": "The moment Bethan feared.",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/mauricio-pochettino-reveals-chelsea-interest-83m-arsenal-transfer-target-29841535/",
+   "title": "Mauricio Pochettino reveals Chelsea interest in £83m Arsenal transfer target",
+   "published": "2026-12-08T21:13:48Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/bbc-breakfast-star-reveals-four-toes-amputated-suffering-frostbite-29841537/",
+   "title": "BBC Breakfast star reveals she’s had four toes amputated after suffering frostbite",
+   "published": "2026-12-08T20:45:02Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Louise Minchin"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/huge-graham-twist-confirmed-thea-showdown-emmerdale-spoilers-reveal-next-29841172/",
+   "title": "Huge Graham twist confirmed after Thea showdown as Emmerdale spoilers reveal what’s next",
+   "published": "2026-12-08T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Graham Foster"
+   ],
+   "summary": "Now that's unexpected!",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/woman-69-dies-hit-brick-thrown-bus-window-eight-boys-arrested-29841514/",
+   "title": "Woman, 69, dies after being hit by brick thrown through bus window with eight boys arrested",
+   "published": "2026-12-08T19:23:21Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Cleveland",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/boy-13-shouted-allahu-akbar-stabbed-two-pupils-classroom-attack-found-guilty-attempted-murder-29841504/",
+   "title": "Boy, 13, who shouted ‘Allahu Akbar’ as he stabbed two pupils in classroom attack found guilty of attempted murder",
+   "published": "2026-12-08T19:09:33Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/dead-craig-nightmare-gets-much-worse-eastenders-spoilers-reveal-next-29840618/",
+   "title": "Dead Craig nightmare and it gets much worse as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-08T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Craig Ingram",
+    "Jack Branning",
+    "Matthew James Bailey",
+    "Phil Mitchell",
+    "Rob Kazinsky",
+    "Scott Maslen",
+    "Sean Slater",
+    "Steve McFadden"
+   ],
+   "summary": "It gets worse.",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/man-woman-arrested-neglect-boy-4-found-dead-pond-29841432/",
+   "title": "Man and woman arrested over ‘neglect’ after boy, 4, found dead in pond",
+   "published": "2026-12-08T17:34:58Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Surrey"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/surprising-festive-items-forbidden-hand-luggage-29840303/",
+   "title": "The surprising festive items that are forbidden in your hand luggage",
+   "published": "2026-12-08T17:27:10Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Christmas",
+    "Flights",
+    "Travel Advice"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T02:46:19.062163Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/08/whatever-happened-a-good-old-fashioned-thumbs-29840467/",
    "title": "Whatever happened to a good, old-fashioned thumbs up?",
