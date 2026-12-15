@@ -1,10 +1,502 @@
 {
- "generated_at": "2026-12-14T22:56:39.466118Z",
+ "generated_at": "2026-12-15T16:53:29.861520Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1379,
+ "count": 1408,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/15/hunt-fly-tippers-dumped-3-000-tonnes-waste-industrial-sites-29850724/",
+   "title": "Hunt for fly-tippers who dumped 3,000 tonnes of waste at industrial sites",
+   "published": "2026-12-15T16:40:21Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Environment Agency"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/national-trust-just-released-new-merch-given-a-new-gen-z-name-29850829/",
+   "title": "The National Trust just released new merch – and it’s given itself a new Gen Z name",
+   "published": "2026-12-15T16:20:53Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Gen Z",
+    "National Trust",
+    "Social Media",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/eamonn-holmes-distraught-girlfriend-arrives-belfast-final-goodbye-missing-funeral-29851346/",
+   "title": "Eamonn Holmes’ distraught girlfriend arrives in Belfast for final goodbye after missing funeral",
+   "published": "2026-12-15T16:02:48Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Eamonn Holmes"
+   ],
+   "summary": "'Her life will never be the same.'",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/guardian-amazon-toured-world-sting-met-king-29851238/",
+   "title": "The ‘Guardian of the Amazon’ who toured the world with Sting and met the King",
+   "published": "2026-12-15T15:55:16Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "World",
+    "Brazil",
+    "King Charles III",
+    "Sting"
+   ],
+   "summary": "Leonardo DiCaprio said it was a 'profound privilege' to meet him.",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/man-utd-star-intends-leave-january-atletico-madrid-talks-underway-29851417/",
+   "title": "Man Utd star intends to leave in January with Atletico Madrid talks underway",
+   "published": "2026-12-15T15:37:07Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Amad Diallo",
+    "Manchester United",
+    "Manchester United Transfer News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/antonio-nusa-makes-decision-arsenal-transfer-psg-target-rb-leipzig-winger-29851148/",
+   "title": "Antonio Nusa makes decision over Arsenal transfer as PSG target RB Leipzig winger",
+   "published": "2026-12-15T15:26:12Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bundesliga",
+    "Leipzig",
+    "Mikel Arteta",
+    "Paris Saint-Germain",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/man-sexually-abused-a-child-david-jasons-home-says-actor-a-victim-29851097/",
+   "title": "Man who was sexually abused as a child at David Jason’s home says actor is ‘a victim’",
+   "published": "2026-12-15T15:18:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Jason"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
+   "title": "Mystery of a bracelet-wearing goat that was given a lavish burial ‘fit for a king’",
+   "published": "2026-12-15T14:55:46Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "Weird",
+    "Animals",
+    "Archaeology",
+    "Iran"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/blow-count-binface-londons-iconic-trocadero-reopening-a-24-hour-casino-29850872/",
+   "title": "Blow for Count Binface after London’s iconic Trocadero is reopening as a 24-hour casino",
+   "published": "2026-12-15T14:29:24Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/hackers-access-sainsburys-customers-personal-details-can-29850998/",
+   "title": "Sainsbury’s customers warned ‘be on your guard’ after hackers ‘access personal details’",
+   "published": "2026-12-15T14:13:46Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/pay-less-car-insurance-letting-ai-check-bank-statements-29851024/",
+   "title": "You could pay less for car insurance – by letting AI check your bank statements",
+   "published": "2026-12-15T13:45:27Z",
+   "author": "Lewis Pennock",
+   "categories": [
+    "News",
+    "UK",
+    "Economy",
+    "Insurance"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/this-kind-man-every-neurotic-type-a-first-born-daughter-needs-29850228/",
+   "title": "Is this the kind of man every ‘neurotic, type A, first-born daughter’ needs?",
+   "published": "2026-12-15T13:45:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Dating",
+    "Olivia Attwood",
+    "Pete Wicks",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/wayne-rooney-tells-mauricio-pochettino-to-get-rid-of-four-manchester-united-players-29850672/",
+   "title": "Wayne Rooney tells Mauricio Pochettino to get rid of four Manchester United players",
+   "published": "2026-12-15T13:35:39Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bruno Fernandes",
+    "Harry Maguire",
+    "Luke Shaw",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Marcus Rashford",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/new-museum-try-maggot-infested-cheese-gives-a-sick-bag-29850153/",
+   "title": "New museum let’s you try maggot-infested cheese – and gives you a free sick bag",
+   "published": "2026-12-15T13:25:47Z",
+   "author": "Cara Simmonds",
+   "categories": [
+    "News",
+    "Weird",
+    "Kent",
+    "Sharks",
+    "Tourism",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/a-dangerous-ai-incident-weeks-away-scenarios-29850211/",
+   "title": "A ‘dangerous’ AI incident could be ‘weeks away’ – what are the scenarios?",
+   "published": "2026-12-15T13:22:56Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Andy Burnham",
+    "Artificial Intelligence"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/fantasist-guilty-murdering-friend-keeping-body-a-freezer-years-29850969/",
+   "title": "Fantasist guilty of murdering friend and keeping her body in a freezer for years",
+   "published": "2026-12-15T13:19:48Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/quinton-fortune-names-two-ex-man-utd-academy-stars-lift-team-right-now-29850879/",
+   "title": "Quinton Fortune names two ex-Man Utd academy stars who could lift the team right now",
+   "published": "2026-12-15T13:09:28Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Anthony Elanga",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/uk-homes-set-a-rat-invasion-this-christmas-29850304/",
+   "title": "UK homes are set for a rat invasion this Christmas — here’s why",
+   "published": "2026-12-15T13:00:00Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Christmas",
+    "Cleaning",
+    "Interiors",
+    "Property Prices",
+    "UK weather",
+    "Winter"
+   ],
+   "summary": "Many of the rodents have also become resistant to traditional pest control methods.",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/pothole-employees-plaguing-uk-offices-bosses-arent-stopping-29850258/",
+   "title": "‘Pothole’ employees are plaguing UK offices — and bosses aren’t stopping them",
+   "published": "2026-12-15T12:30:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Careers",
+    "Work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/warren-buffett-left-millions-will-longtime-workers-29850759/",
+   "title": "How billionaire investor Warren Buffett left millions in his will to longtime workers",
+   "published": "2026-12-15T12:12:45Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "US",
+    "Barack Obama",
+    "United States of America"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/chelsea-man-utd-eye-move-ex-liverpool-star-70m-buy-back-clause-29850465/",
+   "title": "Chelsea and Man Utd eye move for ex-Liverpool star with €70m buy-back clause",
+   "published": "2026-12-15T12:04:06Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Jarell Quansah",
+    "Liverpool FC",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/eurostars-180-ski-train-back-2027-launches-just-4-days-29848277/",
+   "title": "Eurostar’s £180 ski train is back for 2027 and launches in just 4 days",
+   "published": "2026-12-15T12:00:00Z",
+   "author": "Sophie-May Williams",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Europe Travel",
+    "Eurostar",
+    "Rail",
+    "Travel Inspiration"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/tv-star-claims-jason-bateman-threw-rubbish-a-child-not-a-nice-guy-29850658/",
+   "title": "TV star claims Jason Bateman ‘threw rubbish’ on him as a child: ‘Not a nice guy’",
+   "published": "2026-12-15T11:50:16Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Jason Bateman",
+    "US Showbiz news",
+    "US TV news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/missing-sisters-found-buried-concrete-mexico-gangland-killing-29850198/",
+   "title": "Missing sisters found buried under concrete in Mexico in ‘gangland killing’",
+   "published": "2026-12-15T11:28:20Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "Mexico",
+    "This is Not Right"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/major-change-uk-airport-gates-government-issues-new-passport-guidance-29850358/",
+   "title": "Major change at UK airport gates as government issues new passport guidance",
+   "published": "2026-12-15T11:08:56Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Birmingham Airport",
+    "Bristol Airport",
+    "East Midlands Airport",
+    "Flights",
+    "Gatwick Airport",
+    "Glasgow Airport",
+    "Heathrow Airport",
+    "Home Office",
+    "London City Airport",
+    "Luton Airport",
+    "Manchester Airport",
+    "Stansted Airport",
+    "Travel Advice",
+    "Travel News",
+    "UK Border Agency"
+   ],
+   "summary": "The government has updated its UK border advice for British citizens.",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/man-utd-decide-sell-two-players-january-crystal-palace-horror-show-29850439/",
+   "title": "Man Utd decide to sell two players in January after Crystal Palace horror show",
+   "published": "2026-12-15T10:32:32Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Ayden Heaven",
+    "Joshua Zirkzee",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/two-eastenders-returns-confirmed-stars-unexpectedly-reprise-roles-29850344/",
+   "title": "Two EastEnders returns confirmed as stars unexpectedly reprise roles",
+   "published": "2026-12-15T10:27:41Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish",
+    "Roland Manookian",
+    "Teddy Mitchell"
+   ],
+   "summary": "Two unexpected comebacks!",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/bbc-show-end-once-all-15-years-29850407/",
+   "title": "Beloved BBC show to end ‘once and for all’ after 15 years",
+   "published": "2026-12-15T10:26:54Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Adrian Dunbar",
+    "BBC",
+    "Line of Duty",
+    "Martin Compston",
+    "Robert Carlyle",
+    "Vicky McClure"
+   ],
+   "summary": "The creator is 'calling time' on the hit show.",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/paranoid-putin-fears-life-danger-elite-retreats-bunker-palace-29850390/",
+   "title": "Paranoid Putin fears his ‘life is in danger from own elite’ and retreats to bunker palace",
+   "published": "2026-12-15T10:10:27Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "World",
+    "Andy Burnham",
+    "Donald Trump",
+    "Russia",
+    "Russia-Ukraine war",
+    "Ukraine",
+    "Vladimir Putin",
+    "Volodymyr Zelensky",
+    "Youtube"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T16:53:29.861520Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/14/two-men-found-guilty-killing-girl-16-stabbed-death-love-rival-29849935/",
    "title": "Two men found guilty of killing girl, 16, who was stabbed to death by love rival",
