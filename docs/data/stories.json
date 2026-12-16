@@ -1,10 +1,405 @@
 {
- "generated_at": "2026-12-15T16:53:29.861520Z",
+ "generated_at": "2026-12-16T08:06:00.276622Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1408,
+ "count": 1431,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/16/bayern-munich-stance-signing-kai-havertz-arsenal-set-asking-price-29851908/",
+   "title": "Bayern Munich stance on signing Kai Havertz as Arsenal set asking price",
+   "published": "2026-12-16T08:00:31Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Kai Havertz",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/bad-news-emmerdale-coronation-street-fans-no-episodes-days-29851475/",
+   "title": "Bad news for Emmerdale and Coronation Street fans with no episodes for days",
+   "published": "2026-12-16T08:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Soaps",
+    "ITV",
+    "ITVX"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/deportation-date-mum-henry-nowaks-killer-confirmed-early-prison-release-29851891/",
+   "title": "Deportation date for mum of Henry Nowak’s killer confirmed after early prison release",
+   "published": "2026-12-16T07:16:53Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "She was detained under immigration powers this week.",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/coronation-streets-mikey-north-admits-agonising-ross-story-gone-far-29827758/",
+   "title": "Coronation Street’s Mikey North admits ‘agonising’ Ross story has ‘gone too far’",
+   "published": "2026-12-16T07:00:00Z",
+   "author": "Maisie Spackman",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Mikey North"
+   ],
+   "summary": "And there's still more to come...",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/grieving-kats-christmas-shock-zoe-death-explodes-eastenders-29843161/",
+   "title": "Grieving Kat’s Christmas shellshock as Zoe death bombshell explodes in EastEnders",
+   "published": "2026-12-16T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jake Wood",
+    "Jessie Wallace",
+    "Kat Slater",
+    "Max Branning",
+    "Michelle Ryan",
+    "Zoe Slater"
+   ],
+   "summary": "An even worse Christmas than last year’s?!",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/chapter-closed-emmerdales-cain-regrets-ignoring-symptoms-29850968/",
+   "title": "‘Chapter closed’ for Emmerdale’s Cain as he regrets ignoring symptoms in cancer fight",
+   "published": "2026-12-16T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "Jeff Hordley",
+    "Moira Dingle",
+    "Natalie J Robb"
+   ],
+   "summary": "Cain's regrets don't end with his radiotherapy",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/best-little-black-dresses-m-s-h-m-cos-mango-party-season-29839134/",
+   "title": "The best little black dresses from M&S, H&M, Cos and Mango for party season",
+   "published": "2026-12-16T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/doctor-tips-curb-christmas-party-hangover-exact-mcdonalds-order-included-29781601/",
+   "title": "Doctor tips to curb the Christmas party hangover — exact McDonald’s order included",
+   "published": "2026-12-16T06:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Alcohol",
+    "Drinks",
+    "Health Advice",
+    "McDonald's",
+    "Wellness"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/iconic-reggae-shop-served-stars-forced-close-38-years-29849236/",
+   "title": "Iconic reggae shop that served the stars could be forced to close after 38 years",
+   "published": "2026-12-16T06:00:00Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Lennox Lewis",
+    "London",
+    "Notting Hill Carnival"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/russell-brand-facing-very-difficult-first-christmas-prison-29850366/",
+   "title": "Russell Brand facing ‘very difficult’ first Christmas in prison",
+   "published": "2026-12-16T05:00:00Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Exclusive",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/16/daily-horoscope-december-16-2026-predictions-star-sign-29842536/",
+   "title": "Daily horoscope December 16, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-16T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 16, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/avengers-doomsday-review-knew-excited-didnt-think-cry-29851276/",
+   "title": "I knew Avengers: Doomsday would be exciting, but I didn’t think I’d cry",
+   "published": "2026-12-15T23:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Avengers",
+    "Film reviews",
+    "Marvel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/boy-told-12-year-olds-dont-get-heart-problems-fatal-cardiac-arrest-29851852/",
+   "title": "Schoolboy ‘told “12-year-olds don’t get heart problems”‘ before fatal cardiac arrest",
+   "published": "2026-12-15T20:46:56Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Inquest",
+    "Wales"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/ollie-watkins-stance-man-utd-transfer-revealed-29851843/",
+   "title": "Ollie Watkins stance on Manchester United transfer revealed",
+   "published": "2026-12-15T20:27:58Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Aston Villa",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Ollie Watkins",
+    "Premier League",
+    "Saudi Pro League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/eastenders-confirms-return-troublesome-mum-will-turn-heads-bring-drama-29851315/",
+   "title": "EastEnders confirms return for troublesome mum who will ‘turn heads and bring drama’",
+   "published": "2026-12-15T20:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Joel Marshall",
+    "Max Murray"
+   ],
+   "summary": "Look who is back!",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/ashley-young-urges-manchester-united-to-sell-bruno-fernandes-and-sign-60m-spurs-target-29851830/",
+   "title": "Ashley Young urges Manchester United to sell Bruno Fernandes and sign £60m Spurs target",
+   "published": "2026-12-15T19:29:49Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Ashley Young",
+    "Bruno Fernandes",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Morgan Gibbs-White",
+    "Nottingham Forest",
+    "Premier League",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/coronation-street-teen-abortion-shock-spoilers-reveal-happens-next-29850041/",
+   "title": "Coronation Street teen abortion shocker as spoilers reveal what happens next",
+   "published": "2026-12-15T19:28:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Fiz Dobbs",
+    "Jennie McAlpine"
+   ],
+   "summary": "Baby bombshells for Fiz",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/community-cop-faked-stabbed-bosses-make-a-police-officer-29851787/",
+   "title": "Community cop ‘faked being stabbed so bosses would make her a police officer’",
+   "published": "2026-12-15T18:11:45Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/devastating-denise-outcome-confirmed-eastenders-spoilers-reveal-happens-next-29850539/",
+   "title": "Devastating Denise outcome confirmed as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-15T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Ravi Gulati",
+    "Scott Maslen"
+   ],
+   "summary": "The aftermath and what's next for Denise.",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/shotgun-horror-tom-king-emmerdale-spoilers-reveal-happens-next-29850037/",
+   "title": "Shotgun horror for Tom King as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-15T18:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Cain Dingle",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "Just desserts...",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/ozempic-breast-new-phenomenon-impacting-women-using-weight-loss-jabs-29851716/",
+   "title": "‘Ozempic breast’ is the new phenomenon impacting women using weight loss jabs",
+   "published": "2026-12-15T17:35:07Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health News",
+    "Mounjaro",
+    "Ozempic",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/victor-osimhen-issues-angry-response-man-utd-transfer-link-29851703/",
+   "title": "Victor Osimhen issues angry response to Manchester United transfer link",
+   "published": "2026-12-15T17:20:31Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Chelsea FC",
+    "Galatasaray",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Victor Osimhen"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/15/petrified-mum-begged-rehoused-arson-attack-killed-children-29851674/",
+   "title": "‘Petrified’ mum ‘begged’ to be rehoused before arson attack killed her children",
+   "published": "2026-12-15T17:05:59Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Inquest"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-16T08:06:00.276622Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/15/hunt-fly-tippers-dumped-3-000-tonnes-waste-industrial-sites-29850724/",
    "title": "Hunt for fly-tippers who dumped 3,000 tonnes of waste at industrial sites",
@@ -51,7 +446,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/15/guardian-amazon-toured-world-sting-met-king-29851238/",
-   "title": "The ‘Guardian of the Amazon’ who toured the world with Sting and met the King",
+   "title": "The story of the ‘Guardian of the Amazon’ who toured the world with Sting and met the King",
    "published": "2026-12-15T15:55:16Z",
    "author": "Emily Bashforth",
    "categories": [
@@ -104,7 +499,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/15/man-sexually-abused-a-child-david-jasons-home-says-actor-a-victim-29851097/",
-   "title": "Man who was sexually abused as a child at David Jason’s home says actor is ‘a victim’",
+   "title": "Man who was sexually abused as a child at David Jason’s home defends actor",
    "published": "2026-12-15T15:18:00Z",
    "author": "Rebecca Cook",
    "categories": [
