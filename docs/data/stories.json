@@ -1,10 +1,40 @@
 {
- "generated_at": "2026-12-17T19:48:54.573257Z",
+ "generated_at": "2026-12-17T23:41:05.707882Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1510,
+ "count": 1512,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/17/former-death-row-inmate-served-three-last-meals-hoping-walk-away-a-free-man-29855313/",
+   "title": "Former death row inmate served three ‘last meals’ hoping to walk away a free man",
+   "published": "2026-12-17T20:35:38Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "US",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T23:41:05.707882Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/former-england-captain-paul-ince-charged-assaulting-police-officer-29855290/",
+   "title": "Former England captain Paul Ince charged with assaulting police officer",
+   "published": "2026-12-17T20:21:03Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Football",
+    "Sport",
+    "Court",
+    "Manchester United",
+    "Paul Ince"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T23:41:05.707882Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/17/spiralling-lee-destroyed-lindas-news-stuns-eastenders-29843212/",
    "title": "Spiralling Lee destroyed after Linda’s news stuns him In EastEnders",
