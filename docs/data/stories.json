@@ -1,10 +1,52 @@
 {
- "generated_at": "2026-12-17T23:41:05.707882Z",
+ "generated_at": "2026-12-18T05:38:04.623127Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1512,
+ "count": 1514,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/18/tried-sex-husband-every-day-a-week-went-29840239/",
+   "title": "I tried to have sex with my husband every day for a week — here’s how it went",
+   "published": "2026-12-18T05:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "How I Do It",
+    "Marriage",
+    "Relationships"
+   ],
+   "summary": "Sex isn't always a priority when you're a married mum of three.",
+   "image": null,
+   "first_seen": "2026-12-18T05:38:04.623127Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/18/daily-horoscope-december-18-2026-predictions-star-sign-29842549/",
+   "title": "Daily horoscope December 18, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-18T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 18, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-18T05:38:04.623127Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/17/former-death-row-inmate-served-three-last-meals-hoping-walk-away-a-free-man-29855313/",
    "title": "Former death row inmate served three ‘last meals’ hoping to walk away a free man",
