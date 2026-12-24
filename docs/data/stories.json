@@ -1,10 +1,78 @@
 {
- "generated_at": "2026-12-24T18:57:20.141281Z",
+ "generated_at": "2026-12-24T23:36:18.564798Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1833,
+ "count": 1837,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
+   "title": "Teenager, 18, hit and killed by police car hours before Christmas Eve",
+   "published": "2026-12-24T20:23:03Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Death",
+    "Metropolitan Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:36:18.564798Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/first-picture-teenager-17-found-stabbed-death-car-man-19-arrested-29863081/",
+   "title": "First picture of teenager, 17, found stabbed to death in car as man, 19, arrested",
+   "published": "2026-12-24T20:13:08Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:36:18.564798Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/maria-takes-sarah-christmas-day-revenge-coronation-street-spoilers-reveals-next-29861191/",
+   "title": "Maria takes Sarah down in brutal Christmas Day revenge as Coronation Street spoilers reveals what’s next",
+   "published": "2026-12-24T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Bethany Platt",
+    "Kit Green",
+    "Maria Connor",
+    "Samia Longchambon",
+    "Sarah Platt",
+    "Tina O'Brien"
+   ],
+   "summary": "Revenge is a dish served up by Maria Connor.",
+   "image": null,
+   "first_seen": "2026-12-24T23:36:18.564798Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/cain-death-fears-belles-tom-danger-emmerdale-spoilers-reveal-happens-christmas-29861887/",
+   "title": "Cain death fears and Tom danger as Emmerdale spoilers reveal what happens on Christmas Day",
+   "published": "2026-12-24T19:15:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Cain Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Jeff Hordley",
+    "Tom King"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:36:18.564798Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/24/moment-santa-arrested-drunk-driving-after-crashing-heavy-snow-29863066/",
    "title": "Moment ‘Santa’ is arrested for drunk driving ‘after crashing in heavy snow’",
