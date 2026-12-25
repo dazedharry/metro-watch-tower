@@ -1,17 +1,239 @@
 {
- "generated_at": "2026-12-25T06:28:40.923157Z",
+ "generated_at": "2026-12-25T14:54:29.826303Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1840,
+ "count": 1853,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/25/will-play-voldemort-harry-potter-hbo-tv-series-29862378/",
+   "title": "Who will play Voldemort in the Harry Potter HBO TV series?",
+   "published": "2026-12-25T13:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Harry Potter",
+    "HBO",
+    "Ralph Fiennes",
+    "Tilda Swinton"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/i-got-stranded-in-the-worlds-greatest-food-city-where-every-meal-was-12-or-less-29859071/",
+   "title": "I got stranded in the world’s greatest food city, where every meal was £12 or less",
+   "published": "2026-12-25T13:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Foodie",
+    "Peru",
+    "Travel Inspiration",
+    "Travel Reviews"
+   ],
+   "summary": "An unexpected trip to Lima had writer Adam shocked by Peruvian cuisine",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/watched-every-mrs-browns-boys-christmas-special-finally-get-29858480/",
+   "title": "I watched every Mrs Brown’s Boys Christmas special and finally understand the appeal",
+   "published": "2026-12-25T12:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "BBC",
+    "Brendan O'Carroll",
+    "Christmas",
+    "Mrs Brown's Boys"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/free-fun-games-play-christmas-boredom-kicks-29850936/",
+   "title": "Free and fun games to play when the Christmas boredom kicks in",
+   "published": "2026-12-25T11:00:00Z",
+   "author": "Isabel Fraser",
+   "categories": [
+    "Lifestyle",
+    "Christmas",
+    "I Tried"
+   ],
+   "summary": "Try free, no-prep Christmas games—from silly Olympics to fast Pictionary and Categories—to keep family entertained after dinner.",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/roberto-carlos-names-incredible-man-utd-legend-better-zinedine-zidane-29853783/",
+   "title": "Roberto Carlos names ‘incredible’ Man Utd legend who was better than Zinedine Zidane",
+   "published": "2026-12-25T11:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "David Beckham",
+    "Manchester United",
+    "Real Madrid",
+    "Roberto Carlos",
+    "Zinedine Zidane"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/ten-uk-euromillions-players-guaranteed-win-1-000-000-christmas-lotto-raffles-29838145/",
+   "title": "Ten UK EuroMillions players guaranteed to win £1,000,000 in Christmas lotto raffles",
+   "published": "2026-12-25T09:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "EuroMillions",
+    "Lottery",
+    "Lotto"
+   ],
+   "summary": "Will you be playing this Christmas?",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/sir-alex-ferguson-names-unsung-hero-greatest-ever-manchester-united-team-29859278/",
+   "title": "Sir Alex Ferguson names the ‘unsung hero’ of his greatest ever Manchester United team",
+   "published": "2026-12-25T09:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Nicky Butt",
+    "Premier League",
+    "Sir Alex Ferguson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/14-years-since-cursed-bbc-finale-ruined-christmas-29840970/",
+   "title": "It’s been 14 years since the most cursed BBC finale ruined Christmas",
+   "published": "2026-12-25T08:00:00Z",
+   "author": "Asyia Iftikhar",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Christmas",
+    "Christmas Eve",
+    "Christmas TV"
+   ],
+   "summary": "This was a formative experience for millions of children.",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/coronation-street-christmas-shocker-major-character-returns-pregnant-29861362/",
+   "title": "Coronation Street Christmas shocker as major character returns – and she’s pregnant",
+   "published": "2026-12-25T08:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Beth Nixon",
+    "Lucas Hodgson-Wale",
+    "Megan Walsh",
+    "Will Driscoll"
+   ],
+   "summary": "A very unexpected comeback!",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/emmerdale-confirms-car-crash-death-christmas-day-horror-29862010/",
+   "title": "Emmerdale confirms car crash death in Christmas Day horror",
+   "published": "2026-12-25T08:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "Jeff Hordley"
+   ],
+   "summary": "An utter tragedy that changes everything.",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/arsene-wenger-pulled-plug-dream-move-arsenal-joined-man-city-29853771/",
+   "title": "Arsene Wenger pulled the plug on my dream move to Arsenal – so I joined Man City",
+   "published": "2026-12-25T07:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Arsene Wenger",
+    "Manchester City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/last-christmas-learning-walk-this-year-celebrating-29844426/",
+   "title": "‘Last Christmas I was learning to walk after falling off a cliff – this year, I will be celebrating’",
+   "published": "2026-12-25T07:00:00Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Christmas",
+    "General Hospital"
+   ],
+   "summary": "Charlotte Hollins rebuilt her life after a cliff fall left her fearing paralysis; read how she’s reclaiming Christmas one step at a time.",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/25/wont-believe-new-years-eve-outfits-came-supermarket-29842795/",
+   "title": "Best supermarket fashion finds to wear this New Year’s Eve from M&S, Tesco, Asda and Sainsbury’s",
+   "published": "2026-12-25T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Fashion",
+    "High Street",
+    "jeans",
+    "Metro newspaper",
+    "New Year's Day",
+    "New Year's Eve",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-25T14:54:29.826303Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/25/george-michael-miracle-deal-no-deal-babys-message-10-years-singers-death-29861376/",
    "title": "George Michael miracle ‘Deal or No Deal’ baby’s message 10 years after singer’s death",
    "published": "2026-12-25T06:00:00Z",
-   "author": "Jess Austin",
+   "author": "Adam Miller",
    "categories": [
-    "Entertainment"
+    "Entertainment",
+    "Showbiz",
+    "Fertility",
+    "George Michael"
    ],
    "summary": "",
    "image": null,
