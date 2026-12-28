@@ -1,10 +1,298 @@
 {
- "generated_at": "2026-12-28T11:53:58.563873Z",
+ "generated_at": "2026-12-28T22:43:22.338737Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1958,
+ "count": 1975,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/28/another-budget-high-street-chain-3-000-workers-braces-collapse-29865230/",
+   "title": "Another budget high street chain braces for collapse with 3,000 jobs at risk",
+   "published": "2026-12-28T20:55:21Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "High Street",
+    "Poundland"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/baldrick-walford-eastenders-honoured-tony-robinson-joins-cast-29864712/",
+   "title": "Baldrick in Walford! EastEnders ‘honoured’ as Sir Tony Robinson joins cast",
+   "published": "2026-12-28T20:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Alfie Moon",
+    "Shane Richie",
+    "Tony Robinson"
+   ],
+   "summary": "It's about Time (team) he appeared!",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/debbies-dementia-takes-devastating-turn-coronation-street-spoilers-reveal-happens-next-29864568/",
+   "title": "Debbie’s dementia takes devastating turn as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-28T19:30:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Sue Devaney"
+   ],
+   "summary": "Debbie is absolutely terrified and traumatised",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/major-couple-splits-emmerdale-spoilers-reveal-happens-next-29864532/",
+   "title": "Major couple splits after decades as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-28T18:30:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Beth Cordingly",
+    "Caleb Miligan",
+    "Ruby Miligan",
+    "William Ash"
+   ],
+   "summary": "No way back this time",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/schoolgirl-14-took-life-tiktok-algorithm-shows-suicide-videos-29865139/",
+   "title": "Schoolgirl, 14, took her own life after TikTok algorithm shows ‘suicide’ videos",
+   "published": "2026-12-28T18:13:22Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Inquest",
+    "Social Media",
+    "TikTok"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/the-number-of-sit-ups-you-should-be-able-to-do-according-to-your-age-29865198/",
+   "title": "The number of sit-ups you should be able to do, according to your age",
+   "published": "2026-12-28T17:24:33Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "exercise",
+    "Fitness",
+    "Health Advice"
+   ],
+   "summary": "How many you can do may vary based on your age and health.",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/amad-diallos-stance-leaving-man-utd-psg-ac-milan-approach-29865108/",
+   "title": "Amad Diallo’s stance on leaving Man Utd after PSG and AC Milan approach",
+   "published": "2026-12-28T17:06:16Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "AC Milan",
+    "Amad Diallo",
+    "Atletico Madrid",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Paris Saint-Germain",
+    "Sunderland FC",
+    "Sunderland transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/millions-brits-urged-complete-five-minute-energy-task-risk-overcharged-29865107/",
+   "title": "Millions of Brits urged to complete five-minute energy task or risk being ‘overcharged’",
+   "published": "2026-12-28T16:43:44Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Cost of Living",
+    "Money Tips"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/rio-ferdinand-urges-man-utd-not-make-stupid-marcus-rashford-decision-29865070/",
+   "title": "Rio Ferdinand urges Man Utd not to make ‘stupid’ Marcus Rashford transfer decision",
+   "published": "2026-12-28T16:10:50Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Marcus Rashford",
+    "Rio Ferdinand",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/unhappy-chelsea-star-makes-transfer-decision-latest-xabi-alonso-snub-29864955/",
+   "title": "‘Unhappy’ Chelsea star makes transfer decision after latest Xabi Alonso snub",
+   "published": "2026-12-28T15:36:49Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Geovany Quenda",
+    "Strasbourg Football Club",
+    "Transfer News and Rumours",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/man-charged-attacking-partner-murdering-friend-christmas-day-29864933/",
+   "title": "Man charged with attacking partner and murdering her friend on Christmas Day",
+   "published": "2026-12-28T15:01:32Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/strictly-come-dancing-host-asks-second-chance-return-show-29864851/",
+   "title": "Strictly Come Dancing host ‘asks for second chance’ to return to show",
+   "published": "2026-12-28T14:24:48Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Josh Widdicombe",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/leigh-anne-pinnock-says-brutal-final-words-cut-celebrity-traitors-29864924/",
+   "title": "Leigh-Anne Pinnock says damning final words were ‘cut’ from Celebrity Traitors",
+   "published": "2026-12-28T14:04:07Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Traitors",
+    "Leigh-Anne Pinnock"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/security-expert-reveals-dangerous-cuban-drones-really-29864601/",
+   "title": "Security expert reveals how dangerous ‘Cuban drones’ really are",
+   "published": "2026-12-28T13:13:55Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Cuba",
+    "Donald Trump"
+   ],
+   "summary": "Trump posted images of alleged Cuban drones, but how risky are they to the US?",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/mauricio-pochettino-urged-play-man-utd-duo-position-hes-a-beast-29864682/",
+   "title": "Mauricio Pochettino urged to play Man Utd duo out of position: ‘He’s a beast!’",
+   "published": "2026-12-28T12:34:48Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Luke Shaw",
+    "Manchester United",
+    "Martin Keown",
+    "Mauricio Pochettino",
+    "Nottingham Forest",
+    "Patrick Dorgu",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/restaurant-tipping-rules-changing-across-uk-january-2-29864724/",
+   "title": "Restaurant tipping rules are changing across the UK in January",
+   "published": "2026-12-28T12:33:31Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "British Government",
+    "Cost of Living",
+    "Foodie",
+    "Money Tips",
+    "Pubs",
+    "Restaurants"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/arsenal-transfer-stance-on-50million-chelsea-and-man-utd-target-29864694/",
+   "title": "Arsenal transfer stance on £50million Chelsea and Man Utd target",
+   "published": "2026-12-28T12:33:11Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Myles Lewis-Skelly",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T22:43:22.338737Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/28/lily-collins-addresses-poorly-edited-emily-paris-scene-fans-cringe-stunt-dummy-29864596/",
    "title": "Lily Collins addresses poorly edited Emily in Paris scene after fans cringe at ‘stunt dummy’",
@@ -151,7 +439,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/28/aj-odudu-hits-back-accused-punching-gladiators-star-29864403/",
-   "title": "AJ Odudu hits back after being accused of ‘punching’ Gladiators star",
+   "title": "AJ Odudu hits back at Gladiators star: ‘She was telling a big fib!’",
    "published": "2026-12-28T09:44:03Z",
    "author": "Adam Miller",
    "categories": [
@@ -200,7 +488,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/28/trump-announces-precision-strike-cuba-explosions-heard-havana-29864278/",
-   "title": "Trump announces ‘precision strike’ against Cuba with ‘explosions heard in Havana’",
+   "title": "President of Cuba accuses Trump of ‘attempted genocide’ over ‘precision strikes’ – why are the countries enemies?",
    "published": "2026-12-28T07:39:12Z",
    "author": "Noora Mykkanen",
    "categories": [
