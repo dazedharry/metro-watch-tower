@@ -1,10 +1,411 @@
 {
- "generated_at": "2026-12-29T04:43:08.485317Z",
+ "generated_at": "2026-12-29T13:43:04.370897Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1987,
+ "count": 2011,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/29/internet-girlies-a-new-obsession-incredibly-wholesome-29865777/",
+   "title": "The internet girlies have a new obsession, and it’s incredibly wholesome",
+   "published": "2026-12-29T13:26:22Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Instagram",
+    "Interiors",
+    "Social Media",
+    "Trends",
+    "Women"
+   ],
+   "summary": "'Small things like this are amazing.'",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/bmw-convertible-driver-rescued-heavy-flooding-submerges-cars-29865400/",
+   "title": "BMW convertible driver rescued after heavy flooding submerges cars",
+   "published": "2026-12-29T13:25:24Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Essex",
+    "Flood",
+    "Motoring",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "Wet and mild Christmas weather led to flooding.",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/wayne-rooney-names-three-players-man-utd-must-sell-january-including-60m-flop-29865833/",
+   "title": "Wayne Rooney names three players Man Utd must sell in January including £60m flop",
+   "published": "2026-12-29T13:25:08Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mason Mount",
+    "Transfer News and Rumours",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/james-bond-frontrunner-insists-no-animosity-robert-pattinson-winning-role-29865767/",
+   "title": "James Bond frontrunner insists he has no ‘animosity’ for Robert Pattinson after winning role",
+   "published": "2026-12-29T13:03:39Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Aaron Taylor-Johnson",
+    "James Bond",
+    "Robert Pattinson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/chelsea-may-pressure-75m-star-leave-january-xabi-alonso-demand-29865738/",
+   "title": "Chelsea may pressure £75m star to leave in January after Xabi Alonso demand",
+   "published": "2026-12-29T12:05:50Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Wesley Fofana"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/inside-graffiti-covered-soho-flat-sex-pistols-lived-punk-toilet-ever-seen-29862077/",
+   "title": "Inside the graffiti-covered Soho flat where Sex Pistols lived – with most punk toilet you’ve ever seen",
+   "published": "2026-12-29T12:02:29Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Danny Boyle",
+    "London",
+    "Soho"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/three-shock-reasons-arsenal-decide-signing-100m-star-29865585/",
+   "title": "The three reasons Arsenal could decide against signing Antonio Nusa in January",
+   "published": "2026-12-29T11:39:51Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/man-helped-run-mayfair-celebrity-haunt-dies-getting-facelift-christmas-present-29865563/",
+   "title": "Man who helped run Mayfair celebrity haunt dies after getting facelift as Christmas present",
+   "published": "2026-12-29T11:05:37Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Death",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/multiple-women-sexually-assaulted-five-minutes-canary-wharf-29865591/",
+   "title": "Multiple women ‘sexually assaulted in five minutes’ in Canary Wharf",
+   "published": "2026-12-29T11:01:15Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Canary Wharf",
+    "London",
+    "Metropolitan Police",
+    "Sexual harassment",
+    "This is Not Right"
+   ],
+   "summary": "Detectives are trying to trace all the victims.",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/joao-pedro-injury-update-ahead-ipswich-vs-chelsea-major-scare-29865596/",
+   "title": "Joao Pedro injury update ahead of Ipswich vs Chelsea after major scare",
+   "published": "2026-12-29T10:45:42Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Sport",
+    "Chelsea FC",
+    "Joao Pedro",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/london-home-bedside-swimming-pool-goes-sale-10-000-000-divides-internet-29865486/",
+   "title": "London home with bedside swimming pool goes on sale for £10,000,000 — and divides the internet",
+   "published": "2026-12-29T10:37:44Z",
+   "author": "Metro Lifestyle reporter",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "London",
+    "Property Prices"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/beloved-emmerdale-dingle-serious-danger-police-called-29865567/",
+   "title": "The most beloved Emmerdale Dingle is placed in serious danger and police are involved",
+   "published": "2026-12-29T10:32:07Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "Hands off, Tom!",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/putin-forced-a-rare-apology-nuclear-capable-missile-blunder-nato-territory-29865546/",
+   "title": "Putin forced into a rare apology over nuclear-capable missile blunder in Nato territory",
+   "published": "2026-12-29T10:13:21Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "World",
+    "NATO",
+    "Russia-Ukraine war",
+    "Ukraine",
+    "Vladimir Putin",
+    "Volodymyr Zelensky"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/mr-tumble-star-justin-fletcher-56-splits-girlfriend-34-two-years-29865475/",
+   "title": "Mr Tumble star Justin Fletcher, 56, and girlfriend, 34, address split rumours",
+   "published": "2026-12-29T10:10:51Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "CBeebies",
+    "Dating"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/eamonn-holmes-girlfriend-katie-alexander-shares-candid-update-missing-funeral-29865451/",
+   "title": "Eamonn Holmes’ girlfriend Katie Alexander shares candid update after missing his funeral",
+   "published": "2026-12-29T09:58:14Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Eamonn Holmes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/joe-cole-urges-xabi-alonso-sign-wantaway-manchester-city-star-chelsea-29865445/",
+   "title": "Joe Cole urges Xabi Alonso to sign wantaway Manchester City star for Chelsea",
+   "published": "2026-12-29T09:57:11Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester City FC",
+    "Manchester City Transfer News",
+    "Rayan Cherki"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/arsenal-interested-signing-man-utd-star-eager-leave-january-29865402/",
+   "title": "Arsenal interested in signing Man Utd star who is eager to leave in January",
+   "published": "2026-12-29T09:56:36Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Amad Diallo",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/murder-investigation-woman-found-dead-one-londons-wealthiest-areas-29865454/",
+   "title": "Murder investigation after woman found dead in one of London’s wealthiest areas",
+   "published": "2026-12-29T09:41:15Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Metropolitan Police"
+   ],
+   "summary": "She was found dead inside a home.",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/rot-hell-coronation-street-confirms-exit-worthless-character-29865401/",
+   "title": "‘Rot in hell’: Coronation Street confirms exit for ‘worthless’ character",
+   "published": "2026-12-29T09:38:15Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Amy Robbins",
+    "Christina Boyd",
+    "Sally Dynevor",
+    "Sally Metcalfe"
+   ],
+   "summary": "Over and out - and no-one is shedding a tear",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/men-reveal-how-often-they-really-think-about-the-one-that-got-away-29865422/",
+   "title": "Men reveal how often they really think about ‘the one that got away’",
+   "published": "2026-12-29T09:32:15Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "Love",
+    "Marriage",
+    "Men",
+    "Relationships"
+   ],
+   "summary": "Their answers might surprise you.",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/trump-snaps-its-none-business-asked-gave-weapons-cuba-29865272/",
+   "title": "Trump snaps ‘it’s none of your business’ when asked who gave weapons to Cuba",
+   "published": "2026-12-29T09:17:15Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "US",
+    "Cuba",
+    "Donald Trump"
+   ],
+   "summary": "Trump also said he will not hesitate to go 'all the way' in Cuba.",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/robbie-williams-shares-tribute-vibrant-backing-singer-died-christmas-day-29865291/",
+   "title": "Robbie Williams shares heartbreaking tribute to ‘vibrant’ backing singer who died on Christmas Day",
+   "published": "2026-12-29T08:11:53Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Robbie Williams",
+    "US Showbiz news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/8-high-street-winter-accessories-look-expensive-29845697/",
+   "title": "The high-street winter accessories that look far more expensive than they are",
+   "published": "2026-12-29T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/bonesmashing-wild-trend-young-boys-hoping-will-change-faces-29862520/",
+   "title": "Bonesmashing is the ‘wild’ trend young boys are hoping will change their faces",
+   "published": "2026-12-29T07:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "ITV",
+    "ITVX",
+    "Men",
+    "Pete Wicks",
+    "Plastic Surgery",
+    "Sam Thompson",
+    "TikTok"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T13:43:04.370897Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/29/january-2027-monthly-tarot-horoscope-star-signs-forecast-29845410/",
    "title": "Your star sign’s tarot horoscope for the month of January 2027",
