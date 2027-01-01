@@ -1,10 +1,361 @@
 {
- "generated_at": "2027-01-01T02:53:24.526283Z",
+ "generated_at": "2027-01-01T11:27:12.470159Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2129,
+ "count": 2149,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2027/01/01/premier-league-star-19-hasnt-seen-since-christmas-reveals-manager-29868738/",
+   "title": "‘It’s very strange’ – Premier League star, 19, hasn’t been seen since before Christmas",
+   "published": "2027-01-01T10:32:55Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Hull City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/gregg-wallace-reveals-doesnt-wear-underpants-accidental-penis-flash-29868605/",
+   "title": "Gregg Wallace reveals why he doesn’t wear underpants after accidental penis flash",
+   "published": "2027-01-01T10:21:16Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Gregg Wallace"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/devastating-coronation-street-hate-crime-changes-todd-eva-lisa-forever-29857642/",
+   "title": "Devastatingly violent Coronation Street hate crime changes Todd, Eva and Lisa forever",
+   "published": "2027-01-01T10:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Catherine Tyldesley",
+    "DS Lisa Connor-Swain",
+    "Eva Price",
+    "Gareth Pierce",
+    "Todd Grimshaw",
+    "Vicky Myers"
+   ],
+   "summary": "Lives will be rocked - and the rest of Weatherfield will be impacted as time goes on",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/new-coronation-street-factory-era-confirmed-carla-enters-idris-union-29863383/",
+   "title": "New Coronation Street factory era confirmed as Carla enters very complex Idris union",
+   "published": "2027-01-01T10:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alison King",
+    "Carla Connor-Swain",
+    "Idris Nazir",
+    "Junade Khan"
+   ],
+   "summary": "The factory wars take another turn",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/coronation-street-boss-reveals-long-wait-see-end-ross-29865354/",
+   "title": "Coronation Street boss reveals how long you have to wait to see the end of Ross",
+   "published": "2027-01-01T10:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "We might have good news for you",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/man-utd-open-transfer-talks-sign-french-defender-17-ahead-psg-29868685/",
+   "title": "Man Utd open transfer talks to sign French defender, 17, ahead of Paris Saint-Germain",
+   "published": "2027-01-01T09:46:08Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Paris Saint-Germain",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/russell-brand-dealt-fresh-blow-prison-guards-raid-cell-seize-illicit-items-29868589/",
+   "title": "Russell Brand dealt fresh blow as prison guards raid cell and seize illicit items",
+   "published": "2027-01-01T09:31:30Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/kiefer-sutherland-facing-assault-charges-threatening-kill-uber-driver-29868601/",
+   "title": "Kiefer Sutherland facing assault charges after ‘threatening to kill Uber driver’",
+   "published": "2027-01-01T09:24:18Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Kiefer Sutherland",
+    "Uber"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/sir-michael-caines-voice-caps-off-londons-emotional-new-year-fireworks-display-29868610/",
+   "title": "Sir Michael Caine makes surprise ‘emotional’ appearance in London’s New Year’s fireworks",
+   "published": "2027-01-01T09:17:11Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "London",
+    "Michael Caine",
+    "New Year"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/full-list-32-post-offices-closing-2027-29868249/",
+   "title": "Full list of all 32 Post Offices closing in 2027",
+   "published": "2027-01-01T09:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "High Street",
+    "Morrisons",
+    "Post Office",
+    "Store Closures"
+   ],
+   "summary": "Over a dozen Post Office branches are closing in 2027.",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/gabby-kills-joe-emmerdale-thea-take-murderous-revenge-get-rid-forever-29854830/",
+   "title": "Gabby ‘kills’ Joe in Emmerdale as she and Thea take murderous revenge to get rid of him forever",
+   "published": "2027-01-01T09:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Gabby Thomas",
+    "Joe Tate",
+    "Ned Porteous",
+    "Rosie Bentham"
+   ],
+   "summary": "New year, dead Joe?",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/ac-milan-make-approach-sign-man-utd-star-endrick-injury-blow-changes-plans-29868617/",
+   "title": "AC Milan make approach to sign Man Utd star after Endrick injury blow changes plans",
+   "published": "2027-01-01T08:53:02Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "AC Milan",
+    "Amad Diallo",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Ruben Amorim",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/man-dead-new-years-day-triple-stabbing-slough-29868604/",
+   "title": "Man dead after New Year’s Day triple stabbing in Slough",
+   "published": "2027-01-01T08:43:52Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "New Year's Day",
+    "Slough"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/just-got-engaged-three-warning-signs-your-proposal-was-actually-a-shut-up-ring-29868606/",
+   "title": "Just got engaged? Three warning signs your proposal was actually a ‘shut up ring’",
+   "published": "2027-01-01T08:29:57Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Christmas",
+    "Engagement",
+    "Love",
+    "Marriage",
+    "New Year",
+    "Relationships"
+   ],
+   "summary": "It may not be as romantic as it seems...",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/twin-a-welcome-end-netflixs-dreadful-new-years-day-tradition-29867255/",
+   "title": "The Twin is a welcome end to Netflix’s dreadful New Year’s Day tradition",
+   "published": "2027-01-01T08:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Jamie Dornan",
+    "Netflix",
+    "New Year's Day"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/6-uk-spa-escapes-a-stress-free-start-new-year-29832510/",
+   "title": "6 UK spa escapes for a stress-free start to the New Year",
+   "published": "2027-01-01T08:00:00Z",
+   "author": "Sophie-May Williams",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Hotels",
+    "New Year",
+    "Travel Inspiration",
+    "UK Travel",
+    "Wellness"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/can-eat-way-glowing-skin-nhs-doctor-gives-verdict-29866654/",
+   "title": "Boots’ new Korean beauty supplements promise a glow from within, but do they actually work?",
+   "published": "2027-01-01T07:00:00Z",
+   "author": "Emma North",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Beauty Products",
+    "Boots",
+    "Health News",
+    "Metro newspaper",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/emmerdale-star-confirms-kim-tates-upcoming-death-ambiguous-29867656/",
+   "title": "Emmerdale star confirms Kim Tate’s upcoming death is ‘ambiguous’",
+   "published": "2027-01-01T07:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Claire King",
+    "Graham Foster",
+    "Kim Tate"
+   ],
+   "summary": "A deadly outcome.",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/supermarket-opening-hours-new-years-day-2027-including-tesco-29865390/",
+   "title": "Supermarket opening hours for New Year’s Day 2027, including Tesco and more",
+   "published": "2027-01-01T06:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Aldi",
+    "Asda",
+    "Co-op",
+    "Lidl",
+    "Marks & Spencer",
+    "Morrisons",
+    "New Year",
+    "New Year's Day",
+    "Opening times",
+    "Sainsbury's",
+    "Supermarkets",
+    "Tesco",
+    "Waitrose"
+   ],
+   "summary": "Need some extra bits and bobs before the clock strikes midnight? Check the opening and closing times of shops here.",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/editing-sex-diaries-three-years-taught-two-eye-opening-lessons-29867832/",
+   "title": "I’ve been editing your sex diaries for three years — and learned two eye-opening lessons",
+   "published": "2027-01-01T05:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "How I Do It",
+    "Marriage",
+    "monogamy",
+    "Relationships",
+    "Sex tips"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T11:27:12.470159Z"
+  },
   {
    "link": "https://metro.co.uk/2027/01/01/traitors-season-5-cast-2027-line-up-confirmed-including-undercover-political-assistant-29868120/",
    "title": "Who’s in The Traitors season 5 cast? 2027 line-up confirmed including undercover political assistant",
