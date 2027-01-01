@@ -1,10 +1,372 @@
 {
- "generated_at": "2027-01-01T11:27:12.470159Z",
+ "generated_at": "2027-01-01T20:04:57.033685Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2149,
+ "count": 2170,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2027/01/01/shots-fired-amid-sean-gun-shocker-eastenders-spoilers-reveal-happens-next-29868348/",
+   "title": "‘Shots fired’ amid Sean gun shocker as EastEnders spoilers reveal what happens next",
+   "published": "2027-01-01T19:58:21Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Jake Wood",
+    "Lauren Branning",
+    "Max Branning",
+    "Oscar Branning",
+    "Pierre Counihan-Moullier",
+    "Rob Kazinsky",
+    "Sean Slater"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/lacey-turner-returns-stacey-slater-major-eastenders-new-years-day-twist-29868277/",
+   "title": "Lacey Turner returns as Stacey Slater for major EastEnders New Year’s Day twist",
+   "published": "2027-01-01T19:57:17Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jake Wood",
+    "Lacey Turner",
+    "Max Branning",
+    "Sean Slater",
+    "Stacey Slater"
+   ],
+   "summary": "What a comeback!",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/dorin-unwell-gets-worse-due-ross-coronation-street-spoilers-reveal-next-29868105/",
+   "title": "Dorin very unwell and it gets worse due to Ross as Coronation Street spoilers reveal what’s next",
+   "published": "2027-01-01T19:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Ross sinks to a grim new low.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/tom-run-a-dark-twist-follows-emmerdale-spoilers-reveal-happens-next-29867962/",
+   "title": "Tom on the run and a very dark twist follows as Emmerdale spoilers reveal what happens next",
+   "published": "2027-01-01T18:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "A very dark twist confirmed.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/eight-month-old-baby-among-five-seriously-hurt-new-years-day-crash-29869130/",
+   "title": "Eight-month-old baby among five seriously hurt in New Year’s Day crash",
+   "published": "2027-01-01T18:11:41Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/made-a-new-years-eve-sex-resolution-ended-relationship-29864956/",
+   "title": "We made a New Year’s Eve sex resolution — it ended our relationship",
+   "published": "2027-01-01T18:00:00Z",
+   "author": "Sydney Summers",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "New Year's Day",
+    "New Year's Eve",
+    "Relationships"
+   ],
+   "summary": "It was the final straw.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/tom-king-leaving-emmerdale-die-latest-explained-29868930/",
+   "title": "Is Tom King leaving Emmerdale and does he die? Latest explained",
+   "published": "2027-01-01T17:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "The whole story.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/fabulous-1930s-neighbourhood-crowned-uks-best-cheapest-place-live-29868633/",
+   "title": "The ‘fabulous’ 1930s neighbourhood crowned the UK’s best and cheapest place to live",
+   "published": "2027-01-01T17:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Newcastle",
+    "Property Prices",
+    "Tyne and Wear"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/oscar-lauren-leaving-eastenders-get-shot-latest-explained-29868859/",
+   "title": "Is Oscar or Lauren leaving EastEnders and do they get shot? Latest explained",
+   "published": "2027-01-01T17:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Lauren Branning",
+    "Max Branning",
+    "Oscar Branning",
+    "Pierre Counihan-Moullier"
+   ],
+   "summary": "A closer look at their fates.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/mac-m-s-23-things-shopping-expert-buying-29867971/",
+   "title": "From Maybelline to MAC and M&S – here’s 23 things our shopping expert is buying this weekend",
+   "published": "2027-01-01T16:00:00Z",
+   "author": "Sarah Bradbury",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Deals",
+    "Drinks",
+    "Fashion",
+    "Hair and Beauty",
+    "Haircare",
+    "High Street",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/traitors-contestant-leaks-major-spoiler-hours-launch-new-series-29868998/",
+   "title": "The Traitors contestant ‘leaks major spoiler’ hours before launch of new series",
+   "published": "2027-01-01T15:56:51Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Claudia Winkleman",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/cancel-plans-year-7-tv-shows-look-forward-2027-29868976/",
+   "title": "Cancel your plans for the year: 7 TV shows to look forward to in 2027",
+   "published": "2027-01-01T15:53:09Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Charlie Brooker",
+    "HBO",
+    "Line of Duty",
+    "Netflix"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/matheus-cunha-injury-update-man-utd-midfield-star-ruled-brighton-clash-29869051/",
+   "title": "Matheus Cunha injury update with Man Utd midfield star ruled out of Brighton clash",
+   "published": "2027-01-01T15:42:16Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Andrey Santos",
+    "Brighton & Hove Albion",
+    "Manchester United",
+    "Mason Mount",
+    "Matheus Cunha",
+    "Matthijs de Ligt",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/brits-facing-gruelling-five-day-blackouts-will-feel-like-lockdowns-unprepared-29868942/",
+   "title": "Brits face gruelling ‘lockdown-style five-day blackouts in just six months’",
+   "published": "2027-01-01T15:00:02Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/nigel-farage-shocks-surprise-wedding-inviting-guests-new-years-eve-party-29868954/",
+   "title": "Nigel Farage shocks with surprise wedding after inviting guests to ‘New Year’s Eve party’",
+   "published": "2027-01-01T14:24:12Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Nigel Farage",
+    "Reform UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/become-a-utility-prepper-2027-29868752/",
+   "title": "You should become a ‘utility prepper’ in 2027 — here’s how",
+   "published": "2027-01-01T14:19:26Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Artificial Intelligence",
+    "British Government"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/liverpool-talks-sign-45m-chelsea-target-transfer-decision-revealed-29868946/",
+   "title": "Liverpool in talks to sign £45m Chelsea target with transfer decision revealed",
+   "published": "2027-01-01T14:09:51Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Liverpool FC",
+    "Liverpool Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/bbc-drops-ominous-first-trailer-line-dutys-final-series-29868869/",
+   "title": "BBC drops ominous first trailer for Line of Duty’s final series",
+   "published": "2027-01-01T13:35:26Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Adrian Dunbar",
+    "BBC",
+    "Line of Duty",
+    "Martin Compston",
+    "Vicky McClure"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/dry-january-happens-body-week-without-alcohol-29868717/",
+   "title": "What happens to your body each week you go without alcohol for Dry January",
+   "published": "2027-01-01T12:46:11Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Alcohol",
+    "Drinks",
+    "Dry January",
+    "Health Advice",
+    "Mental health",
+    "New Year"
+   ],
+   "summary": "You'll start to notice the benefits in no time.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/hundreds-gather-birmingham-new-years-eve-fireworks-dont-exist-third-year-a-row-29868784/",
+   "title": "Awkward moment hundreds turn up for New Year’s Eve fireworks that don’t exist",
+   "published": "2027-01-01T11:29:03Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Birmingham",
+    "New Year's Eve"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/drive-safely-snow-storm-eric-brings-cold-weather-uk-29868788/",
+   "title": "How to drive safely in snow as Storm Eric brings cold weather to UK",
+   "published": "2027-01-01T11:18:06Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "New Year's Day",
+    "Snow",
+    "Storms",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "Learn how to stay safe while driving in wintry conditions.",
+   "image": null,
+   "first_seen": "2027-01-01T20:04:57.033685Z"
+  },
   {
    "link": "https://metro.co.uk/2027/01/01/premier-league-star-19-hasnt-seen-since-christmas-reveals-manager-29868738/",
    "title": "‘It’s very strange’ – Premier League star, 19, hasn’t been seen since before Christmas",
