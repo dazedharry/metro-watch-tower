@@ -1,10 +1,78 @@
 {
- "generated_at": "2027-01-02T01:19:29.704918Z",
+ "generated_at": "2027-01-02T07:52:52.523936Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2178,
+ "count": 2182,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2027/01/02/every-january-tell-get-fit-pieces-helping-29846572/",
+   "title": "Every January I tell myself I’ll get fit – these are the pieces helping me do it",
+   "published": "2027-01-02T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Fashion",
+    "Fitness",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-02T07:52:52.523936Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/02/claudia-winkleman-exposes-obvious-flaw-traitors-players-secret-plan-29868278/",
+   "title": "Claudia Winkleman exposes obvious flaw in The Traitors player’s secret plan",
+   "published": "2027-01-02T07:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Claudia Winkleman",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-02T07:52:52.523936Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/02/busy-london-tube-station-failing-escalators-undergoes-major-change-today-29865646/",
+   "title": "Busy London Tube station with ‘failing escalators’ undergoes major change from today",
+   "published": "2027-01-02T06:00:00Z",
+   "author": "Lizzie McAllister",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "London Underground",
+    "Transport for London"
+   ],
+   "summary": "The bustling transport hub in central London sees almost 12,000,000 visitors each year.",
+   "image": null,
+   "first_seen": "2027-01-02T07:52:52.523936Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/02/star-signs-2027-love-relationship-tarot-horoscope-forecast-29867181/",
+   "title": "Your star sign’s 2027 love and relationship tarot horoscope forecast",
+   "published": "2027-01-02T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Astrology",
+    "Dating",
+    "Love",
+    "Marriage",
+    "New Year",
+    "Relationships",
+    "Tarot"
+   ],
+   "summary": "What, or who, is on the card for you this year?",
+   "image": null,
+   "first_seen": "2027-01-02T07:52:52.523936Z"
+  },
   {
    "link": "https://metro.co.uk/2027/01/02/daily-horoscope-january-2-2027-predictions-star-sign-29842606/",
    "title": "Daily horoscope January 2, 2027: Today’s predictions for your star sign",
